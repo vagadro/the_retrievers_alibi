@@ -1,0 +1,128 @@
+[
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully and directly answers the question (Step 1 failed). However, combining chunk [1], which states Jos\u00e9 Gonzalo Rodr\u00edguez Gacha was active until his death in 1989, and chunk [2], which states the Medell\u00edn Cartel operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe, produces a complete and definitive answer about the years and regions of operation. Therefore, Step 2 applies as multiple chunks together provide the full answer.",
+    "id": "5ade66e1554299728e26c713",
+    "query": "What years did Jose Gonzalo Rodriguez Gacha and other leaders of fthe Medallin Cartel operate in Boliva, Colombia, Central America, Peru, the United States, Canada, and Europe?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, chunk [1] states that Steve Martin's first three albums, \"Let's Get Small\", \"A Wild and Crazy Guy\", and \"Comedy Is Not Pretty\" were recorded at The Boarding House, and also mentions Tom Waits performed there. Chunk [4] identifies Thomas Alan \"Tom\" Waits as a singer-songwriter. Combining these two chunks confirms that alongside Thomas Alan Waits, Steve Martin is the singer whose first three albums were recorded at The Boarding House, fully answering the question.",
+    "id": "5a8a07725542992d82986e5b",
+    "query": "Along side Thomas Alan, which singer's first three albums were recorded at The Boarding House?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question since chunk [1] states 'M. P. Shiel ... was a prolific British writer of West Indian descent,' while chunk [2] states 'Helen Dunmore ... was a British poet, novelist and children's writer' without mentioning West Indian descent. Combining these two chunks confirms M. P. Shiel is of West Indian descent and Helen Dunmore is not, thus together they produce a complete, definitive answer. Step 1 did not apply because no single chunk alone fully answers the question.",
+    "id": "5adea0c5554299728e26c776",
+    "query": "Are both Helen Dunmore and M. P. Shiel of West Indian descent?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [1] which states 'The Los Angeles Dance Theater is a dance-oriented production company founded in 2003 by George Balanchine protege John Clifford... The company was founded for the purpose of creating a live-stage dance version of the film \"Casablanca\"' with chunk [3] which states 'The American Ballet was the first professional ballet company George Balanchine created in the United States' provides two distinct facts: (1) Los Angeles Dance Theater was founded to create a live stage version of Casablanca but by John Clifford, not Balanchine himself; (2) American Ballet was founded by Balanchine but unrelated to Casablanca. Combining these facts clarifies that the company founded by Balanchine to create a live stage version of Casablanca does not exist in the chunks, so the answer is fragmented across multiple entities and facts but incomplete as a definitive answer. Step 3 does not apply as there is no direct contradiction or name collision, and Step 4 does not apply because some relevant evidence exists but is incomplete.",
+    "id": "5a71214d5542994082a3e5b9",
+    "query": "What production company was founded by George Balanchine to create a live stage version of the 1942 film Casablanca?"
+  },
+  {
+    "step_reached": 1,
+    "category": "Judge disagreement",
+    "justification": "Chunk [1] states, 'Hermiston-McCauley Mine is a large abandoned underground gold mine in Strathy Township of Temagami, Northeastern Ontario, Canada.' Chunk [2] states, 'Barton Mine... is an abandoned surface and underground mine in Northeastern Ontario, Canada.' Each chunk alone fully and directly answers the question by confirming the mines are located in Canada, not the United States. Therefore, a single chunk alone suffices to answer the question, making the low RAGAS score incorrect. Steps 2-5 do not apply because the answer is definitive from one chunk each.",
+    "id": "5a82accd55429966c78a6a78",
+    "query": "Are the Barton Mine and Hermiston-McCauley Mine located in The United States of America?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [2] which states that the greatest hits album 'Fantastic Voyage: The Greatest Hits' includes songs from Coolio's first three albums including 'Gangsta's Paradise', with chunk [3] which states that 'Gangsta's Paradise' samples Stevie Wonder's 'Pastime Paradise', produces a complete and definitive answer. Thus, the song 'Gangsta's Paradise' is on the greatest hits album and samples a Stevie Wonder song, satisfying the question fully.",
+    "id": "5ab91f98554299753720f70d",
+    "query": "What song by the American rapper Coolio is on his greatest hits album \"Fantiastic Voyage\" and samples from a Stevie Wonder song?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 failed). Combining chunk [1] about Lycoris, which states it is native to eastern and southern Asia including northern Vietnam, northern Laos, northern Thailand, and northern Burma, with chunk [2] about Ammi, which states it is native to southern Europe, northern Africa, and Southwest Asia, together produce a complete answer. The fact from chunk [1] confirms Lycoris is native to southern Asia, and the fact from chunk [2] confirms Ammi is native to Southwest Asia (part of southern Asia), so combining these facts fully answers the question.",
+    "id": "5a8d5ec2554299585d9e37c4",
+    "query": "Are Lycoris and Ammi both native to southern Asia?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining chunks does not produce a complete answer about the younger brother's birth date (Step 2 no). There is no contradiction or entity confusion (Step 3 no). However, chunk [1] states 'He is elder brother of Ali Karimi,' and chunk [4] gives Ali Karimi's birth date as November 8, 1978, which is relevant but does not directly answer when the younger brother of Farshid Karimi was born. Chunk [2] about Hamidullah Karimi is unrelated to Farshid's family. Thus, some relevant evidence exists but is insufficient for a definitive answer.",
+    "id": "5a8d40585542994ba4e3dc39",
+    "query": "When was the younger brother of Farshid Karimi born ?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [2] 'The Giants defeated the Patriots by the score of 17\u201314' (answering who won Super Bowl XLII) with chunk [3] 'The 2007 New England Patriots season was the franchise's 48th season overall' (providing the 48th season fact) produces a complete answer: the Patriots were in their 48th season during Super Bowl XLII, but they lost to the Giants. Thus, the question's answer can be definitively resolved by combining these two chunks, so Step 2 applies.",
+    "id": "5aded04755429975fa854fa7",
+    "query": "What team won the XLII super bowl in their 48th overall season?"
+  },
+  {
+    "step_reached": 1,
+    "category": "Judge disagreement",
+    "justification": "Chunk [1] alone fully and directly answers the question: 'It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh.' Since this single chunk suffices to answer who Ellie Goulding worked with on her third studio album, the low RAGAS score is incorrect. Earlier steps do not apply because a single chunk already provides a complete answer.",
+    "id": "5ab96ab755429970cfb8eacd",
+    "query": "Ellie Goulding worked with what other writers on her third studio album, Delirium?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Step 1 does not apply because no single chunk alone fully answers if both Danie Visser and Oliver Marach are Grand Slam doubles winners; chunk [1] confirms Visser's 3 Grand Slam men's doubles titles, but chunk [4] about Marach only mentions his highest doubles ranking (No. 8) without confirming any Grand Slam titles. Step 2 does not apply because combining chunks does not produce a complete answer for Marach's Grand Slam status. Step 3 does not apply as there is no contradiction or name collision. Therefore, step 4 applies since there is genuine relevant evidence for Visser but incomplete evidence for Marach, making the overall answer partial and incomplete.",
+    "id": "5ac2927b5542996366519a17",
+    "query": "Are Danie Visser and Oliver Marach both Grand Slam tennis tournament winners at doubles?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [2] 'Ralphie the Buffalo is the name of the live mascot of the University of Colorado Buffaloes' with chunk [4] 'The university participates as a member of the Pac-12 Conference at the National Collegiate Athletic Association (NCAA) Division I Football Bowl Subdivision (FBS) level' produces a complete, definitive answer. Chunk [2] identifies the correct entity (University of Colorado Buffaloes), and chunk [4] states the conference they play in (Pac-12). Thus, the answer emerges only by combining facts from these two chunks.",
+    "id": "5ae6638555429908198fa5ba",
+    "query": "What conference does Ralphie the Buffalo's football team play in?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Combining chunk [1] which states 'Marietta Air Force Station ... is located 2.1 mi northeast of Smyrna, Georgia' with chunk [3] which states 'As of the 2010 census, the city had a population of 51,271' for Smyrna, Georgia, together produce a complete answer: the city 2.1 miles southwest of Marietta Air Force Station is Smyrna, Georgia, whose 2010 population is 51,271. Step 3 does not apply as there is no contradiction or name collision, and Step 4 does not apply because the combined facts fully answer the question.",
+    "id": "5a8d7b1755429941ae14dfc6",
+    "query": "What is the 2010 population of the city 2.1 miles southwest of Marietta Air Force Station?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully and directly answers the question (Step 1 fails). However, combining chunk [1], which states that Saturday Night Magazine past covers have featured celebrities including Shenae Grimes, with chunk [5], which identifies Shenae Grimes as a Canadian actress, produces a complete and definitive answer. The fact from chunk [1] confirms the cover appearance, and the fact from chunk [5] confirms the Canadian actress identity, fully resolving the question.",
+    "id": "5a80b9ae5542992bc0c4a7eb",
+    "query": "What Canadian actress was on the cover of Saturday Night Magazine?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [1] which states 'Challengers were most common in the Union Pacific Railroad and the Clinchfield Railroad' with chunk [3] which states 'a 35-mile segment ... was completed in 1915' for the Clinchfield Railroad produces a complete answer. The fact from chunk [1] identifies where Challengers were most common, and the fact from chunk [3] confirms the completion date of part of the Clinchfield Railroad in 1915, together fully resolving the question.",
+    "id": "5a7a03225542996c55b2dcd5",
+    "query": "What railroad in which Challengers were most common was completed in 1915?"
+  },
+  {
+    "step_reached": 1,
+    "category": "Judge disagreement",
+    "justification": "Chunk [1] states, 'Jonathan \"Jonny\" Marray (born 10 March 1981) is a British tennis player,' directly answering that Jonathan Marray is British. Chunk [3] states, 'Wayne Hamilton Black (born 17 November 1973 in Harare, is a former professional male tennis player from Zimbabwe,' directly answering that Wayne Black is not British but from Zimbabwe. Since each chunk alone fully and directly answers the question about each individual, step 1 applies. Steps 2-5 do not apply because the answer is fully contained within single chunks.",
+    "id": "5a7f275d55429934daa2fd01",
+    "query": "Are both Jonathan Marray and Wayne Black British?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Combining chunk [1], which states 'Richard Marvin \"Dick\" DeVos Jr. ... is an American entrepreneur-businessman and author from Michigan' and 'In 2006, DeVos ran for Governor of Michigan, but lost to ... Jennifer Granholm,' with chunk [2], which confirms 'Incumbent Democratic Governor Jennifer Granholm was re-elected over Republican businessman Dick DeVos,' together produce a complete, definitive answer identifying Dick DeVos as the person Granholm was elected over. Step 3 does not apply as there is no contradiction or name collision, and Step 4 does not apply since the combined facts fully answer the question.",
+    "id": "5ab9b939554299743d22ebca",
+    "query": "What is the name of this American entrepreneur-businessman and author from Michigan, who incumbent Governor Jennifer Granholm was elected over in the 2005 Michigan gubernatorial election?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining multiple chunks does not produce a complete answer about which registries define the British Longhair (Step 2 no). There is no contradiction or entity confusion (Step 3 no). However, chunk [2] states that British Longhair is a standardized breed defined by various registries, indicating some relevant partial evidence exists, but no specific registries are named anywhere in the context. Thus, some relevant claims exist but do not provide a definitive answer.",
+    "id": "5adc914d5542994ed6169b90",
+    "query": "The British longhair is defined by what registries?"
+  }
+]

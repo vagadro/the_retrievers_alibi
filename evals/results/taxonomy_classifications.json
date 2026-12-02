@@ -1,0 +1,324 @@
+[
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Step 1 does not apply because no single chunk alone fully answers the question about the first two words of Joseph Edgar Foreman's fifth studio album. Step 2 does not apply because combining chunks does not produce a complete answer; for example, chunk [3] states 'The Hungry Hustlerz: Starvation Is Motivation is the fifth studio album by Afroman' but does not provide the first two words of the album title explicitly. Step 3 does not apply as there is no contradiction or entity name collision. There is relevant evidence in chunk [3] linking Joseph Edgar Foreman to the album title, but it is incomplete since the first two words of the album title are not explicitly given, so the category is 'Incomplete evidence'.",
+    "id": "5a7cb94f554299683c1c6353",
+    "query": "What is the first two words of the fifth studio album of Joseph Edgar Foreman?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining chunks does not produce a definitive answer that both films were released in 2008 (Step 2 no). There is no contradiction or entity confusion (Step 3 no). The chunks provide relevant facts: chunk [1] states 'Welcome to Nollywood is a 2007 documentary film' and chunk [3] states 'Crazy Love is a 2007 American documentary film', which partially address the question but do not confirm any 2008 release. Therefore, some relevant evidence exists but it is incomplete to confirm the question definitively.",
+    "id": "5ac15de55542991316484afb",
+    "query": "Were the films Crazy Love and Welcome to Nollywood both released in 2008?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Step 1 does not apply because no single chunk alone fully answers whether Robert Wise had more award nominations than Zoltan Korda. Step 2 fails as combining chunks does not produce a complete, definitive answer about their comparative nominations. Step 3 is not applicable since there is no contradiction or entity confusion between Robert Wise and Zoltan Korda. The retrieved chunks include relevant claims about Robert Wise's Academy Awards and nominations (chunk [1]) and biographical info about Zoltan Korda (chunk [2]), but no direct or complete data on Korda's award nominations or a direct comparison. Therefore, some relevant evidence exists but is insufficient for a definitive answer.",
+    "id": "5a8ce15d554299653c1aa12f",
+    "query": "did Robert Wise have more award nominations than Zoltan Korda?"
+  },
+  {
+    "step_reached": 5,
+    "category": "None of the above",
+    "justification": "Step 1 does not apply because no single chunk fully answers the question; chunk [1] about Arthur Noss refers to World War I, not WWII. Step 2 fails as no combination of chunks provides a complete answer about the two European theatre battles involving Arthur Noss as a gunner. Step 3 does not apply since there is no direct contradiction or entity name collision; the question concerns WWII but chunk [1] is about WWI, so no premise contradiction. Step 4 fails because none of the chunks contain genuinely relevant claims about Arthur Noss's role as a gunner in WWII battles. Therefore, step 5 applies as nothing in the retrieved chunks is genuinely relevant to the question.",
+    "id": "5ae13f3c5542997b2ef7d168",
+    "query": "Arthur Noss was a gunner for the commader during which two European theatre battles in WWII?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails), and combining chunks does not produce a definitive distance figure (Step 2 fails). There is no contradiction or entity confusion (Step 3 fails). However, chunk [1] states Gamston is part of the NG2 postcode within the NG postcode area, and chunk [2] describes the NG postcode area coverage, but neither provides an explicit distance between Gamston and the NG postcode area as a whole. Thus, some relevant information exists but it is insufficient for a complete answer.",
+    "id": "5a8d8e4f5542994ba4e3dca7",
+    "query": "The NG postcode area is situated approximately how many miles from Gamston, Rushcliffe?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Chunk [1] states Ethel Winter worked with Jean Erdman as a fellow early member of the Martha Graham Dance Company, but does not explicitly say Erdman was an avant-garde theater director. Chunk [2] identifies Jean Erdman as an avant-garde theater director. Combining these two facts from chunks [1] and [2] produces a complete, definitive answer that Ethel Winter worked with Jean Erdman, who is an avant-garde theater director.",
+    "id": "5adc02445542994650320c4e",
+    "query": "Ethel Winter worked with which avant-garde theater director?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers which species of trees is larger (Step 1). However, combining chunk [1] stating 'Gymnocladus ... is a small genus of leguminous trees' with chunk [3] describing 'Dryopteris goldiana ... is one of the largest ferns in eastern North America' and noting fronds up to six feet tall provides a complete answer: Dryopteris goldiana is larger than Gymnocladus. Thus, multiple chunks together produce a definitive answer, so Step 2 applies.",
+    "id": "5adcb6875542994ed6169bcb",
+    "query": "Which species of trees is larger Dryopteris or Gymnocladus?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Neither a single chunk alone fully answers which is farther west (Step 1), nor do multiple chunks combined provide a complete definitive answer (Step 2). There is no contradiction or entity confusion (Step 3). The retrieved chunks contain some relevant geographic information: 'Sheridan County is a county located in the U.S. state of Montana.' (chunk 1) and 'Chandra Taal... is situated in the Spiti part of the Lahul and Spiti district of Himachal Pradesh (India).' (chunk 2), but neither gives explicit longitude or directional data to definitively determine which is farther west. Thus, some relevant evidence exists but is insufficient for a complete answer.",
+    "id": "5a8841ee5542994846c1ce6b",
+    "query": "Which is farther west, Sheridan County, Montana or Chandra Taal?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Step 1 does not apply because no single chunk alone fully answers the question; for example, chunk [1] states John Moncur was loaned to Ipswich Town but does not specify the league. Step 2 does not apply because combining chunks does not produce a complete answer; the 2000\u201301 season chunk [4] mentions Ipswich Town played in the Premier League that season, but it is not confirmed that Moncur was at Ipswich during that exact season. Step 3 does not apply as there is no contradiction or entity confusion. However, chunk [1] provides relevant partial evidence about Moncur's loan to Ipswich Town, and chunk [4] provides league information for Ipswich Town in 2000\u201301, but these do not definitively confirm the league Moncur played in during his time there, so the evidence is incomplete.",
+    "id": "5adf85e05542993344016cba",
+    "query": "What football league did John Moncur belong to during his time at Ipswich Town F.C.?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 failed). Combining chunk [1], which states 'What Happens in Vegas is a 2008 American comedy film directed by Tom Vaughan, written by Dana Fox,' with chunk [2], which confirms Tom Vaughan as the director of the 2008 film, produces a complete and definitive answer: Dana Fox wrote Tom Vaughan's popular 2008 film. There is no contradiction or missing information, so Step 2 applies.",
+    "id": "5ab8179f5542990e739ec817",
+    "query": "Who wrote Tom Vaughan's popular 2008 film?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Neither a single chunk alone fully answers the question (Step 1), nor do multiple chunks combined provide a complete answer about the number of film companies each worked for (Step 2). There is no contradiction or entity confusion (Step 3). However, chunks [1] and [2] provide relevant facts about Kelly Reichardt's and Jacques Tourneur's film credits and studios (e.g., RKO Studios, Columbia Pictures), but do not specify or compare the number of film companies they worked for. Thus, some relevant evidence exists but is insufficient for a definitive answer.",
+    "id": "5ac14d0c5542991316484ae2",
+    "query": "Who has worked for more film companies, Kelly Reichardt or Jacques Tourneur?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers which magazine is older, so step 1 does not apply. Chunk [1] states 'Dime Magazine... began circulation in 2001,' and chunk [2] states 'Gallery... arose on the \"Playboy\" magazine pattern in the 1970s.' Combining these two facts from separate chunks definitively answers the question: Gallery is older than Dime Magazine. Therefore, step 2 applies as the answer emerges only by combining facts from multiple chunks.",
+    "id": "5a7e7ed05542991319bc94c2",
+    "query": "Which magazine is older, Gallery or Dime Magazine?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Chunk [1] clearly states that Connie May Fowler is a memoirist, mentioning her memoirs \"When Katie Wakes\" and \"A Million Fragile Bones.\" However, chunk [2] about Max Jacob only describes him as a poet, painter, writer, and critic, with no mention of memoirs or being a memoirist. Since no single chunk alone answers the question (step 1) and combining chunks does not produce a complete answer (step 2), and there is no contradiction or name collision (step 3), the evidence is partial but incomplete.",
+    "id": "5ae27df25542992decbdcd2a",
+    "query": "Were Max Jacob and Connie May Fowler both memoirists?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining chunks does not produce a definitive answer linking a Valve-developed puzzle-platform game as part of a 2012 action-adventure game (Step 2 no). There is no contradiction or entity name collision (Step 3 no). However, chunk [4] states 'Gateways is a 2012 action-adventure platform game... a mixture of gameplay concepts from the \"Portal\" and \"Metroid\" series,' which is relevant but does not confirm that a Valve-developed puzzle-platform game is part of Gateways. Thus, some relevant evidence exists but is incomplete to fully answer the question.",
+    "id": "5adfd2f255429925eb1afaa5",
+    "query": "A puzzle-platform video game developed by the Valve Corporation is part of what 2012 action-adventure game?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [1] ('Welcome to Nollywood is a 2007 documentary film directed by Jamie Meltzer') and chunk [4] ('Out of the Shadow is a grassroots documentary film by Susan Smiley') produces a complete, definitive answer: both are documentary films. Thus, Step 2 applies because two chunks together provide the full answer.",
+    "id": "5a8e612b5542995085b3741b",
+    "query": "Welcome to Nollywood and Out of the Shadow are both what?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Combining chunk [1] which states 'Traditional Chinese marriage... sometimes established by pre-arrangement between families' with chunk [2] which says 'The New Marriage Law... was a radical change from existing patriarchal Chinese marriage traditions' produces a complete answer: the New Marriage Law was needed to diverge from the traditional pre-arranged marriage practice. Step 3 does not apply as there is no contradiction or name collision, and Step 4 does not apply since the combined chunks provide a definitive answer.",
+    "id": "5ab9d7e4554299232ef4a21f",
+    "query": "What was need in order to diverge from the chinese ritual uniting spouses by pre-arrangement between families?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Chunk [1] states that Thomas Boutflower Bennett was 'remembered as a schoolmaster at J. L. Young's Adelaide Educational Institution and at Saint Peter's College,' which is relevant but does not specify his exact role at The Collegiate School of St Peter. No single chunk fully answers the question (step 1), nor do multiple chunks combine to produce a complete answer (step 2). There is no contradiction or entity confusion (step 3). Therefore, some relevant evidence exists but it is incomplete.",
+    "id": "5ae6233c5542992ae0d1623e",
+    "query": "What was Thomas Boutflower Bennet's role at The Collegiate School of St Peter?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully and directly answers the question (Step 1 failed). However, combining chunk [1] which states 'God Is Not Great is a 2007 book by Anglo-American author and journalist Christopher Hitchens' with chunk [3] which describes Hitchens' 'confrontational style of debate' that 'made him both a lauded intellectual and a controversial public figure' produces a complete answer. The question asks what the journalist became due to his actions, and these two facts together definitively answer it. Step 3 and beyond do not apply since there is no contradiction or incomplete evidence.",
+    "id": "5ab53bee554299637185c526",
+    "query": "God Is Not Great is by a journalist which due to his actions made him what?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), nor do multiple chunks combined produce a complete answer about the company currently recognizing the sprinting records (Step 2 no). There is no contradiction or entity name collision between the question and chunks (Step 3 no). However, chunk [1] states that early records were recognized by FSFI and later by IAAF, and that Florence Griffith-Joyner's record is current, but it does not specify any company currently recognizing these records. Chunk [4] about Sprint Corporation is unrelated to sprinting records. Thus, some relevant claims exist but do not provide a definitive answer, so Step 4 applies.",
+    "id": "5ae6d3345542996d980e7c85",
+    "query": "What is the company that currently recognizes the sprinting records set by Leni Junker and Florence Griffith-Joyner?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Combining chunk [1] which states '9 DeKalb Avenue... is a supertall residential skyscraper under construction for Brooklyn, New York' and chunk [4] which states 'The New York World Building was a skyscraper in New York City... razed in 1955' but does not mention Brooklyn, only New York City generally, together provide a complete answer: 9 DeKalb Avenue is in Brooklyn, but New York World Building was in Manhattan (implied by absence of Brooklyn and known location). Thus, combining facts from these two chunks fully resolves the question.",
+    "id": "5ac3ba1855429939154138f3",
+    "query": "Are 9 DeKalb Avenue and New York World Building both skyscrapers in Brooklyn?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Chunks [1] and [2] provide relevant facts about Matt Vasgersian (a sportscaster) and Michael Casey (a poet), respectively, but there is no information connecting them or indicating any commonality. Step 1 does not apply because no single chunk alone answers the question. Step 2 does not apply because combining the chunks does not produce a complete answer. Step 3 does not apply as there is no contradiction or name collision. Therefore, the retrieved chunks contain some relevant information but do not fully answer what is common between them.",
+    "id": "5a8b97485542995d1e6f140f",
+    "query": "What is common between Matt Vasgersian and Michael Casey?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining chunks does not produce a complete definitive answer about who wrote shorter stories (Step 2 no). There is no contradiction or entity confusion (Step 3 no). However, chunk [3] states Lydia Davis is noted for 'literary works of extreme brevity,' and chunk [5] shows Raymond Carver has an extensive bibliography of short stories but does not specify their length. Thus, some relevant evidence exists but does not definitively answer the question.",
+    "id": "5adbe1b355429944faac23a0",
+    "query": "Who wrote shorter stories, Raymond Carver or Lydia Davis?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Neither chunk [1] nor chunk [2] alone fully answers what Lavinia Greenlaw and N\u00e2z\u0131m Hikmet have in common beyond both being poets and novelists, so step 1 does not apply. Combining facts from both chunks does not produce a complete, definitive answer about their commonalities beyond their professions, so step 2 does not apply. There is no contradiction or entity confusion between the question and the chunks, so step 3 does not apply. Both chunks contain relevant claims about their literary careers, but the retrieved context lacks any explicit statement about what they share in common, so the evidence is partial and incomplete.",
+    "id": "5add64065542995b365fab25",
+    "query": "What do Lavinia Greenlaw and N\u00e2z\u0131m Hikmet have in common?"
+  },
+  {
+    "step_reached": 1,
+    "category": "Judge disagreement",
+    "justification": "Chunk [1] alone fully and directly answers the question: 'Walton was inducted into the Naismith Memorial Basketball Hall of Fame on May 10, 1993.' Since this single chunk suffices to answer the question, steps 2-5 do not apply.",
+    "id": "5abd6f0855429933744ab7d5",
+    "query": "What player mentioned in \"The Breaks of the Game\" was inducted into the Naismith Memorial Basketball Hall of Fame on May 10, 1993?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question about the First Vice Captain's position (Step 1 no). Combining multiple chunks does not produce a complete answer either (Step 2 no). There is no contradiction or entity confusion present (Step 3 no). However, chunk [1] states that Claudio Marchisio is the club's second vice-captain and plays as a midfielder, and chunk [2] states Giorgio Chiellini is a defender and the captain, but none mention the First Vice Captain or their position. Thus, some relevant partial evidence exists but not enough for a definitive answer.",
+    "id": "5adefcf15542995ec70e8f4c",
+    "query": "What position does the First Vice Captain of Juventus play?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails) because while chunk [1] states 'It starred Debbie Reynolds in the title role' and also mentions 'Katharine Ross' as a star, it does not explicitly say they starred together. However, combining chunk [1] which confirms Debbie Reynolds as the title role in 'The Singing Nun (film)' and also mentions Katharine Ross as a co-star, with chunk [4] which confirms Katharine Ross is an actress (though not linked directly to the film), together produce a complete answer that Debbie Reynolds starred in the title role alongside Katharine Ross. Step 3 and beyond do not apply as there is no contradiction or incomplete evidence once these facts are combined.",
+    "id": "5a7e30b255429934daa2fbeb",
+    "query": "Katrina Ross starred in \"The Singing Nun\" with who as the title role?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Chunk [1] states that 277 Park Avenue is an office building, while chunk [3] describes 126 Madison Avenue as a proposed residential skyscraper. Although these facts are relevant, they do not definitively answer what type of structure the two buildings have in common. Step 1 does not apply because no single chunk alone fully answers the question, and step 2 does not apply because combining the facts does not produce a complete, definitive answer. Step 3 does not apply as there is no contradiction or name collision.",
+    "id": "5a8518a75542994c784ddaf7",
+    "query": "What type of structure does 277 Park Avenue and 126 Madison Avenue have in common?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails) because chunk [1] states Aubrey Otis Hampton was chief of radiology at Walter Reed Army Hospital only from 1942 to 1945, not the entire 1909-2011 period. Chunk [4] confirms Walter Reed Army Medical Center was the flagship medical center from 1909 to 2011 but does not link Hampton as chief during that entire time. Combining chunk [1]'s fact that Hampton served as chief of radiology at Walter Reed Army Hospital (1942-1945) with chunk [4]'s fact about the hospital's flagship status (1909-2011) produces a complete answer that Hampton was the radiologist chief during part of that flagship period, and the conditions he described are Hampton's hump and Hampton's line. Thus, multiple chunks combined fully resolve the question.",
+    "id": "5a87f3cb5542994846c1ce03",
+    "query": "What is the name of the conditions that the radiologist who served as chief of radiology at the U.S. Army's flagship medical center from 1909 to 2011?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers which artist lives closer to Canada (Step 1 no). Combining multiple chunks does not produce a complete answer about residence proximity (Step 2 no). There is no contradiction or entity confusion between question and chunks (Step 3 no). However, chunks [3] and [4] provide Koshi Inaba's birthplace (Tsuyama, Okayama, Japan) and career info, and chunk [1] identifies Jonathan Davis as American, but none mention current residence or proximity to Canada, so some relevant facts exist but do not suffice for a definitive answer.",
+    "id": "5ae4b5935542995ad6573e27",
+    "query": "Which of these artist lives closer to Canada, Koshi Inaba or Jonathan Davis?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [1] Hawaiian Cottage, which establishes the restaurant as a Polynesian style venue with a luau show, and chunk [2] Luau, which lists traditional Hawaiian foods such as poi, Kalua pig, poke, lomi salmon, opihi, and haupia typically served at a luau, produces a complete answer about foods that may have been served at the Hawaiian Cottage. Other chunks are irrelevant or unrelated, so Step 3 and beyond do not apply.",
+    "id": "5adbcc085542996e6852523c",
+    "query": "What are some foods that may have been served at the Hawaiin Cottage?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers whether both airports are major airline hubs (Step 1 no). Combining chunks does not produce a complete answer since Des Moines International Airport is noted to have '19 connections to major airline hubs' (chunk [1]), but Grand Canyon National Park Airport is described as primarily used for scenic tours and charter flights with only 'scheduled commercial service' (chunk [3]), which does not confirm it as a major hub. There is no contradiction or entity confusion (Step 3 no), and some relevant claims exist but do not definitively answer the question, so Step 4 applies.",
+    "id": "5adf9d135542995534e8c817",
+    "query": "Are Des Moines International Airport and Grand Canyon National Park Airport both major airline hubs?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Step 1 does not apply because no single chunk alone fully and directly answers the question about the debut show of the co-creator with Chris Spencer of Wild 'N Out. Step 2 does not apply because combining chunks does not produce a complete, definitive answer; the chunks mention Chris Spencer's involvement in helping Nick Cannon create Wild 'N Out and Nick Cannon's hosting of Wild 'N Out, but neither chunk states the debut show of the co-creator with Chris Spencer. Step 3 does not apply as there is no contradiction or entity-name collision. The relevant chunks [1] and [2] provide some related facts but do not specify the debut show, so some real evidence exists but is incomplete.",
+    "id": "5a84c66a5542994c784dda45",
+    "query": "What show did the co-creator with Chris Spencer of Wild 'N Out debut on?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [1] which states Stephen Cepello painted the official Governor's Mansion of Minnesota, and chunk [5] which states the current governor of Minnesota is Mark Dayton, produces a complete and definitive answer. Thus, the answer requires combining facts from multiple chunks, fitting the fragmentation category.",
+    "id": "5ab47e0a5542990594ba9c32",
+    "query": "Who is the current governor of the state where former wrestler Stephen Cepello painted the Governor's Mansion?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Combining chunk [1] which states Tabernaemontana are 'shrubs and small trees' and chunk [2] which states Crinum are 'perennial plants that have large showy flowers on leafless stems, and develop from bulbs' provides two different facts about their vegetation types. Together, these facts allow a complete answer that both are types of flowering plants with woody or herbaceous growth forms, thus fully resolving the question. Step 3 does not apply as there is no contradiction or name collision, and Step 4 does not apply since the combined evidence is complete.",
+    "id": "5ab7f0b9554299366779405d",
+    "query": "What type of vegetation does Tabernaemontana and Crinum have in common?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers how many minutes outside Carson City the Moonlite BunnyRanch is (Step 1 no). Combining chunks does not produce a definitive answer on minutes, only approximate distance and vague 'a few minutes' (Step 2 no). There is no contradiction or entity confusion (Step 3 no). Chunk [1] states '6 mi east of Carson City' and chunk [2] says 'a few minutes outside Carson City,' which are relevant but do not specify exact minutes, so some relevant evidence exists but is incomplete.",
+    "id": "5ab5c984554299488d4d9a21",
+    "query": "How many minutes outside of Carson City is the Moonlite BunnyRanch on Moonlight Road?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Neither chunk [1] nor [2] explicitly states the latitude or directly compares which airport is further north. Chunk [1] says Aberdeen Regional Airport is in South Dakota, and chunk [2] says Valley International Airport is in Texas, which is relevant but only partial evidence. Step 1 does not apply because no single chunk fully answers the question; step 2 does not apply because combining the facts does not produce a definitive answer; step 3 does not apply as there is no contradiction or name collision.",
+    "id": "5a87ef2f55429938390d3eb9",
+    "query": "Which airport is further north, Valley International Airport or Aberdeen Regional Airport?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). Combining chunk [1] 'Nicholas Christopher... is an American novelist, poet and critic' and chunk [2] 'Roger Joseph Ebert... was an American film critic and historian, journalist, screenwriter, and author' produces a complete answer: both share the occupation of author/writer. Other chunks about TV shows and websites do not add to the occupation answer, so Step 2 applies.",
+    "id": "5a844fd35542990548d0b274",
+    "query": "What occupation did Nicholas Christopher and Roger Ebert share?"
+  },
+  {
+    "step_reached": 2,
+    "category": "Fragmentation",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails). However, combining chunk [1], which states Said Fazal Akbar was appointed Governor by President Hamid Karzai, with chunk [2], which specifies that Hamid Karzai served as President of Afghanistan until 29 September 2014, produces a complete and definitive answer to the question about the end date of Akbar's governorship. Therefore, Step 2 applies.",
+    "id": "5ab2771e554299340b5254d8",
+    "query": "Said Fazal Akbar was appointed Governor by the President of Afghanistan that served until what day?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining chunks does not produce a complete definitive answer about which magazine is more devoted to hobbies related to physical activities (Step 2 no). There is no contradiction or entity confusion (Step 3 no). Chunk [1] states Aquarium Fish International is dedicated to fishkeeping, described as a hobby, but does not explicitly characterize it as a physical activity hobby. Chunk [2] states Amazing Stories is a science fiction magazine unrelated to physical activities. Thus, some relevant evidence exists but it is insufficient to definitively answer the comparison.",
+    "id": "5ac017f4554299012d1db5a2",
+    "query": "Between Amazing Stories and Aquarium Fish International, which magazine is devoted more to hobbies related to physical activities?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers whether the Edison Sault Power Canal is linked with or used with the Cayuga\u2013Seneca Canal (Step 1 no). Combining multiple chunks does not produce a complete answer either, as the Edison Sault Power Canal chunk [1] describes a Michigan hydroelectric canal, while the Cayuga\u2013Seneca Canal chunks [2], [3], [4], and [5] describe New York canals with no stated connection (Step 2 no). There is no contradiction or entity name collision (Step 3 no). However, the retrieved chunks do contain relevant claims about each canal individually, showing some real evidence but no definitive link or usage relationship, so Step 4 applies.",
+    "id": "5adfc77b554299603e4183ab",
+    "query": "Is Edison Sault Power Canal somehow linked with or used with the Cayuga\u2013Seneca Canal?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 no), and combining multiple chunks does not produce a complete answer about a French award Ronaldinho won (Step 2 no). There is no contradiction or entity confusion (Step 3 no). However, chunk [1] confirms Ronaldinho is an FC Barcelona ambassador and two-time FIFA World Player of the Year, and chunks [2], [3], and [4] detail his FIFA awards and Barcelona career, but none mention any French award. Thus, some relevant evidence about Ronaldinho exists but the specific French award is missing, so Step 4 applies.",
+    "id": "5ae7620f5542997ec2727627",
+    "query": "FC Barcelona ambassador Ronaldinho won what French award in addition to FIFA World Player of the Year?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Chunks [1] and [2] provide relevant claims about Edward Dmytryk and Otto Preminger's professions as film directors, with Preminger also noted as a theatre director. However, neither chunk nor their combination fully details or compares the full scope of their professions, leaving the question unanswered. Step 1 does not apply because no single chunk alone fully answers who has more scope of profession. Step 2 does not apply because combining the chunks does not produce a complete, definitive answer. Step 3 does not apply as there is no contradiction or name collision. Therefore, the evidence is partial but insufficient.",
+    "id": "5ae46b615542995dadf24327",
+    "query": "Who has more scope of profession, Edward Dmytryk or Otto Preminger?"
+  },
+  {
+    "step_reached": 1,
+    "category": "Judge disagreement",
+    "justification": "Chunk [1] Venice, Florida states that Venice 'was voted as a top 10 Happiest Seaside Towns by Coastal Living,' which directly and fully answers the question about the happiest town in Sarasota County. Since this single chunk alone suffices to answer the question, steps 2-5 do not apply.",
+    "id": "5ab7ee895542995dae37e9f6",
+    "query": "What is the happiest town Sarasota county Florida?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers the question (Step 1 fails) and combining chunks does not produce a definitive answer since the release date for 'My Dog Tulip' is not provided (Step 2 fails). There is no contradiction or entity confusion (Step 3 fails). However, chunk [2] states 'Monsters vs. Aliens is a 2009... film' and chunk [4] describes 'My Dog Tulip' as a film but does not provide a release date, so some relevant evidence exists but it is incomplete to definitively determine which movie was released later.",
+    "id": "5a7299e75542991f9a20c524",
+    "query": "What movie was released at a later date, My Dog Tulip or Monsters vs. Aliens?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "No single chunk alone fully answers which body of water required more intensive man-made barriers (Step 1 no). Combining chunks does not produce a complete answer about the intensity of barriers (Step 2 no). There is no contradiction or entity confusion between the question and chunks (Step 3 no). However, chunks [1], [2], and [3] mention man-made inlets for Lake Worth Lagoon, and chunk [4] describes Dundee Canal's industrial use, providing some relevant but partial information. Thus, some real evidence exists but is insufficient for a definitive comparison.",
+    "id": "5a72ac8a5542992359bc3164",
+    "query": "Which body of water required more intensive man made barriers the Dundee Canal or Lake Worth Lagoon?"
+  },
+  {
+    "step_reached": 4,
+    "category": "Incomplete evidence",
+    "justification": "Step 1 does not apply because no single chunk alone fully answers whether both Lance King and Han Seung-yeon are heavy metal vocalists; chunk [3] identifies Han Seung-yeon only as a singer and actress in a girl group, not heavy metal. Step 2 does not apply because combining chunks does not produce a complete answer about Han Seung-yeon's genre. Step 3 does not apply as there is no contradiction or name collision. Chunk [1] clearly states Lance King is a heavy metal vocalist, while chunk [3] provides relevant but incomplete evidence about Han Seung-yeon, addressing only part of the question without confirming her as a heavy metal vocalist.",
+    "id": "5ae077805542993d6555eb6e",
+    "query": "Are Lance King and Han Seung-yeon both heavy metal vocalists?"
+  }
+]

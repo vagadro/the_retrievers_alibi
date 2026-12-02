@@ -1,0 +1,68 @@
+[
+  {
+    "category": "Fragmentation",
+    "justification": "The retrieved context includes multiple chunks about different subjects: Joseph Edgar Foreman (Afroman), Richard Foreman, Saliva, and KMD. However, the relevant information about Joseph Edgar Foreman's fifth studio album is split between the 'Afroman' chunk and the 'The Hungry Hustlerz: Starvation Is Motivation' chunk, which states, 'The Hungry Hustlerz: Starvation Is Motivation is the fifth studio album by Afroman.' This indicates the needed information is fragmented across multiple chunks about the same subject (Afroman), causing low context relevance.",
+    "id": "5a7cb94f554299683c1c6353",
+    "query": "What is the first two words of the fifth studio album of Joseph Edgar Foreman?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The retrieved context includes relevant information about both films: 'Welcome to Nollywood is a 2007 documentary film...' and 'Crazy Love is a 2007 American documentary film...'. However, this information is split across multiple chunks, with other chunks about unrelated subjects like 'Crazy Love: Overwhelmed by a Relentless God' and 'Crazy Love (Michael Bubl\u00e9 album)', which dilutes the overall relevance. All chunks about the films are about the same correctly-identified subjects, so the low score is due to fragmentation rather than source defect or judge disagreement.",
+    "id": "5ac15de55542991316484afb",
+    "query": "Were the films Crazy Love and Welcome to Nollywood both released in 2008?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The final context includes detailed award information about Robert Wise: 'He won Academy Awards for Best Director and Best Picture for both \"West Side Story\" (1961) and \"The Sound of Music\" (1965). He was also nominated for Best Film Editing for \"Citizen Kane\" (1941) and directed and produced \"The Sand Pebbles\" (1966), which was nominated for Best Picture.' However, the information about Zoltan Korda is split across multiple chunks that mention his career but do not include award nominations, e.g., 'Zoltan Korda... was a Hungarian-born motion picture screenwriter, director and producer' and separate film descriptions. No single chunk provides award nomination details for Korda, causing the generator to abstain. All chunks are about the correct subjects, so this is fragmentation, not source defect.",
+    "id": "5a8ce15d554299653c1aa12f",
+    "query": "did Robert Wise have more award nominations than Zoltan Korda?"
+  },
+  {
+    "category": "Source defect",
+    "justification": "The retrieved chunk for Arthur Noss states he was a British World War I flying ace (\"Second Lieutenant Arthur Rex Hurden Noss (22 January 1897 \u2013 15 September 1917) was a British World War I flying ace\"), but the question asks about his role as a gunner in WWII European theatre battles. This indicates a confusion between two different time periods and possibly two different individuals named Arthur Noss, causing the retrieved context to be about a different person than the question intends.",
+    "id": "5ae13f3c5542997b2ef7d168",
+    "query": "Arthur Noss was a gunner for the commader during which two European theatre battles in WWII?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The retrieved context includes relevant information about Gamston, Rushcliffe ('It is situated approximately 3 mi south-east of Nottingham and is part of the West Bridgford postcode of NG2') and the NG postcode area ('a group of postcode districts around Nottingham that covers Nottinghamshire... and part of north east Leicestershire'). However, no single chunk directly states the distance between Gamston and the NG postcode area, indicating the needed information is split across multiple chunks about the same subject.",
+    "id": "5a8d8e4f5542994ba4e3dca7",
+    "query": "The NG postcode area is situated approximately how many miles from Gamston, Rushcliffe?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The context includes multiple chunks about different individuals: Ethel Winter, Jean Erdman, Christoph Marthaler, and others. While the Ethel Winter chunk states she worked with Jean Erdman, it does so indirectly by listing Erdman among other members of the Martha Graham Dance Company, and the Jean Erdman chunk separately identifies Erdman as an avant-garde theater director. The relevant information is split across these chunks, so no single chunk fully states that Ethel Winter worked with avant-garde director Jean Erdman.",
+    "id": "5adc02445542994650320c4e",
+    "query": "Ethel Winter worked with which avant-garde theater director?"
+  },
+  {
+    "category": "Source defect",
+    "justification": "The retrieved context includes information about two different individuals named Aly Mohamed: 'Aly Mohamed Ahmed ... plays for Egyptian Premier League club ENPPI' (footballer) and 'Aly Zein Mohamed ... is an Egyptian handball player for Al Jazira Club.' The question asks about the football club Aly Mohamed plays for, but the gold label is 'Al Jazira Club,' which is associated with the handball player, not the footballer. This name collision between two distinct real-world entities causes confusion and low context relevance.",
+    "id": "5ac288a95542990b17b153e5",
+    "query": "where is a  football club which Aly Mohamed play for from "
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The retrieved context includes multiple chunks about Dryopteris species (e.g., Dryopteris campyloptera, Dryopteris goldiana, Dryopteris intermedia, and the genus Dryopteris itself) and one chunk about Gymnocladus. All chunks are about the same two correctly identified subjects (Dryopteris and Gymnocladus), but the information about size is scattered across these chunks, such as 'Dryopteris goldiana... is one of the largest ferns... with fronds six feet (1.8 meters) tall' and 'Gymnocladus... is a small genus of leguminous trees.' No single chunk fully addresses the size comparison, causing low context relevance.",
+    "id": "5adcb6875542994ed6169bcb",
+    "query": "Which species of trees is larger Dryopteris or Gymnocladus?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The retrieved context includes information about Sheridan County, Montana and Chandra Taal, both relevant to the question, but the details needed to compare their longitudes are not consolidated in a single chunk. For example, the chunk on Sheridan County, Montana states its location but does not provide longitude, while the Chandra Taal chunk describes its altitude and surroundings but not its longitude. Additionally, unrelated information about Sheridan County, Wyoming and other topics dilutes the relevance, making no single chunk fully sufficient to answer which is farther west.",
+    "id": "5a8841ee5542994846c1ce6b",
+    "query": "Which is farther west, Sheridan County, Montana or Chandra Taal?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The retrieved context includes multiple chunks about John Moncur, Ipswich Town F.C., and John Elsworthy, all consistent with the same football club and subject area. For example, the 'John Moncur' chunk states he was on loan to Ipswich Town, while the '2000\u201301 Ipswich Town F.C. season' and 'Ipswich Town F.C.' chunks provide league information, but no single chunk directly links Moncur to a specific league during his time at Ipswich. This indicates the needed information is split across multiple chunks about the same subject rather than involving different entities.",
+    "id": "5adf85e05542993344016cba",
+    "query": "What football league did John Moncur belong to during his time at Ipswich Town F.C.?"
+  },
+  {
+    "category": "Fragmentation",
+    "justification": "The context includes separate chunks about Kelly Reichardt and Jacques Tourneur, each listing some films and studios they worked with, but no single chunk consolidates the full scope of companies each worked for. For example, Reichardt's chunk lists films but not companies, while Tourneur's chunk mentions RKO Studios and Columbia Pictures. The information needed to compare who worked for more film companies is split across multiple chunks about the same two directors, making it hard for the generator to assess relevance from any single chunk.",
+    "id": "5ac14d0c5542991316484ae2",
+    "query": "Who has worked for more film companies, Kelly Reichardt or Jacques Tourneur?"
+  }
+]

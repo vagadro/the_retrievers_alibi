@@ -1,0 +1,2061 @@
+[
+  {
+    "id": "5ac55ea55542993e66e82377",
+    "query": "Pacific Mozart Ensemble performed which German composer's Der Lindberghflug in 2002?",
+    "split": "dev",
+    "gold_titles": [
+      "Kurt Weill",
+      "Pacific Mozart Ensemble"
+    ],
+    "pre_rerank_titles": [
+      "The Flight Across the Ocean",
+      "Pacific Mozart Ensemble",
+      "Nico van der Meel",
+      "Lulu (opera)",
+      "Messiah Part II",
+      "Zeitoper",
+      "Messiah Part III",
+      "Kurt Weill",
+      "Messiah Part I",
+      "Christoph Marthaler",
+      "Michael Lorant",
+      "Kurt Maloo",
+      "Martin Boykan",
+      "Piano, solo",
+      "Marie Wilt",
+      "Paul M\u00e9fano",
+      "Der Widersp\u00e4nstigen Z\u00e4hmung",
+      "Autobahn (album)",
+      "The Tutor (Brecht)",
+      "Melody Cruise (film)"
+    ],
+    "post_rerank_titles": [
+      "The Flight Across the Ocean",
+      "Pacific Mozart Ensemble",
+      "Zeitoper",
+      "Der Widersp\u00e4nstigen Z\u00e4hmung",
+      "Nico van der Meel"
+    ],
+    "demoted_titles": [
+      "Kurt Weill"
+    ],
+    "final_context": [
+      "The Flight Across the Ocean\n\nThe Flight across the Ocean (\"Der Ozeanflug\") is a \"Lehrst\u00fcck\" by the German dramatist Bertolt Brecht, inspired by \"We\", Charles Lindbergh's 1927 account of his transatlantic flight.  Written for the Baden-Baden Music Festival, it was originally entitled \"Lindbergh's Flight\" (\"Der Lindberghflug\") and premiered in 1929 with music by Kurt Weill and Paul Hindemith in a broadcast by the Southwest German Radio Orchestra under the direction of Hermann Scherchen.",
+      "Pacific Mozart Ensemble\n\nPacific Edge Voices (formerly The Pacific Mozart Ensemble (PME)) is a volunteer choral organization based in Berkeley, CA.  The group was formed to provide a chorus of professional quality for highly skilled and experienced singers who did not wish to make singing a full-time profession.  It was to be large enough to perform the major concert literature, but small enough to remain highly selective.  PEV presents a wide range of choral musical styles, including, but not limited to, traditional choral literature, new works by contemporary composers and a cappella jazz and pop.  PEV performs at least three self-produced concerts sets each year, along with various collaborations, often with prominent artists including Dave Brubeck, Meredith Monk, Kent Nagano & Sufjan Stevens.  The first and second concerts of the year (typically Nov and March) are classically oriented programs.  Over the years these programs have tended toward 20th-century composers.  The chorus has become known around the San Francisco Bay Area for its innovative programming.  A particular highlight came in 2002 when the chorus performed Kurt Weill\u2019s Der Lindberghflug alongside works by Philip Glass, Meredith Monk and David Lang.  The concert was presented in the East Bay on the aircraft carrier Hornet and in San Francisco in the newly constructed Aviation Museum at SFO.  The 3rd concert set each year is an all a cappella \u2018pops\u2019 concert featuring the group in various formations from 2 up to 50, performing arrangements of jazz, pop, rock, & folk tunes.",
+      "Zeitoper\n\nZeitoper (German: \"opera of the time\") was a short-lived genre of opera associated with Weimar Germany.  It is not known when or by whom the term was coined, but by 1928 Kurt Weill (\"Zeitoper\" in \"Melos\") was able to complain that it was more a slogan than a description.  Like \"opera buffa\" it used contemporary settings and characters, comic or at least satiric plots ('s \"Maschinist Hopkins\" is a sole tragic example) and aimed at musical accessibility.  Two distinguishing characteristics are a tendency to incorporate modern technology (\"Jonny spielt auf\": trains, \"Der Lindberghflug\": airplanes, \"Von Heute auf Morgen\": telephones, and even elevators) and frequent allusions to popular music, especially jazz.  This last, more than any social satire, earned the suspicion of the political right and ensured that it would not survive into the Nazi era.",
+      "Der Widersp\u00e4nstigen Z\u00e4hmung\n\nDer Widersp\u00e4nstigen Z\u00e4hmung (also: Der Widerspenstigen Z\u00e4hmung ) (English: \"The Taming of the Shrew\") is a German-language comic opera in four acts by the German composer Hermann Goetz.  It was written between 1868 and 1872 and first performed at the National Theatre Mannheim on 11 October 1874 under the conductor Ernst Frank.  The libretto, by and the composer, is based on Shakespeare's \"The Taming of the Shrew\".  The style of the opera shows Goetz turning away from the musical ideas of Richard Wagner towards the classicism of Mozart.  \"Der Widersp\u00e4nstigen Z\u00e4hmung \" was a huge success, not only in Germany but in the United States and in Great Britain, where it received high praise from George Bernard Shaw.",
+      "Nico van der Meel\n\nNico van der Meel is a Dutch tenor.  He made his debut with the Concertgebouw Orchestra during the 1987/1988 season and made a recording of Bach's \"St John Passion\", conducted by Sigiswald Kuijken.  Between 1989 and 1996, he made several tours and recordings of Bach's \"Mass in B minor\" and \"St Matthew Passion\".  He has since performed with conductors such as Nikolaus Harnoncourt, John Eliot Gardiner, Gustav Leonhardt, Peter Schreier, Jan Willem de Vriend, Helmuth Rilling, Michel Corboz and Sir Colin Davis.  He has also performed in a number of operatic roles, including Alfred in \"Die Fledermaus\" by Johann Strauss, Sellem in Igor Stravinsky's \"The Rake's Progress\", Pedrillo in Mozart's \"Die Entf\u00fchrung aus dem Serail\" under Christopher Hogwood, among others.  He is a member of the group Camerata Trajectina and conducts the William Byrd Vocal Ensemble, which specializes in a cappella music from the 16th to the 20th century."
+    ],
+    "generated_answer": "Pacific Mozart Ensemble performed Kurt Weill\u2019s Der Lindberghflug in 2002."
+  },
+  {
+    "id": "5ac1a4745542991316484b82",
+    "query": "Para Hills West, South Australia lies within a city with what estimated population?",
+    "split": "dev",
+    "gold_titles": [
+      "City of Salisbury",
+      "Para Hills West, South Australia"
+    ],
+    "pre_rerank_titles": [
+      "Para Hills West, South Australia",
+      "Para Hills, South Australia",
+      "City of Salisbury",
+      "Para Hills Knights SC",
+      "Gulfview Heights, South Australia",
+      "Electoral district of Playford",
+      "Forest Hill, Victoria",
+      "Wynn Vale, South Australia",
+      "Electoral district of Florey",
+      "Forest Hill, New South Wales",
+      "Division of Makin",
+      "Wentworth, New South Wales",
+      "Forest Hill with Shotover",
+      "Forest Hill Chase Shopping Centre",
+      "Union, South Carolina",
+      "Forest Hill, Texas",
+      "Stratford, Prince Edward Island",
+      "Gamston, Rushcliffe",
+      "Forest Hill, Oxfordshire",
+      "Kings Park Speedway"
+    ],
+    "post_rerank_titles": [
+      "Para Hills West, South Australia",
+      "Para Hills, South Australia",
+      "Gulfview Heights, South Australia",
+      "Wynn Vale, South Australia",
+      "Electoral district of Playford"
+    ],
+    "demoted_titles": [
+      "City of Salisbury"
+    ],
+    "final_context": [
+      "Para Hills West, South Australia\n\nPara Hills West is a suburb of Adelaide, South Australia, and is within the City of Salisbury.  It is on the eastern side of Main North Road, opposite Parafield Airport.  The other boundaries are McIntyre Road, Bridge Road and Maxwell Road.",
+      "Para Hills, South Australia\n\nPara Hills is a residential suburb of Adelaide, South Australia.  There is a light aircraft airport close to its boundary, and numerous sporting facilities, abundant parks and schools and two medium-sized shopping centres.  Most of the suburb is in the City of Salisbury while some is in the City of Tea Tree Gully.",
+      "Gulfview Heights, South Australia\n\nGulfview Heights is a small suburb of Adelaide, South Australia and is within the City of Salisbury and City of Tea Tree Gully local government area.  It is adjacent to Wynn Vale, Salisbury East and Para Hills.",
+      "Wynn Vale, South Australia\n\nWynn Vale is an outer north-eastern suburb of Adelaide, South Australia and is located within the City of Tea Tree Gully local government area.  It is adjacent to Golden Grove, Modbury Heights, Surrey Downs, Salisbury East and Para Hills.  It is located approximately 20\u00a0km north-east of the city of Adelaide.",
+      "Electoral district of Playford\n\nPlayford is an electoral district of the House of Assembly in the Australian state of South Australia.  Named after the long serving South Australian premier Tom Playford, it is a 22.7\u00a0km\u00b2 urban electorate in Adelaide's north, taking in the suburbs of Ingle Farm, Para Hills West and Walkley Heights as well as parts of Gepps Cross, Gulfview Heights, Northfield, Para Hills, Para Vista, Pooraka and Valley View."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5adc597d55429947ff17392f",
+    "query": "In what year was the narrator of \"Blackadder's Christmas Carol\" born?",
+    "split": "dev",
+    "gold_titles": [
+      "Blackadder's Christmas Carol",
+      "Hugh Laurie"
+    ],
+    "pre_rerank_titles": [
+      "Blackadder's Christmas Carol",
+      "A Christmas Carol (1999 film)",
+      "A Christmas Carol",
+      "The Chimes",
+      "The Muppet Christmas Carol",
+      "Carrott's Lib",
+      "John Braddocke",
+      "Alistair Grant",
+      "Oliver Reed",
+      "Joe Orton",
+      "A Klingon Christmas Carol",
+      "Colin Blakely",
+      "Malcolm Gets",
+      "Hugh Laurie",
+      "Jenny Agutter",
+      "Christopher Gibbs",
+      "The Ruffian on the Stair",
+      "Jon English",
+      "Richard Aldington",
+      "Peter Bardens"
+    ],
+    "post_rerank_titles": [
+      "Blackadder's Christmas Carol",
+      "A Christmas Carol (1999 film)",
+      "A Christmas Carol",
+      "The Muppet Christmas Carol",
+      "The Chimes"
+    ],
+    "demoted_titles": [
+      "Hugh Laurie"
+    ],
+    "final_context": [
+      "Blackadder's Christmas Carol\n\nBlackadder's Christmas Carol is a one-off episode of \"Blackadder\", a parody of Charles Dickens' \"A Christmas Carol\".  It is set between \"Blackadder the Third\" (1987) and \"Blackadder Goes Forth\" (1989), and is narrated by Hugh Laurie.  Produced by the BBC, it was first broadcast on BBC1 on 23 December 1988.",
+      "A Christmas Carol (1999 film)\n\nA Christmas Carol is a 1999 British-American made-for-television film adaptation of Charles Dickens' famous novel \"A Christmas Carol\" that was first televised December 5, 1999 on TNT.  It was directed by David Jones and stars Patrick Stewart as Ebenezer Scrooge and Richard E. Grant as Bob Cratchit.  The film was produced after Patrick Stewart performed a series of successful theatrical readings of \"A Christmas Carol\" on Broadway and in London.",
+      "A Christmas Carol\n\nA Christmas Carol in Prose, Being a Ghost-Story of Christmas, commonly known as A Christmas Carol, is a novella by Charles Dickens, first published in London by Chapman & Hall in 1843; the first edition was illustrated by John Leech.  \"A Christmas Carol\" tells the story of Ebenezer Scrooge, an old miser who is visited by the ghost of his former business partner Jacob Marley and the Ghosts of Christmas Past, Present and Yet to Come.  After their visits Scrooge is transformed into a kinder, gentler man.",
+      "The Muppet Christmas Carol\n\nThe Muppet Christmas Carol is a 1992 American-British musical fantasy comedy-drama film and an adaptation of Charles Dickens's 1843 novel \"A Christmas Carol\".  It is the fourth in a series of live-action musical films featuring The Muppets, with Michael Caine starring as Ebenezer Scrooge.  Although it is a comedic film with contemporary songs, \"The Muppet Christmas Carol\" otherwise follows Dickens's original story closely.  The film was produced and directed by Brian Henson for Jim Henson Productions and released by Walt Disney Pictures.",
+      "The Chimes\n\nThe Chimes: A Goblin Story of Some Bells that Rang an Old Year Out and a New Year In, a short novel by Charles Dickens, was written and published in 1844, one year after \"A Christmas Carol\" and one year before \"The Cricket on the Hearth\".  It is the second in his series of \"Christmas books\": five short books with strong social and moral messages that he published during the 1840s.  In addition to \"A Christmas Carol\" and \"The Cricket on the Hearth\", the Christmas books include \"The Battle of Life\" (1846) and \"The Haunted Man and the Ghost's Bargain\" (1848)."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ae70ed7554299572ea546a1",
+    "query": "Victor Varnada directed Twisted Fortune, which starred which brother of Eddie Murphy?",
+    "split": "dev",
+    "gold_titles": [
+      "Charlie Murphy",
+      "Twisted Fortune"
+    ],
+    "pre_rerank_titles": [
+      "Twisted Fortune",
+      "Eddie Murphy Raw",
+      "Eddie Murphy Delirious",
+      "Coming to America",
+      "Charlie Murphy",
+      "Life (1999 film)",
+      "Greatest Comedy Hits",
+      "The PJs",
+      "Philip Michael Thomas",
+      "Nicole Mitchell Murphy",
+      "Cuba Gooding Jr.",
+      "All I Fuckin' Know",
+      "Brittany Murphy",
+      "Beyond Vaudeville",
+      "Funny Bones",
+      "Guard Brothers",
+      "Dayton's Devils",
+      "That Darn Cat (1997 film)",
+      "Elephant Boy (film)",
+      "Don Johnson"
+    ],
+    "post_rerank_titles": [
+      "Twisted Fortune",
+      "Life (1999 film)",
+      "Coming to America",
+      "Eddie Murphy Delirious",
+      "Eddie Murphy Raw"
+    ],
+    "demoted_titles": [
+      "Charlie Murphy"
+    ],
+    "final_context": [
+      "Twisted Fortune\n\nTwisted Fortune is a black comedy about a bumbling small-time crook (played by Charlie Murphy) who finds a bottle cap worth $1,000,000 while robbing a convenience store.  The comedy also features Ike Barinholtz and Jordan Peele (both of \"Mad TV\"), supermodel Carol Alt, comedians Donnell Rawlings and Dave Attell, and actress Davida Williams.  It was directed by comedian Victor Varnado (\"End of Days\"), who also acted in the movie.  The screenplay was written by Jim Yoakum (who worked with Monty Python's Graham Chapman), and by Paul Sapiano.  It was released in 2007 and is listed as having been filmed in New York City in the same year.  It was distributed by Warner Bros.",
+      "Life (1999 film)\n\nLife is a 1999 American comedy-drama film written by Robert Ramsey & Matthew Stone and directed by Ted Demme.  The film stars Eddie Murphy and Martin Lawrence.  It is the second film that Eddie Murphy and Martin Lawrence have worked on, the first being \"Boomerang\".  The supporting cast includes Obba Babatund\u00e9, Bernie Mac, Anthony Anderson, Miguel A. N\u00fa\u00f1ez Jr., Bokeem Woodbine, Guy Torry and Barry Shabaka Henley.  The film's format is a story being told by an elderly inmate about two of his friends, who are both wrongly convicted of murder and given a life sentence in prison.  The film was the last R-rated role to date for Eddie Murphy, who has stuck mainly to family-friendly films since.",
+      "Coming to America\n\nComing to America is a 1988 American romantic comedy film directed by John Landis, and based on a story originally created by Eddie Murphy, who also starred in the lead role.  The film also co-stars Arsenio Hall, James Earl Jones, Shari Headley and John Amos.  The film was released in the United States on June 29, 1988.  Eddie Murphy plays Akeem Joffer, the crown prince of the fictional African nation of Zamunda, who comes to the United States in the hopes of finding a woman he can marry.",
+      "Eddie Murphy Delirious\n\nDelirious (1983) is an American stand-up comedy television special directed by Bruce Gowers, written by and starring Eddie Murphy.  The comedy became a TV Special for HBO released August 30, 1983.  The 70-minute film became Eddie Murphy's first feature stand-up film, becoming the predecessor to the wide theatrical release in 1987, \"Eddie Murphy Raw\".  The stand-up was also released as an album on October 24, 1983 titled \"\"\"\", which won Grammy for Best Comedy Album at the 1984 Grammy Awards.",
+      "Eddie Murphy Raw\n\nEddie Murphy Raw is a 1987 American stand-up comedy film starring Eddie Murphy and directed by Robert Townsend.  It was Murphy's second feature stand-up comedy film, following \"Eddie Murphy Delirious\".  However, unlike \"Delirious\", \"Raw\" received a wide theatrical release film.  The 90-minute show was filmed in Manhattan New York City's Felt Forum, a venue in the Madison Square Garden complex.  To this day, \"Raw\" is the #1 stand-up film of all time box office, making $50.5 million worldwide.  The film was released in the United States on December 18, 1987."
+    ],
+    "generated_answer": "Victor Varnado directed Twisted Fortune, which starred Charlie Murphy, who is Eddie Murphy's brother."
+  },
+  {
+    "id": "5a74a8fa55429929fddd8497",
+    "query": "After his curacy at the village that is a suburb of Scunthorpe, who was Industrial Chaplain to the Bishop of Lincoln?",
+    "split": "dev",
+    "gold_titles": [
+      "Bill Dudman",
+      "Frodingham, Lincolnshire"
+    ],
+    "pre_rerank_titles": [
+      "Bill Dudman",
+      "John Gathercole",
+      "William Everingham",
+      "Alfred Hurley",
+      "Harold Buxton",
+      "Randolph Wise",
+      "Frodingham, Lincolnshire",
+      "Ernest Holmes (priest)",
+      "John Braddocke",
+      "Philip Huggins",
+      "Lincoln College (Illinois)",
+      "Spalding War Memorial",
+      "John Elsworthy",
+      "Karl-Heinz Schnibbe",
+      "Devon County War Memorial",
+      "Ernle baronets",
+      "Chester Brewer",
+      "Gamston, Rushcliffe",
+      "M. P. Shiel",
+      "Matthew F. Hale"
+    ],
+    "post_rerank_titles": [
+      "Bill Dudman",
+      "John Gathercole",
+      "William Everingham",
+      "Ernest Holmes (priest)",
+      "Randolph Wise"
+    ],
+    "demoted_titles": [
+      "Frodingham, Lincolnshire"
+    ],
+    "final_context": [
+      "Bill Dudman\n\nDudman was educated at King's College, Taunton; the University of Hull and Lincoln Theological College.  After three years in the Royal Navy he was ordained Deacon in 1952; and Priest in 1953.  After curacies at Shiregreen,Wombwell and Frodingham he was Industrial Chaplain to the Bishop of Lincoln from 1957 to 1971.  He was Fourth Canon Residentiary of Lincoln Cathedral from 1971; and its Treasurer from 1975.",
+      "John Gathercole\n\nGathercole was educated at The Judd School, Tonbridge and Fitzwilliam College, Cambridge; and ordained after a period of study at Ridley Hall, Cambridge in 1963.  After curacies in Durham and Croxdale he was Social and Industrial Adviser to the Bishop of Durham from 1967 to 1970.  He was the Industrial Chaplain at Redditch from 1970 to 1987; Rural Dean of Bromsgrove from 1978 to 1985; Team Leader and Senior Chaplain to the Worcester Industrial Mission from 1985 to 1991; Rural Dean of Droitwich from 2007 to 2008; and a Member of the General Synod of the Church of England from 1995 to 2001.",
+      "William Everingham\n\nHe studied for the priesthood at Lincoln Theological College and was ordained Deacon in 1879; and Priest in 1880.  After a curacy in Diss he served as a Chaplain to the Forces in Singapore, Hong Kong and Malacca.  He was Missioner of the Diocese of Salisbury from 1890 to 1900; and Chaplain to the Bishop of Bristol from 1900 until 1904 when he became that diocese's Missioner, a post he held until his appointment as Archdeacon.",
+      "Ernest Holmes (priest)\n\nHolmes was ordained in 1876.  He began his career with a curacy in Rugeley after which he was Chaplain to the Lord Bishop of Cape Town and then the Lord Bishop of Oxford.  Following this he was Vicar of Sonning from July 1901 and then Chaplain to Queen Alexandra.  He was Archdeacon of London from 1911 to 1930.",
+      "Randolph Wise\n\nEducated at St Olave's and St Saviour's Grammar School he served with the RNVR from 1943 to 1947.  After studying for a degree at The Queen's College, Oxford,he was ordained in 1952 and began his career with a curacy at Lady Margaret, Walworth.  He was the Vicar of Stocksbridge from 1960 to 1966 and then the Bishop of London\u2019s Industrial Chaplain until 1972 when he became Guild Vicar of St Botolph, Aldersgate.  From 1976 to 1981 he was Rector of Notting Hill."
+    ],
+    "generated_answer": "After his curacy at Frodingham, which is a suburb of Scunthorpe, Bill Dudman was the Industrial Chaplain to the Bishop of Lincoln from 1957 to 1971."
+  },
+  {
+    "id": "5ae6363b55429929b0807af0",
+    "query": "When was the defending titlist of 2009\u201310 Biathlon World Cup \u2013 Pursuit Men born? ",
+    "split": "dev",
+    "gold_titles": [
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Men",
+      "Ole Einar Bj\u00f8rndalen"
+    ],
+    "pre_rerank_titles": [
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Men",
+      "2010\u201311 Biathlon World Cup \u2013 Pursuit Men",
+      "2008\u201309 Biathlon World Cup \u2013 Pursuit Men",
+      "2011\u201312 Biathlon World Cup \u2013 Pursuit Men",
+      "2009\u201310 Biathlon World Cup \u2013 Individual Men",
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Women",
+      "2009\u201310 Biathlon World Cup \u2013 Relay Men",
+      "2009\u201310 Biathlon World Cup \u2013 Individual Women",
+      "2009\u201310 Biathlon World Cup \u2013 Relay Women",
+      "Ole Einar Bj\u00f8rndalen",
+      "Andy Finch",
+      "1996 Italian Open \u2013 Men's Doubles",
+      "1995 Open 13 \u2013 Doubles",
+      "Tomas Olsson",
+      "1996 Davidoff Swiss Indoors \u2013 Doubles",
+      "Kasper Hvidt",
+      "1995 Kremlin Cup \u2013 Singles",
+      "1983 Wimbledon Championships \u2013 Men's Doubles",
+      "2012 BMW Open \u2013 Doubles",
+      "Han Jong-in"
+    ],
+    "post_rerank_titles": [
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Men",
+      "2008\u201309 Biathlon World Cup \u2013 Pursuit Men",
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Women",
+      "2010\u201311 Biathlon World Cup \u2013 Pursuit Men",
+      "2009\u201310 Biathlon World Cup \u2013 Individual Men"
+    ],
+    "demoted_titles": [
+      "Ole Einar Bj\u00f8rndalen"
+    ],
+    "final_context": [
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Men\n\nThe 2009\u201310 Biathlon World Cup \u2013 Pursuit Men started on December 13, 2009 in Hochfilzen and finished on March 20, 2010 in Oslo.  Defending titlist is Ole Einar Bj\u00f8rndalen of Norway.",
+      "2008\u201309 Biathlon World Cup \u2013 Pursuit Men\n\nThe 2008-09 Biathlon World Cup/Pursuit Men started at Sunday December 7, 2008 in \u00d6stersund and will finish Saturday March 28, 2009 in Khanty-Mansiysk.  Defending titlist is Ole Einar Bj\u00f8rndalen of Norway.",
+      "2009\u201310 Biathlon World Cup \u2013 Pursuit Women\n\nThe 2009\u201310 Biathlon World Cup \u2013 Pursuit Women started on December 13, 2009 in Hochfilzen and finished on March 20, 2010 in Oslo.  Defending titlist is Kati Wilhelm of Germany.",
+      "2010\u201311 Biathlon World Cup \u2013 Pursuit Men\n\nThe 2010\u201311 Biathlon World Cup \u2013 Pursuit Men will start at Sunday December 5, 2009 in \u00d6stersund and will finish Saturday March 19, 2011 in Oslo.  Defending titlist is Martin Fourcade of France.",
+      "2009\u201310 Biathlon World Cup \u2013 Individual Men\n\nThe 2009\u201310 Biathlon World Cup \u2013 Individual Men will start at Thursday December 3, 2009 in \u00d6stersund and will finish Thursday February 18, 2009 in Vancouver at the olympic Biathlon event.  Defending titlist is Michael Greis of Germany."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ade4da055429939a52fe878",
+    "query": "My Neighbor Totoro was produced by a Japanese animation film studio founded in what year?",
+    "split": "dev",
+    "gold_titles": [
+      "My Neighbor Totoro",
+      "Studio Ghibli"
+    ],
+    "pre_rerank_titles": [
+      "My Neighbor Totoro",
+      "Studio Ghibli",
+      "Short films by Studio Ghibli",
+      "Makiko Futaki",
+      "Ghibli Museum",
+      "Ufotable",
+      "CoMix Wave Films",
+      "Azumi Inoue",
+      "First Human Giatrus",
+      "Ayako Wakao",
+      "Lullaby of the Earth",
+      "Fantoma Films",
+      "Katri, Girl of the Meadows",
+      "Jokyo (film)",
+      "Ayakashi: Samurai Horror Tales",
+      "Little Lulu and Her Little Friends",
+      "Yasuzo Masumura",
+      "Motown Motion Picture Studios",
+      "A Wife Confesses",
+      "List of Walt Disney Pictures films"
+    ],
+    "post_rerank_titles": [
+      "My Neighbor Totoro",
+      "Makiko Futaki",
+      "Ghibli Museum",
+      "Azumi Inoue",
+      "Short films by Studio Ghibli"
+    ],
+    "demoted_titles": [
+      "Studio Ghibli"
+    ],
+    "final_context": [
+      "My Neighbor Totoro\n\nMy Neighbor Totoro (Japanese: \u3068\u306a\u308a\u306e\u30c8\u30c8\u30ed , Hepburn: Tonari no Totoro ) is a 1988 Japanese animated fantasy film written and directed by Hayao Miyazaki and produced by Studio Ghibli.  The film \u2013 which stars the voice actors Noriko Hidaka, Chika Sakamoto, and Hitoshi Takagi \u2013 tells the story of the two young daughters (Satsuki and Mei) of a professor and their interactions with friendly wood spirits in postwar rural Japan.  The film won the Animage Anime Grand Prix prize and the Mainichi Film Award and Kinema Junpo Award for Best Film in 1988.  It also received the Special Award at the Blue Ribbon Awards in the same year.",
+      "Makiko Futaki\n\nMakiko Futaki (June 19, 1958 \u2013 May 13, 2016) was a Japanese animator best known for her work at Studio Ghibli for more than thirty years.  Futaki, who joined Studio Ghibli in 1981, worked on all of Hayao Miyazaki's animated feature films, beginning with \"Nausica\u00e4 of the Valley of the Wind\" in 1984.  Her best known Studio Ghibli's productions include \"My Neighbor Totoro\" (1988), \"Princess Mononoke\" (1997), \"Spirited Away\" (2001), which won an Academy Award for Best Animated Feature, and \"Howl's Moving Castle\" (2004).  Her last film credit was Hiromasa Yonebayashi's \"When Marnie Was There\" (2014), which is Studio Ghibli's final feature film to date.",
+      "Ghibli Museum\n\nThe Ghibli Museum (\u4e09\u9df9\u306e\u68ee\u30b8\u30d6\u30ea\u7f8e\u8853\u9928 , Mitaka no Mori Jiburi Bijutsukan , Mitaka Forest Ghibli Museum) is a museum showcasing the work of the Japanese animation studio Studio Ghibli.  It is located in Inokashira Park in Mitaka, a western city of Tokyo, Japan.  The museum combines features of a children's museum, technology museum, and a fine arts museum, and is dedicated to the art and technique of animation.  Some features include a replica of the Catbus from \"My Neighbor Totoro\" (1988), a caf\u00e9, bookstore, rooftop garden, and a theater for exclusive short films by Studio Ghibli.",
+      "Azumi Inoue\n\nAzumi Inoue (\u4e95\u4e0a \u3042\u305a\u307f or \u4e95\u4e0a\u674f\u7f8e , Inoue Azumi , born February 10, 1965 in Kanazawa, Ishikawa Prefecture, Japan) is a Japanese singer.  She graduated from Yugakkan High School in Kanazawa.  She is best known for singing the opening and ending theme songs for the Hayao Miyazaki film \"My Neighbor Totoro\": \"Sanpo\" and \"My Neighbor Totoro\".  She is known for having a clear, light voice.",
+      "Short films by Studio Ghibli\n\nStudio Ghibli is a Japanese animation film studio founded in 1985.  In addition to producing 18 feature films, the studio has produced several short films, including commercials, films for the Ghibli Museum, music videos, and works released directly to video."
+    ],
+    "generated_answer": "My Neighbor Totoro was produced by Studio Ghibli, which was founded in 1985."
+  },
+  {
+    "id": "5ae7940c55429952e35ea984",
+    "query": "What is the name of shipping magnate M\u00e6rsk Mc-Kinney M\u00f8ller' father?",
+    "split": "dev",
+    "gold_titles": [
+      "M\u00e6rsk Mc-Kinney M\u00f8ller",
+      "M\u00f8ller Centre"
+    ],
+    "pre_rerank_titles": [
+      "M\u00e6rsk Mc-Kinney M\u00f8ller",
+      "Peter M\u00e6rsk M\u00f8ller",
+      "Arnold Peder M\u00f8ller",
+      "Arnold Peter M\u00f8ller",
+      "Ane M\u00e6rsk Mc-Kinney Uggla",
+      "M\u00e6rsk Mc-Kinney M\u00f8ller (ship)",
+      "A. P. M\u00f8ller School",
+      "M\u00f8ller Centre",
+      "John de Mol Jr.",
+      "Bramsl\u00f8kke",
+      "Aonghus M\u00f3r",
+      "Les McAteer",
+      "Sisse Graum J\u00f8rgensen",
+      "M. P. Shiel",
+      "Gamlehaugen",
+      "Hans Bocksberger der \u00c4ltere",
+      "Kasper Schmeichel",
+      "Ulrich Fugger the Younger",
+      "Raimund Harmstorf",
+      "Pieter van Musschenbroek"
+    ],
+    "post_rerank_titles": [
+      "M\u00e6rsk Mc-Kinney M\u00f8ller",
+      "Peter M\u00e6rsk M\u00f8ller",
+      "Arnold Peder M\u00f8ller",
+      "Ane M\u00e6rsk Mc-Kinney Uggla",
+      "Arnold Peter M\u00f8ller"
+    ],
+    "demoted_titles": [
+      "M\u00f8ller Centre"
+    ],
+    "final_context": [
+      "M\u00e6rsk Mc-Kinney M\u00f8ller\n\nArnold M\u00e6rsk Mc-Kinney M\u00f8ller (13 July 1913 \u2013 16 April 2012) was a Danish shipping magnate.  He was a longtime figure at A.P. Moller \u2013 Maersk Group, which was founded by his father.",
+      "Peter M\u00e6rsk M\u00f8ller\n\nPeter M\u00e6rsk M\u00f8ller (22 September 1836 \u2013 9 February 1927) was a sea captain who perhaps is best known as the father of Arnold Peter M\u00f8ller, founder of the Maersk corporation, and grandfather of M\u00e6rsk Mc-Kinney M\u00f8ller, who made Maersk the largest container ship operator and supply vessel operator in the world.",
+      "Arnold Peder M\u00f8ller\n\nArnold Peder M\u00f8ller more known as A.P. M\u00f8ller (2 October 1876 in Drag\u00f8r \u2013 12 June 1965 in Copenhagen, buried at Hellerup Cemetery.  He was the fifth son out of nine and had three sisters as well.  His father was Sea Captain Peter M\u00e6rsk M\u00f8ller.  And he became the father of M\u00e6rsk Mc-Kinney M\u00f8ller.",
+      "Ane M\u00e6rsk Mc-Kinney Uggla\n\nAne M\u00e6rsk Mc-Kinney Uggla (born 3 July 1948), often referred to as Ane Uggla, is a Swedish-Danish business executive and the youngest daughter of M\u00e6rsk Mc-Kinney M\u00f8ller.  Since 2012 she has chaired the A.P. M\u00f8ller Foundation which owns the controlling stake in the Maersk Group, the world's largest container-ship and supply-vessel operator.  She is considered to be one of the most powerful women in Denmark.",
+      "Arnold Peter M\u00f8ller\n\nArnold Peter M\u00f8ller, commonly known as A. P. M\u00f8ller, (2 October 1876 Drag\u00f8r \u2013 12 June 1965 Copenhagen) was a Danish shipping magnate, businessman who was the founder of the A.P. Moller-Maersk Group in 1904."
+    ],
+    "generated_answer": "The name of M\u00e6rsk Mc-Kinney M\u00f8ller's father is Arnold Peder M\u00f8ller, also known as A.P. M\u00f8ller."
+  },
+  {
+    "id": "5ab78edc5542995dae37e95c",
+    "query": "Where is the school that Tyler Kalinoski went to located?",
+    "split": "dev",
+    "gold_titles": [
+      "Olathe East High School",
+      "Tyler Kalinoski"
+    ],
+    "pre_rerank_titles": [
+      "Tyler Kalinoski",
+      "Tyler School of Art",
+      "Tyler Consolidated High School",
+      "Woodville High School (Texas)",
+      "Calvin Tyler Scott",
+      "Harvest Time Christian Academy",
+      "Galleria at Tyler",
+      "Morthland College",
+      "Lincoln College (Illinois)",
+      "New International School (Tokyo)",
+      "Shawnee Heights USD 450",
+      "Macalester College",
+      "Pottsville Area School District",
+      "Valley Gardens Middle School",
+      "Olathe East High School",
+      "Lincoln Memorial University",
+      "Tompkinsville, Kentucky",
+      "Middlebourne Historic District",
+      "Museum of Plaster Casts (Thessaloniki)",
+      "East Haven High School"
+    ],
+    "post_rerank_titles": [
+      "Tyler Kalinoski",
+      "Tyler School of Art",
+      "Tyler Consolidated High School",
+      "Harvest Time Christian Academy",
+      "Calvin Tyler Scott"
+    ],
+    "demoted_titles": [
+      "Olathe East High School"
+    ],
+    "final_context": [
+      "Tyler Kalinoski\n\nTyler Kalinoski (born December 19, 1992) is an American basketball player for Antwerp Giants in the Belgian League.  Kalinoski was a McDonald\u2019s All-American nominee as a senior at Olathe East High School in Kansas and completed his college career for the Davidson Wildcats.  He was named Atlantic 10 Conference Men's Basketball Player of the Year in 2015.",
+      "Tyler School of Art\n\nThe Stella Elkins Tyler School of Art, also known as Tyler School of Art, is an art school at Temple University.  The school was founded by sculptors Stella Elkins Tyler (of the Elkins/Widener family) and Boris Blai on a separate 14-acre estate in Elkins Park.  In 2009, Tyler opened the doors to a new facility located on Temple's Main Campus.  An allocation of $61.5 million from the Commonwealth of Pennsylvania provided the cornerstone financial support for the new 255,000 square foot building, designed by award-winning architect Carlos Jimenez.",
+      "Tyler Consolidated High School\n\nTyler Consolidated High School (TCHS) is a public secondary school in Sistersville, West Virginia, United States.  It is part of the Tyler County Schools district and is located at 1993 Silver Knight Drive.  The school was formed in 1993 when students from Sistersville High School and Tyler County High School consolidated to form one county high school.",
+      "Harvest Time Christian Academy\n\nHarvest Time Christian Academy is a coeducational, private school located in Tyler, Texas.  Founded in 2010 as a Christian ministry of the Harvest Time Church of Tyler, the school accepts students from Pre-K to 12th grade.",
+      "Calvin Tyler Scott\n\nCalvin Tyler Scott is a Canadian basketball player for the UPEI Panthers.  Tyler Scott was born and raised in Halifax, Nova Scotia.  Tyler Scott attended Halifax West High School and was the top scorer for the Halifax West Warriors.  After graduating from Halifax West, Tyler Scott attended Lee Academy, a prep school in Maine.  After Lee Academy, Tyler Scott went to Acadia University in New Minas, where he averaged 11.7 points per game, after realizing Acadia wasn't where he felt 100% comfortable he committed to UPEI with Tim Kendrick.  At UPEI Tyler Scott went on to average 23 points per game in his first year and became a first team all Canadian and during his second and third year at UPEI, Tyler Scott was named second team all star and was 2nd in scoring in the AUS and 1st in scoring in his 5th year.  On February 26, 2017, Tyler Scott made it into top 5 AUS scoring of all time.  During his 5th year Tyler Scott also passed 1700 career points. *"
+    ],
+    "generated_answer": "Tyler Kalinoski completed his college career for the Davidson Wildcats, which is located in Davidson, North Carolina."
+  },
+  {
+    "id": "5a79fac85542996c55b2dcc1",
+    "query": "The Cura\u00e7ao Centre for Correction and Detention changed its name to Sentro di Detenshon i Korekshon K\u00f2rsou at this event which saw the dissolution of a Caribbean country on what date?",
+    "split": "dev",
+    "gold_titles": [
+      "Cura\u00e7ao Centre for Correction and Detention",
+      "Dissolution of the Netherlands Antilles"
+    ],
+    "pre_rerank_titles": [
+      "Cura\u00e7ao Centre for Correction and Detention",
+      "Cura\u00e7ao and Dependencies",
+      "Dissolution of the Netherlands Antilles",
+      "Cura\u00e7ao general election, 2012",
+      "Cura\u00e7ao",
+      "Cura\u00e7ao Football Federation",
+      "Party Workers' Liberation Front 30 May",
+      "Cura\u00e7ao Sekshon Pag\u00e1",
+      "Cura\u00e7ao national football team",
+      "Himno di K\u00f2rsou",
+      "International Tenerife Memorial March 27, 1977",
+      "Tranquilandia",
+      "Recognition of Customary Marriages Act, 1998",
+      "Tenerife airport disaster",
+      "California Reentry Program",
+      "Huis ten Bosch (disambiguation)",
+      "Tenerife Airport",
+      "Cartoon Network (Portugal)",
+      "KDCU-DT",
+      "Battle of Guadeloupe (1779)"
+    ],
+    "post_rerank_titles": [
+      "Cura\u00e7ao Centre for Correction and Detention",
+      "Cura\u00e7ao and Dependencies",
+      "Cura\u00e7ao Football Federation",
+      "Cura\u00e7ao",
+      "Himno di K\u00f2rsou"
+    ],
+    "demoted_titles": [
+      "Dissolution of the Netherlands Antilles"
+    ],
+    "final_context": [
+      "Cura\u00e7ao Centre for Correction and Detention\n\nCura\u00e7ao Centre for Correction and Detention (Papiamento: \"Sentro di Detenshon i Korekshon K\u00f2rsou\", SDKK; Dutch: \"Centrum voor Detentie en Correctie Cura\u00e7ao\") is the only prison on the Caribbean island of Cura\u00e7ao.  Since the construction of the prison in 1960 the prison has also been known as the Koraal Specht-prison, after the name of the neighbourhood it is located in.  After renovations around the year 2001 the prison changed its name to Bon Futuro prison, meaning good future.  At the Dissolution of the Netherlands Antilles on 10 October 2010 the prison changed its name once more and became the Sentro di Detenshon i Korekshon K\u00f2rsou.  During its existence the prison has been noted for ill treatment of prisoners and poor conditions.  International, Dutch, Antillean and Cura\u00e7aoan investigations have found problems frequently.  As of December 2014 the facility holds around 400 prisoners.",
+      "Cura\u00e7ao and Dependencies\n\nThe Colony of Cura\u00e7ao and Dependencies (Dutch: \"Kolonie Cura\u00e7ao en onderhorigheden\" ; Papiamento: \"Kolonia di K\u00f2rsou i dependensianan\" ) was a Dutch colony from 1815 until 1828 and from 1845 until 1936.  Between 1936 and 1948, the area was officially known as the Territory of Cura\u00e7ao (Dutch: \"Gebiedsdeel Cura\u00e7ao \"; Papiamento: \"Teritorio di K\u00f2rsou \"), and after 1948 as the Netherlands Antilles.  With the proclamation of the Charter for the Kingdom of the Netherlands on 15 December 1954, the Netherlands Antilles attained equal status with the Netherlands proper and Suriname in the overarching Kingdom of the Netherlands.",
+      "Cura\u00e7ao Football Federation\n\nCura\u00e7ao Football Federation (Papiamento: \"Federashon Futb\u00f2l K\u00f2rsou, FFK\" ) is the football association of Cura\u00e7ao.  It is the legal successor of the Netherlands Antillean Football Union, which ended with the dissolution of the Netherlands Antilles in 2010.  International matches are represented by the Cura\u00e7ao national football team.  The NAVU was renamed to FFK on 9 February 2011 after FIFA had encouraged changing the name and update statutes, like dealing with Bonaire, who belonged then to the Netherlands.",
+      "Cura\u00e7ao\n\nCura\u00e7ao ( or ; Dutch: \"Cura\u00e7ao\" , ] ; Papiamentu: \"K\u00f2rsou\") is a Lesser Antilles island country in the southern Caribbean Sea and the Dutch Caribbean region, about 65 km north of the Venezuelan coast.  It is a constituent country (Dutch: \"land\" ) of the Kingdom of the Netherlands.",
+      "Himno di K\u00f2rsou\n\nThe Anthem of Cura\u00e7ao (Papiamentu: Himno di K\u00f2rsou) is the national anthem of Cura\u00e7ao.  It consists of eight stanzas, although only the first and last two are commonly sung.  Its theme is best summed up by the first stanza, praising the grandeur of Cura\u00e7ao, as small as the island may be."
+    ],
+    "generated_answer": "The Cura\u00e7ao Centre for Correction and Detention changed its name to Sentro di Detenshon i Korekshon K\u00f2rsou at the event which saw the dissolution of the Netherlands Antilles on 10 October 2010."
+  },
+  {
+    "id": "5ac0e0e25542997d64295a6f",
+    "query": "Dionne Bunsha worked most recently for the magazine published by what company?",
+    "split": "dev",
+    "gold_titles": [
+      "Dionne Bunsha",
+      "Frontline (magazine)"
+    ],
+    "pre_rerank_titles": [
+      "Dionne Bunsha",
+      "December (magazine)",
+      "Muse (children's magazine)",
+      "Sylph (magazine)",
+      "Skateboarder (magazine)",
+      "Leviathan (newspaper)",
+      "Bonnie Leman",
+      "WWE Magazine",
+      "Linda Douglass",
+      "Frontline (magazine)",
+      "The Land of Sunshine",
+      "Manga Life",
+      "Stacy Barthe",
+      "Wavelength (magazine)",
+      "Rivista Italiana Difesa",
+      "Phuuz entertainment",
+      "Robin Barton",
+      "Chink Santana",
+      "CoMix Wave Films",
+      "Shamata Anchan"
+    ],
+    "post_rerank_titles": [
+      "Dionne Bunsha",
+      "Rivista Italiana Difesa",
+      "Muse (children's magazine)",
+      "Manga Life",
+      "Stacy Barthe"
+    ],
+    "demoted_titles": [
+      "Frontline (magazine)"
+    ],
+    "final_context": [
+      "Dionne Bunsha\n\nDionne Bunsha is an award-winning journalist from Mumbai, India, who has written about suicide deaths among farmers, religious strife in India, human rights, threats to the Indian environment and a range of other crucial issues.  She worked most recently for \"Frontline\" magazine.  Bunsha is the author of \"\" (2006).",
+      "Rivista Italiana Difesa\n\nRivista Italiana Difesa (\"RID\"; meaning \"Italian Defence Magazine\" in English) is an Italian military magazine published by Coop Giornalistica La Riviera, from Chiavari (Liguria).  Founded in 1982, has recently reached 25 years of activity with a silver cover.  The magazine is published eleven times a year.  The field of interests are about military and geostrategical analysis.  Many articles were published with over 10 pages length, among them many aircraft designs analysis (such as MiG-31 in April 1992, Tu-22M in 1995, Su-24 in October 1996, AMX in 1993 and 1998, C-27J in April 2000).  The magazine's former director was Giovanni Lazzari; the present director is Pietro Batacchi.",
+      "Muse (children's magazine)\n\nMuse is a children's magazine published by Carus Publishing, the publishers of \"Cricket\".  Launched in January 1997, it is published in Chicago, Illinois, and has readers throughout the United States and around the world.  From 1997 to 2006, it was published in collaboration between \"Cricket\" and \"Smithsonian\".  Recommended for ages nine and above, it features articles about science, history, and the arts.  Nine cartoon characters, known as the Muses, used to appear in the margins throughout the magazine as well as in the Kokopelli & Company comic strip.  \"Muse\" now has a comic named \"Parallel U\" that replaced Muse's muses, featuring new characters, as well as new content and a different layout, as they recently joined with a sister magazine, \"Odyssey\".",
+      "Manga Life\n\nManga Life (\u307e\u3093\u304c\u30e9\u30a4\u30d5 , Manga Raifu ) is a manga magazine published monthly by Takeshobo in Japan since the November 1984 issue (published in October 1984).  Its original title was Gag da (\u30ae\u30e3\u30b0\u30c0 , Gyagu da ) , and the change to \"Manga Life\" was made to better compete with \"Manga Time\", a rival magazine published by Houbunsha.  Most of the series appearing in the magazine use the yonkoma format.  The magazine is released monthly on the 17th, though it sometimes appears on shelves slightly before or after that, depending on speed of actual distribution.  \"Manga Life\" is published in B5 size, and its Japanese magazine code is 18635.",
+      "Stacy Barthe\n\nStacy Barthe (born July 19, 1985) is an American singer-songwriter from Brooklyn, New York City, New York.  She is a Grammy-nominated songwriter and signed a publishing deal to Universal Music Publishing Group by Ethiopia Habtermariam, in 2007.  Soon after, Barthe would land her first placement, \"Blur\", on Britney Spears \"Circus\" album.  Barthe has worked with artists such as Akon, Melanie Fiona, Estelle, Brandy and Sean \"Diddy\" Combs.  Penning album tracks for Katy Perry (\"Hummingbird Heartbeat\"), Kelly Rowland (\"Everywhere You Go\") and Rihanna (\"Cheers (Drink to That)\"), the latter of which hit number seven on \"Billboard\"'s Hot 100.  She has also worked with high-profile producers Hit-Boy, Cool and Dre, The Runners, Jerry 'Wonder' Duplessis, Supa Dups, Danja (producer), Dapo Torimiro and Tricky Stewart, among others."
+    ],
+    "generated_answer": "Dionne Bunsha worked most recently for \"Frontline\" magazine, but the context does not specify the company that publishes \"Frontline.\" Therefore, I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ae64ad25542995703ce8b4f",
+    "query": "What was the name of the commander who captured all of the French ships that varied in size?",
+    "split": "dev",
+    "gold_titles": [
+      "Battle of Guadeloupe (1779)",
+      "Frigate"
+    ],
+    "pre_rerank_titles": [
+      "Action of 7 October 1795",
+      "Battle of Guadeloupe (1779)",
+      "Action of 18 November 1809",
+      "Order of battle at the Battle of San Domingo",
+      "Battle of Bishops Court",
+      "Action of 2 May 1707",
+      "Battle of Texel (1694)",
+      "French destroyer Lynx",
+      "Battle of Tellicherry",
+      "Operation Dragoon",
+      "Operation Quicksilver (deception plan)",
+      "Operation Overlord",
+      "Frigate",
+      "Ray Barker",
+      "Operation Charnwood",
+      "Jacques de Bernonville",
+      "Gervais Raoul Lufbery",
+      "Battle of Svensksund",
+      "Battle of Anholt",
+      "Thomas D. Howie"
+    ],
+    "post_rerank_titles": [
+      "Action of 18 November 1809",
+      "Action of 7 October 1795",
+      "Order of battle at the Battle of San Domingo",
+      "Battle of Bishops Court",
+      "Battle of Texel (1694)"
+    ],
+    "demoted_titles": [
+      "Battle of Guadeloupe (1779)",
+      "Frigate"
+    ],
+    "final_context": [
+      "Action of 18 November 1809\n\nDespite spirited resistance from the largest British merchant ship, \"Windham\", the failure of the other Indiamen to support their leader and the size and power of the French ships forced the British to withdraw: all the HEIC ships were subsequently captured by the larger, faster French warships.  A month later, Hamelin's raiding campaign skirted disaster when a winter hurricane on the voyage back to \u00cele de France almost wrecked his flagship \"V\u00e9nus\".  \"V\u00e9nus\" only survived with the co-operation of the British prisoners aboard, who brought the ship safely to port.  Only two of the captured Indiamen were successfully brought to Ile de France: the same storm that nearly destroyed \"V\u00e9nus\" scattered the squadron and its prizes, allowing a patrolling British frigate to recapture \"Windham\" just a few miles from the French island.",
+      "Action of 7 October 1795\n\nThe Action of 7 October 1795 was a naval engagement of the French Revolutionary Wars during which a French squadron led by Rear-Admiral Joseph de Richery captured a large British convoy of thirty-one merchant vessels.  The British convoy, escorted by three ships of line and several frigates under Commodore Thomas Taylor, sailed from Gibraltar and were intercepted on 7 October by a French squadron, one of the two who managed that year to evade the British blockade of Toulon.  During the action the French ships captured a British 74-gun ship of line and all but one merchantmen.  Shortly after, they bore his prizes triumphantly in Cadiz.  Strangely it was not until 1812 when the Royal Navy decided to increase the number of escort vessels.",
+      "Order of battle at the Battle of San Domingo\n\nThe Battle of San Domingo was the last fleet engagement of the Napoleonic Wars, contested off the Southern coast of the Spanish colonial Captaincy General of Santo Domingo, then under French occupation, on 6 February 1806.  A British squadron of seven ships of the line under Vice-Admiral Sir John Thomas Duckworth surprised and destroyed a French squadron of five ships of the line led by Contre-Admiral Corentin Urbain Leiss\u00e8gues as the French sailed westwards along the San Domingo coast.  Using his superior numbers and speed, Duckworth struck at the head of the French line with his leading ships while the slower eastern division of his squadron intercepted and captured the French stragglers.  The only French ships to escape were two frigates and a corvette \u2013 three ships of the line were captured and two destroyed, including Leiss\u00e8gues' flagship, the 120-gun \"Imp\u00e9rial\".  French casualties were estimated as more than 1,500 men killed and wounded and the British suffered nearly 350 casualties in the engagement, which lasted for just over two hours.",
+      "Battle of Bishops Court\n\nThe Battle of Bishops Court, also known as The Defeat of Thurot, was a naval engagement that took place 28 February 1760, during the Seven Years' War, between three British ships and three French ships.  The French force under famed commander Fran\u00e7ois Thurot were brought to battle in the Irish sea between the Isle of Man and the coast of Ireland at 9 am.  After a close-fought action, Thurot's force was battered into submission, with his ships dismasted and reduced to a sinking condition.  Thurot was shot through the heart and died during the action.  The British took all three French ships, completing victory.",
+      "Battle of Texel (1694)\n\nThe Battle of Texel was a sea battle fought during the Nine Years' War on 29 June 1694, when a force of 7 French ships, under Jean Bart, recaptured a French convoy, which had earlier that month been taken by the Dutch, and captured 3 ships of the 8-ship escorting force under Hidde de Vries.  De Vries was captured by the French, but shortly after died of wounds."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ae616ce5542992663a4f259",
+    "query": "What are the names of the co-directors of the psychological horror film starring Emily Browning and Elizabeth Banks?",
+    "split": "dev",
+    "gold_titles": [
+      "Guard Brothers",
+      "The Uninvited (2009 film)"
+    ],
+    "pre_rerank_titles": [
+      "The Uninvited (2009 film)",
+      "Hollow (2011 horror film)",
+      "Sucker Punch (2011 film)",
+      "Wind Chill (film)",
+      "Guard Brothers",
+      "Dead Wood",
+      "Magic Magic (2013 film)",
+      "Playing House (2011 film)",
+      "Movie 43",
+      "The Comedy of Terrors",
+      "The Lost Tribe (2010 film)",
+      "Fifty Shades Darker (film)",
+      "Head Above Water",
+      "Fantoma Films",
+      "Night Moves (2013 film)",
+      "Shannon Elizabeth",
+      "Grey Gardens (2009 film)",
+      "Chris Weitz",
+      "Keeping Up with the Joneses (film)",
+      "Christopher Blauvelt"
+    ],
+    "post_rerank_titles": [
+      "The Uninvited (2009 film)",
+      "Magic Magic (2013 film)",
+      "Movie 43",
+      "Sucker Punch (2011 film)",
+      "The Lost Tribe (2010 film)"
+    ],
+    "demoted_titles": [
+      "Guard Brothers"
+    ],
+    "final_context": [
+      "The Uninvited (2009 film)\n\nThe Uninvited is a 2009 American psychological horror film directed by the Guard Brothers, and starring Emily Browning, Elizabeth Banks, Arielle Kebbel and David Strathairn.  It is a remake of the 2003 South Korean K-Horror film \"A Tale of Two Sisters\", which is in turn one of several film adaptations of the Korean folk tale Janghwa Hongryeon jeon.  The film received mixed reviews.",
+      "Magic Magic (2013 film)\n\nMagic Magic is a 2013 American-Chilean psychological thriller film written and directed by Sebasti\u00e1n Silva and starring Juno Temple, Emily Browning, Michael Cera, and Catalina Sandino Moreno.",
+      "Movie 43\n\nMovie 43 is a 2013 American anthology comedy film co-directed and produced by Peter Farrelly, and written by Rocky Russo and Jeremy Sosenko among others.  The film features fourteen different storylines, each one by a different director, including Elizabeth Banks, Steven Brill, Steve Carr, Rusty Cundieff, James Duffy, Griffin Dunne, Patrik Forsberg, James Gunn, Bob Odenkirk, Brett Ratner, Will Graham, and Jonathan van Tulleken.  It stars an ensemble cast that is led by Elizabeth Banks, Kristen Bell, Halle Berry, Gerard Butler, Leslie Bibb, Kate Bosworth, Josh Duhamel, Anna Faris, Richard Gere, Terrence Howard, Hugh Jackman, Johnny Knoxville, Justin Long, Christopher Mintz-Plasse, Chlo\u00eb Grace Moretz, Liev Schreiber, Seann William Scott, Emma Stone, Jason Sudeikis, Uma Thurman, Naomi Watts and Kate Winslet.  Julianne Moore, Tony Shalhoub and Anton Yelchin are also featured in cut scenes released on DVD and Blu-ray.",
+      "Sucker Punch (2011 film)\n\nSucker Punch is a 2011 American fantasy steampunk action film directed by Zack Snyder and co-written by Snyder and Steve Shibuya.  It is Snyder's first film based on an original concept.  The film stars Emily Browning, as a young woman who is committed to a mental institution.  In order to cope, she envisions the asylum as a brothel and teams up with four dancers/prisoners to escape before she undergoes a lobotomy.  As she collects the items she needs to escape, she enters another level of fantasy, in which the women become strong, experienced warriors.",
+      "The Lost Tribe (2010 film)\n\nThe Lost Tribe is a 2010 American horror film directed by Roel Rein\u00e9, and starring Emily Foxler, Nick Mennell, Brianna Brown, Ryan Alosio and Marc Bacher."
+    ],
+    "generated_answer": "The co-directors of the psychological horror film \"The Uninvited,\" which stars Emily Browning and Elizabeth Banks, are the Guard Brothers."
+  },
+  {
+    "id": "5ae1e80b5542997f29b3c197",
+    "query": "Progress MS-09 was used to resupply the satellite that first launched into orbit in what year?",
+    "split": "holdout",
+    "gold_titles": [
+      "International Space Station",
+      "Progress MS-09"
+    ],
+    "pre_rerank_titles": [
+      "Progress MS-09",
+      "Progress M-8",
+      "Progress M-15",
+      "Progress 1",
+      "Progress M-17",
+      "Progress 3",
+      "Progress M-18M",
+      "Progress 2",
+      "Salyut 6",
+      "Saturn I",
+      "Lewis (satellite)",
+      "International Space Station",
+      "GOES 7",
+      "International Ultraviolet Explorer",
+      "EXOSAT",
+      "ISSpresso",
+      "Laika",
+      "Samantha Cristoforetti",
+      "ULTRASAT",
+      "Extreme Ultraviolet Explorer"
+    ],
+    "post_rerank_titles": [
+      "Progress MS-09",
+      "Progress M-17",
+      "Progress M-15",
+      "Progress M-8",
+      "Progress M-18M"
+    ],
+    "demoted_titles": [
+      "International Space Station"
+    ],
+    "final_context": [
+      "Progress MS-09\n\nProgress MS-09 (Russian: \"\u041f\u0440\u043e\u0433\u0440\u0435\u0441\u0441 \u041cC-09\" ), identified by NASA as Progress 70 or 70P, is a Progress spacecraft to be used by Roscosmos to resupply the International Space Station (ISS).",
+      "Progress M-17\n\nProgress M-17 was a Russian unmanned cargo spacecraft which was launched in 1993 to resupply the Mir space station.  The thirty-fifth of sixty four Progress spacecraft to visit Mir, it used the Progress-M 11F615A55 configuration, and had the serial number 217.  In addition to delivering cargo, Progress M-17 was also used to demonstrate extended duration Progress missions; remaining in orbit for almost a year with a docked phase lasting 132 days.",
+      "Progress M-15\n\nProgress M-15 was a Russian unmanned cargo spacecraft which was launched in 1992 to resupply the Mir space station.  The thirty-third of sixty-four Progress spacecraft to visit Mir, it used the Progress-M 11F615A55 configuration, and had the serial number 215.  It carried supplies including food, water and oxygen for the EO-12 crew aboard Mir, as well as equipment for conducting scientific research, and fuel for adjusting the station's orbit and performing manoeuvres.  It also transported the Mak 2 satellite, which was deployed from Mir on 20 November.  TORU manual docking system was first tested in this mission.",
+      "Progress M-8\n\nProgress M-8 was a Soviet unmanned cargo spacecraft which was launched in 1991 to resupply the Mir space station.  The twenty-sixth of sixty four Progress spacecraft to visit Mir, it used the Progress-M 11F615A55 configuration, and had the serial number 207.  It carried supplies including food, water and oxygen for the EO-9 crew aboard Mir, as well as equipment for conducting scientific research, and fuel for adjusting the station's orbit and performing manoeuvres.  It also carried the Naduvaniy Hazovoy Ballon satellite, which was subsequently deployed from Mir.",
+      "Progress M-18M\n\nProgress M-18M (Russian: \"\u041f\u0440\u043e\u0433\u0440\u0435\u0441\u0441 \u041c-18\u041c\" ), identified by NASA as Progress 50 or 50P, is a Progress spacecraft used by Roskosmos to resupply the International Space Station during 2013.  Progress M-18M was sent on a 4-Orbit rendezvous profile that was already demonstrated by the Progress M-16M and Progress M-17M spacecraft in 2012."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5a89e3995542992e4fca844d",
+    "query": "H-63 is a highway that runs near the county seat of what Michigan county?",
+    "split": "holdout",
+    "gold_titles": [
+      "H-63 (Michigan county highway)",
+      "Sault Ste. Marie, Michigan"
+    ],
+    "pre_rerank_titles": [
+      "H-63 (Michigan county highway)",
+      "M-47 (Michigan highway)",
+      "M-102 (Michigan highway)",
+      "Saginaw County, Michigan",
+      "County Road 492 (Marquette County, Michigan)",
+      "Manistee County, Michigan",
+      "Huron-Manistee National Forests",
+      "Sault Ste. Marie, Michigan",
+      "Lapeer, Michigan",
+      "Motown Motion Picture Studios",
+      "Iowa Highway 28",
+      "Dehui",
+      "Saskatchewan Highway 316",
+      "Montana Highway 87",
+      "Morrison, Illinois",
+      "Saskatchewan Highway 39",
+      "U.S. Route 45 in Illinois",
+      "Hermiston-McCauley Mine",
+      "Leiter, Wyoming",
+      "Hobart, Oklahoma"
+    ],
+    "post_rerank_titles": [
+      "H-63 (Michigan county highway)",
+      "M-102 (Michigan highway)",
+      "County Road 492 (Marquette County, Michigan)",
+      "M-47 (Michigan highway)",
+      "Manistee County, Michigan"
+    ],
+    "demoted_titles": [
+      "Sault Ste. Marie, Michigan"
+    ],
+    "final_context": [
+      "H-63 (Michigan county highway)\n\nH-63 is a county-designated highway (CDH) in the Upper Peninsula of the US state of Michigan.  The highway parallels the Interstate 75 (I-75) corridor between St. Ignace and Sault Ste. Marie.  The road is called Mackinac Trail after the Upper Peninsula branch of an Indian trail used before European settlers reached the area.  Originally, the roadway was built as a section of US Highway 2 (US 2) before being added to the CDH system in the 1970s.",
+      "M-102 (Michigan highway)\n\nM-102 is an east\u2013west state trunkline highway in the US state of Michigan that runs along the northern boundary of Detroit following 8\u00a0Mile Road.  The highway follows the Michigan Baseline, a part of the land survey of the state, and the roadway is also called Base Line Road in places.  As a county road or city street, 8\u00a0Mile Road extends both east and west of the M-102 designation, which leaves 8\u00a0Mile on the eastern end to follow Vernier Road.  The western terminus of M-102 is at the junction of 8\u00a0Mile Road and M-5 (Grand River Avenue) and the opposite end is at Vernier Road and Interstate\u00a094 (I-94).  The 8\u00a0Mile Road name extends west to Pontiac Trail near South Lyon with a discontinuous segment located west of US Highway\u00a023 (US\u00a023).  The eastern end of 8\u00a0Mile Road is in Grosse Pointe Woods near I-94.",
+      "County Road 492 (Marquette County, Michigan)\n\nCounty Road 492 (CR\u00a0492, Co.  Rd. 492) is a primary county road in Marquette County, Michigan.  The road serves as an alternate route between Negaunee and Marquette.  Several historic sites line the roadway as it runs south and parallel to the main highway, U.S. Highway 41 (US\u00a041) and M-28, through the Marquette Iron Range in Michigan's Upper Peninsula.  The path of the road runs near tracks of the Lake Superior and Ishpeming Railroad (LS&I).  The locally created Iron Ore Heritage Trail will follow CR\u00a0492 through Eagle Mills and Morgan Meadows upon completion.  The western terminus of the county road is on US\u00a041/M-28 in Negaunee and the eastern end is in Marquette next to Lake Superior.",
+      "M-47 (Michigan highway)\n\nM-47 is a north\u2013south state trunkline highway in the US state of Michigan.  It runs near Saginaw and Midland in the Tri-Cities area of the Lower Peninsula.  The highway runs through suburban and agricultural areas to connect the two cities with the airport in the area.  The northernmost section of M-47 runs along a freeway to the terminus at US Highway 10 (US\u00a010).  M-47 runs for 14.328 mi , all of which has been listed as a part of the National Highway System.",
+      "Manistee County, Michigan\n\nManistee County is a county located in the U.S. state of Michigan.  As of the 2010 census, the population was 24,733.  The county seat is Manistee.  The name \"Manistee\" is from an Ojibwe word first applied to the principal river of the county.  The derivation is not certain, but it may be from \"ministigweyaa\", \"river with islands at its mouth\".  \"See also\", List of Michigan county name etymologies and Kaministiquia River."
+    ],
+    "generated_answer": "H-63 runs near the county seat of Manistee County, Michigan."
+  },
+  {
+    "id": "5a825b0e55429954d2e2eb0c",
+    "query": "The Lucy Maud Montgomery novel about the character Anne Shirley was first translated into Japanese by what woman?",
+    "split": "dev",
+    "gold_titles": [
+      "Anne of Green Gables",
+      "Hanako to Anne"
+    ],
+    "pre_rerank_titles": [
+      "Lucy Maud Montgomery",
+      "Anne of Ingleside",
+      "Anne Shirley",
+      "Anne of Green Gables",
+      "Hanako to Anne",
+      "Anne of the Island",
+      "Anne of Green Gables (1934 film)",
+      "Rainbow Valley",
+      "Amybeth McNulty",
+      "Avonlea (Anne of Green Gables)",
+      "Little Lulu and Her Little Friends",
+      "Reiko Mut\u014d",
+      "Red Angel",
+      "Azumi Inoue",
+      "Nobuteru Y\u016bki",
+      "Jokyo (film)",
+      "Katri, Girl of the Meadows",
+      "My Neighbor Totoro",
+      "A Wife Confesses",
+      "Agatha Christie Award (Japan)"
+    ],
+    "post_rerank_titles": [
+      "Lucy Maud Montgomery",
+      "Anne of Ingleside",
+      "Anne Shirley",
+      "Anne of Green Gables",
+      "Anne of the Island"
+    ],
+    "demoted_titles": [
+      "Hanako to Anne"
+    ],
+    "final_context": [
+      "Lucy Maud Montgomery\n\nLucy Maud Montgomery {'1': \", '2': \", '3': \", '4': \"} (November 30, 1874\u00a0\u2013 April 24, 1942) published as L.M. Montgomery, was a Canadian author best known for a series of novels beginning in 1908 with \"Anne of Green Gables\".  The book was an immediate success.  The central character, Anne Shirley, an orphaned girl, made Montgomery famous in her lifetime and gave her an international following.",
+      "Anne of Ingleside\n\nAnne of Ingleside is a children's novel by Canadian author Lucy Maud Montgomery.  It was first published in July 1939 by McClelland and Stewart (Toronto) and the Frederick A. Stokes Company (New York).  It is the tenth of eleven books that feature the character of Anne Shirley, and Montgomery's final published novel.  (Two novels that occur later in the \"Anne\" chronology were actually published years earlier.  As well, the short story collection \"The Blythes Are Quoted\", written in 1941/42, but not published until 2009, concludes the Anne chronology.)",
+      "Anne Shirley\n\nAnne Shirley is a fictional character introduced in the 1908 novel \"Anne of Green Gables\" by Lucy Maud Montgomery.  Montgomery wrote in her journal that the idea for Anne's story came from relatives who, planning to adopt an orphaned boy, received a girl instead.  Anne Shirley's appearance was inspired by a photograph which Montgomery clipped from the Metropolitan Magazine and kept, unaware of the model's identity as the 1900s Gibson Girl Evelyn Nesbit.",
+      "Anne of Green Gables\n\nAnne of Green Gables is a 1908 novel by Canadian author Lucy Maud Montgomery (published as L. M. Montgomery).  Written for all ages, it has been considered a children's novel since the mid-twentieth century.  It recounts the adventures of Anne Shirley, an 11-year-old orphan girl who is mistakenly sent to Matthew and Marilla Cuthbert, a middle-aged brother and sister who had intended to adopt a boy to help them on their farm in the fictional town of Avonlea on Prince Edward Island.  The novel recounts how Anne makes her way with the Cuthberts, in school, and within the town.",
+      "Anne of the Island\n\nAnne Of The Island is the third book in the \"Anne of Green Gables\" series, written by Lucy Maud Montgomery about Anne Shirley."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ab54056554299488d4d9923",
+    "query": "Did Yasuzo Masumura and Pitof hail from the same country and professional career?",
+    "split": "dev",
+    "gold_titles": [
+      "Pitof",
+      "Yasuzo Masumura"
+    ],
+    "pre_rerank_titles": [
+      "Yasuzo Masumura",
+      "Pitof",
+      "Makiko Futaki",
+      "Azumi Inoue",
+      "Ufotable",
+      "Nobuteru Y\u016bki",
+      "Ayako Wakao",
+      "The Hoodlum Soldier",
+      "Pierluigi Praturlon",
+      "CoMix Wave Films",
+      "The Love Suicides at Sonezaki (1978 film)",
+      "A Wife Confesses",
+      "Paul M\u00e9fano",
+      "First Human Giatrus",
+      "Zoltan Korda",
+      "Lullaby of the Earth",
+      "Studio Ghibli",
+      "Richard Foreman",
+      "Katri, Girl of the Meadows",
+      "My Neighbor Totoro"
+    ],
+    "post_rerank_titles": [
+      "Yasuzo Masumura",
+      "Ayako Wakao",
+      "A Wife Confesses",
+      "The Hoodlum Soldier",
+      "Lullaby of the Earth"
+    ],
+    "demoted_titles": [
+      "Pitof"
+    ],
+    "final_context": [
+      "Yasuzo Masumura\n\nYasuzo Masumura (\u5897\u6751 \u4fdd\u9020 , Masumura Yasuz\u014d , August 25, 1924 \u2013 November 23, 1986) was a Japanese film director.",
+      "Ayako Wakao\n\nAyako Wakao (\u82e5\u5c3e \u6587\u5b50 , Wakao Ayako , November 8, 1933, Tokyo, Japan) is a Japanese actress.  Contracted to Daiei Studios in 1951 as part of the fifth \"New Face\" group, she often appeared in the films of director Yasuzo Masumura.  She has appeared in nearly 160 films since her debut in 1952.",
+      "A Wife Confesses\n\nA Wife Confesses (\u59bb\u306f\u544a\u767d\u3059\u308b , Tsuma wa kokuhaku suru ) is a 1961 Japanese film directed by Yasuzo Masumura.",
+      "The Hoodlum Soldier\n\n\"The Hoodlum Soldier\" (\u5175\u968a\u3084\u304f\u3056 , Heitai Yakuza ) is a Japanese film directed by Yasuzo Masumura.  \"The Hoodlum Soldier\" was the first of a series of nine films that followed two soldiers, Kisaburo Omiya (Shintaro Katsu), a former yakuza who has become a soldier, and Arita (Takahiro Tamura), an intellectual from a good family who has deliberately failed the officer examination.",
+      "Lullaby of the Earth\n\nLullaby of the Earth (\u5927\u5730\u306e\u5b50\u5b88\u6b4c , Daichi no Komoriuta ) is a 1976 Japanese film directed by Yasuzo Masumura."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5abe3c7555429965af743ea5",
+    "query": "According to the 2010 census, what was the population of the city after which the vice president, in April 1813, was named?",
+    "split": "dev",
+    "gold_titles": [
+      "Elbridge Gerry",
+      "Elbridge, New York"
+    ],
+    "pre_rerank_titles": [
+      "Newburgh, Indiana",
+      "Elbridge, New York",
+      "Tompkinsville, Kentucky",
+      "Elbridge Gerry",
+      "Schuyler, Nebraska",
+      "Bluffton, South Carolina",
+      "Parker City, Illinois",
+      "Sault Ste. Marie, Michigan",
+      "Hobart, Oklahoma",
+      "Little America, Wyoming",
+      "Saginaw County, Michigan",
+      "Sheridan, Wyoming",
+      "Kentucky County, Virginia",
+      "Middlebourne Historic District",
+      "Union, South Carolina",
+      "Morrisville, North Carolina",
+      "George Reid (soldier)",
+      "Walpole, Massachusetts",
+      "Stratford, Prince Edward Island",
+      "Westervelt massacre"
+    ],
+    "post_rerank_titles": [
+      "Tompkinsville, Kentucky",
+      "Schuyler, Nebraska",
+      "Elbridge, New York",
+      "Hobart, Oklahoma",
+      "Walpole, Massachusetts"
+    ],
+    "demoted_titles": [
+      "Elbridge Gerry"
+    ],
+    "final_context": [
+      "Tompkinsville, Kentucky\n\nTompkinsville is a home rule-class city in and the county seat of Monroe County, Kentucky, United States.  The population was 2,402 at the 2010 census, down from 2,660 in 2000.  The city was named after Vice President Daniel D. Tompkins who served under President James Monroe, for whom the county was named.",
+      "Schuyler, Nebraska\n\nSchuyler is a city in Colfax County, Nebraska, United States.  The population was 6,211 at the 2010 census.  It is the county seat of Colfax County.  The city (as well as the county) is named after former Vice President of the United States, Schuyler Colfax.",
+      "Elbridge, New York\n\nElbridge is a town in Onondaga County, New York, United States.  The population was 5,922 at the 2010 census.  The town is named after Elbridge Gerry, the fifth Vice President of the United States, and one of the signers of the Declaration of Independence.",
+      "Hobart, Oklahoma\n\nHobart is a city and the county seat of Kiowa County, Oklahoma, United States.  It was named for Garret Hobart, the 24th Vice President of the United States.  The population was 3,756 at the 2010 census, a decline of 6.0 percent from 3,997 at the 2000 census.  It is served by Hobart Regional Airport.  It also has 2 museums: the General Tommy Franks Museum and the Kiowa County Museum.",
+      "Walpole, Massachusetts\n\nWalpole is a town in Norfolk County, Massachusetts, United States and also encompasses the entirely distinct entity of Walpole (CDP), with its much smaller area of 2.9 square miles and smaller population of 5,198 at the 2010 census.  Walpole Town, as the Census refers to the actual town, is located about 13 mi south of Downtown Boston and 23.5 mi north of Providence, Rhode Island.  The population was 24,070 at the 2010 census.  Walpole was first settled in 1659 and was considered a part of Dedham until officially incorporated in 1724.  The town was named after Sir Robert Walpole, \"de facto\" first Prime Minister of Great Britain."
+    ],
+    "generated_answer": "According to the 2010 census, the population of Tompkinsville, Kentucky, which was named after Vice President Daniel D. Tompkins, was 2,402."
+  },
+  {
+    "id": "5ac4fbe255429924173fb53b",
+    "query": "Name one of the Judges of Spring Baking Championship television series who was born on December 17, 1974 ?",
+    "split": "holdout",
+    "gold_titles": [
+      "Duff Goldman",
+      "Spring Baking Championship"
+    ],
+    "pre_rerank_titles": [
+      "Spring Baking Championship (season 3)",
+      "Spring Baking Championship (season 1)",
+      "Spring Baking Championship",
+      "Spring Baking Championship (season 2)",
+      "Halloween Baking Championship",
+      "Halloween Baking Championship (season 2)",
+      "Halloween Baking Championship (season 1)",
+      "Kids Halloween Baking Championship",
+      "Duff Goldman",
+      "Nancy Fuller",
+      "Ethel Winter",
+      "Dan Karaty",
+      "Rachel Maddow",
+      "Red Symons",
+      "Dave Chisnall",
+      "Australia's Got Talent",
+      "Larry Sparks",
+      "Brian Gottfried",
+      "Heather Henderson",
+      "Shannon Elizabeth"
+    ],
+    "post_rerank_titles": [
+      "Spring Baking Championship",
+      "Spring Baking Championship (season 3)",
+      "Spring Baking Championship (season 2)",
+      "Spring Baking Championship (season 1)",
+      "Kids Halloween Baking Championship"
+    ],
+    "demoted_titles": [
+      "Duff Goldman"
+    ],
+    "final_context": [
+      "Spring Baking Championship\n\nSpring Baking Championship is an American cooking competition television series that airs on Food Network.  It was originally presented by chef Bobby Deen; with fellow Food Network chefs Nancy Fuller, Duff Goldman and Lorraine Pascale serving as judges. All four chefs also appeared in the same roles on \"Holiday Baking Championship\"; and similar to that competition, the grand prize for the winner of this competition is also $50,000.",
+      "Spring Baking Championship (season 3)\n\nThe third season of the American cooking competition television series Spring Baking Championship premiered March 12, 2017 on Food Network.  The season was hosted by former footballer Jesse Palmer; replacing chef Bobby Deen, who left the series for undisclosed reasons.  Chefs Nancy Fuller, Duff Goldman and Lorraine Pascale returned to the series as judges.",
+      "Spring Baking Championship (season 2)\n\nThe second season of the American cooking competition television series Spring Baking Championship premiered April 10, 2016 on Food Network.  Chef Bobby Deen returned to the series as host; with chefs Nancy Fuller, Duff Goldman and Lorraine Pascale also returning as judges.",
+      "Spring Baking Championship (season 1)\n\nThe first season of the American cooking competition television series Spring Baking Championship premiered April 26, 2015, on Food Network.  It was presented by chef Bobby Deen with fellow Food Network chefs Nancy Fuller, Duff Goldman and Lorraine Pascale serving as judges. All four chefs also appeared in the same roles on \"Holiday Baking Championship\".",
+      "Kids Halloween Baking Championship\n\nKids Halloween Baking Championship is an American cooking competition television special that aired on Food Network on October 5, 2016.  Food Network chef Duff Goldman and actress Alison Sweeney served at the competition as judges.  The contestants were four child bakers who had previously competed on \"Kids Baking Championship\"."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5a8ee3a755429917b4a5be02",
+    "query": "College Humor is a 1933 American pre-Code musical comedy film that starred what American singer and actor who has a trademark warm bass-baritone voice?",
+    "split": "holdout",
+    "gold_titles": [
+      "Bing Crosby",
+      "College Humor (film)"
+    ],
+    "pre_rerank_titles": [
+      "College Humor (film)",
+      "Hallelujah, I'm a Bum (film)",
+      "Hello, Everybody!",
+      "Bing Crosby",
+      "My Lips Betray",
+      "International House (1933 film)",
+      "Melody Cruise (film)",
+      "Girl Without a Room",
+      "Robert Hale (bass-baritone)",
+      "Sitting Pretty (1933 film)",
+      "Going Hollywood",
+      "Gus Levene",
+      "Roy Roman",
+      "The Comedy of Terrors",
+      "Dean Jones (actor)",
+      "Simon Gilbert (tenor)",
+      "Funny Bones",
+      "Too Darn Hot",
+      "Joe Cohn",
+      "Eugene Levy"
+    ],
+    "post_rerank_titles": [
+      "College Humor (film)",
+      "Hello, Everybody!",
+      "Girl Without a Room",
+      "My Lips Betray",
+      "International House (1933 film)"
+    ],
+    "demoted_titles": [
+      "Bing Crosby"
+    ],
+    "final_context": [
+      "College Humor (film)\n\nCollege Humor is a 1933 American pre-Code musical comedy film, directed by Wesley Ruggles, and starring Bing Crosby, Jack Oakie, Richard Arlen, Mary Kornman and Mary Carlisle.  Based on a story by Dean Fales, the film is about a college professor and the school's star football player who become rivals for the same beautiful coed.  Released by Paramount Pictures, the film co-stars George Burns and Gracie Allen.",
+      "Hello, Everybody!\n\nHello, Everybody!  is a 1933 American Pre-Code musical film directed by William A. Seiter and written by Lawrence Hazard, Fannie Hurst and Dorothy Yost.  The film stars Kate Smith, Randolph Scott, Sally Blane, Charley Grapewin, George Barbier, Wade Boteler and Julia Swayne Gordon.  The film was released on February 17, 1933, by Paramount Pictures.",
+      "Girl Without a Room\n\nGirl Without a Room is a 1933 American Pre-Code musical comedy film starring Charles Farrell, Charles Ruggles, and Marguerite Churchill.  This early light comedy farce set in Paris was written by Claude Binyon, Frank Butler, and Jack Lait, and directed by Ralph Murphy.",
+      "My Lips Betray\n\nMy Lips Betray is a 1933 American Pre-Code musical comedy film directed by John G. Blystone and starring Lilian Harvey, John Boles and El Brendel.  The film's sets were designed by the art director Joseph C. Wright.",
+      "International House (1933 film)\n\nInternational House is a 1933 American pre-Code comedy film starring Peggy Hopkins Joyce and W. C. Fields, directed by A. Edward Sutherland and released by Paramount Pictures.  The tagline of the film was \"The Grand Hotel of comedy\".  It is a mixture of comedy and musical acts tied together by a slim plot line, in the style of the Big Broadcast pictures that were also released by Paramount during the 1930s.  In addition to some typical comedic lunacy from W. C. Fields and Burns and Allen, it provides a snapshot of some popular stage and radio acts of the era.  The film includes some risqu\u00e9 pre-Code humor."
+    ],
+    "generated_answer": "College Humor starred Bing Crosby, who is known for his trademark warm bass-baritone voice."
+  },
+  {
+    "id": "5abda2b755429933744ab80f",
+    "query": "Hermann Wilhelm G\u00f6ring was a veteran fighter pilot in a war that ended in what year?",
+    "split": "dev",
+    "gold_titles": [
+      "Hermann G\u00f6ring",
+      "World War I"
+    ],
+    "pre_rerank_titles": [
+      "Hermann G\u00f6ring",
+      "The Red Fighter Pilot",
+      "Polish\u2013Soviet War in 1919",
+      "Manfred von Richthofen",
+      "List of victories of Manfred von Richthofen",
+      "South German Offensive",
+      "World War I",
+      "Nazi Germany",
+      "Martin Heidegger and Nazism",
+      "The Red Baron in popular culture",
+      "End of World War II in Europe",
+      "Otto Telschow",
+      "Max Hoffmann",
+      "Gervais Raoul Lufbery",
+      "Keith Park",
+      "Otto von Bismarck",
+      "Army of the Holy Roman Empire",
+      "Cesar Rodriguez (United States Air Force pilot)",
+      "Ed Rasimus",
+      "Tadeusz Sawicz"
+    ],
+    "post_rerank_titles": [
+      "Hermann G\u00f6ring",
+      "Manfred von Richthofen",
+      "Ed Rasimus",
+      "Gervais Raoul Lufbery",
+      "Tadeusz Sawicz"
+    ],
+    "demoted_titles": [
+      "World War I"
+    ],
+    "final_context": [
+      "Hermann G\u00f6ring\n\nHermann Wilhelm G\u00f6ring (or Goering; ] ; 12 January 1893 \u2013 15 October 1946) was a German political and military leader as well as one of the most powerful figures in the Nazi Party (NSDAP) that ruled Germany from 1933 to 1945.  A veteran World War I fighter pilot ace, he was a recipient of the \"Pour le M\u00e9rite\".  He was the last commander of \"Jagdgeschwader\" 1, the fighter wing once led by Manfred von Richthofen.",
+      "Manfred von Richthofen\n\nManfred Albrecht Freiherr von Richthofen (2 May 1892 \u2013 21 April 1918), also known as the \"Red Baron\", was a fighter pilot with the German Air Force during World War I.  He is considered the ace-of-aces of the war, being officially credited with 80 air combat victories.",
+      "Ed Rasimus\n\nEdward J. Rasimus (September 29, 1942\u2013January 30, 2013) was a retired United States Air Force Major and a veteran fighter pilot of the Vietnam war.  Rasimus flew more than 250 combat missions in F-105 Thunderchief and F-4 Phantom II fighters during the conflict and received the Silver Star, the Distinguished Flying Cross five times, and numerous Air Medals. Rasimus was an award-winning author residing in Northern Texas.",
+      "Gervais Raoul Lufbery\n\nGervais Raoul Victor Lufbery (March 14, 1885 \u2013 May 19, 1918) was a French and American fighter pilot and flying ace in World War I. Because he served in both the French Air Force, and later the United States Army Air Service in World War I, he is sometimes listed alternately as a French ace or as an American ace.  Officially, all but one of his 17 combat victories came while flying in French units.",
+      "Tadeusz Sawicz\n\nTadeusz W\u0142adys\u0142aw Sawicz (13 February 1914\u00a0\u2013 19 October 2011) was a Polish World War II fighter pilot.  He served in the Polish Air Force, and after the fall of Poland, he served in the Polish and allied units in France and United Kingdom.  He was the commander of several air units, including the No. 315 Polish Fighter Squadron, 1st Polish Fighter Wing, 3rd Polish Fighter Wing, 131st (Polish) Fighter Wing and 133rd Fighter Wing.  He participated in the Battle of Britain and was ranked as the 82nd highest scoring Polish fighter pilot of the war."
+    ],
+    "generated_answer": "Hermann Wilhelm G\u00f6ring was a veteran fighter pilot in World War I, which ended in 1918."
+  },
+  {
+    "id": "5a74c85055429916b0164218",
+    "query": "Born on 6 March 1937, this man was also a citizen of the United Kingdom.",
+    "split": "holdout",
+    "gold_titles": [
+      "Alistair Grant",
+      "British people"
+    ],
+    "pre_rerank_titles": [
+      "Alistair Grant",
+      "Australian referendum, 1937",
+      "Robin Bailie",
+      "Richard Aldington",
+      "John Cameron (musician)",
+      "Tim Beaumont",
+      "Augustus d'Este",
+      "William Bonfield",
+      "Johnny Campbell (footballer, born 1928)",
+      "Keith Park",
+      "Trevor Mann",
+      "British people",
+      "Peter Bardens",
+      "Lady Augusta Murray",
+      "Harold Buxton",
+      "Prince Henry, Duke of Cumberland and Strathearn",
+      "Johnny Campbell (footballer, born 1923)",
+      "Randolph Wise",
+      "Wally Thom",
+      "Baxter Dury"
+    ],
+    "post_rerank_titles": [
+      "William Bonfield",
+      "Robin Bailie",
+      "Alistair Grant",
+      "Australian referendum, 1937",
+      "Tim Beaumont"
+    ],
+    "demoted_titles": [
+      "British people"
+    ],
+    "final_context": [
+      "William Bonfield\n\nWilliam Bonfield CBE, FREng, FRS (born 6 March 1937) is a British material scientist, and Emeritus Professor of Medical Materials in the University of Cambridge.",
+      "Robin Bailie\n\nRobin John Bailie (born 6 March 1937) is a Northern Irish solicitor and former politician.",
+      "Alistair Grant\n\nSir Matthew Alistair Grant {'1': \", '2': \", '3': \", '4': \"} (6 March 1937 \u2013 21 January 2001) was a British businessman.",
+      "Australian referendum, 1937\n\nThe 1937 Australian Referendum was held on 6 March 1937.  It contained two referendum questions.",
+      "Tim Beaumont\n\nTimothy Wentworth Beaumont, Baron Beaumont of Whitley (22 November 1928 \u2013 8 April 2008) was a United Kingdom politician and an Anglican clergyman.  He was politically active, successively, in the Liberal Party, the Liberal Democrats and the Green Party.  A life peer since 1967, he became the second Green Party member of either of the British Houses of Parliament of the United Kingdom when he joined the Green Party in 1999."
+    ],
+    "generated_answer": "The man born on 6 March 1937 who was also a citizen of the United Kingdom is William Bonfield."
+  },
+  {
+    "id": "5ab2123155429970612095b9",
+    "query": "What did Mustafa Kemal Atat\u00fcrk's residence become once it became Atat\u00fcrk Museum Mansion?  ",
+    "split": "dev",
+    "gold_titles": [
+      "Atat\u00fcrk Museum Mansion",
+      "Mustafa Kemal Atat\u00fcrk"
+    ],
+    "pre_rerank_titles": [
+      "Atat\u00fcrk Museum Mansion",
+      "Atat\u00fcrk Museum, \u015ei\u015fli",
+      "Mersin Atat\u00fcrk Museum",
+      "\u0130zmir Atat\u00fcrk Museum",
+      "Silifke Atat\u00fcrk Museum",
+      "Mustafa Kemal Atat\u00fcrk (Anahtar)",
+      "Seyfi Arkan",
+      "Military career of Mustafa Kemal Atat\u00fcrk",
+      "Mustafa Kemal Atat\u00fcrk",
+      "Atik Ali Pasha Mosque",
+      "Timeline of Mustafa Kemal Atat\u00fcrk",
+      "Vasat Atik Ali Pasha Mosque",
+      "Gazi Atik Ali Pasha Mosque",
+      "Atik Mustafa Pasha Mosque",
+      "Atik Valide Mosque",
+      "Pertevniyal Valide Sultan Mosque",
+      "New Mosque (Istanbul)",
+      "Yeni Valide Mosque",
+      "\u0160arena d\u017eamija",
+      "Oranjezaal"
+    ],
+    "post_rerank_titles": [
+      "Atat\u00fcrk Museum Mansion",
+      "Atat\u00fcrk Museum, \u015ei\u015fli",
+      "Mersin Atat\u00fcrk Museum",
+      "Silifke Atat\u00fcrk Museum",
+      "\u0130zmir Atat\u00fcrk Museum"
+    ],
+    "demoted_titles": [
+      "Mustafa Kemal Atat\u00fcrk"
+    ],
+    "final_context": [
+      "Atat\u00fcrk Museum Mansion\n\nAtat\u00fcrk Museum Mansion (Turkish: \"Atat\u00fcrk M\u00fcze K\u00f6\u015fk\u00fc\" ) is a historic house museum in Ankara, Turkey.  It was the residence of President Mustafa Kemal Atat\u00fcrk between 1921 and 1932, during the early years of the Republic.  The museum is situated on \u00c7ankaya St. within the \u00c7ankaya Campus.  It is situated right beside the \u00c7ankaya Mansion.",
+      "Atat\u00fcrk Museum, \u015ei\u015fli\n\nAtat\u00fcrk Museum (Turkish: \"Atat\u00fcrk M\u00fczesi\" ) is a historic house museum dedicated to the life of Mustafa Kemal Atat\u00fcrk, the first president of the Republic of Turkey.  It is located in the district of \u015ei\u015fli, on the European side of Istanbul, Turkey.",
+      "Mersin Atat\u00fcrk Museum\n\nThe Atat\u00fcrk Museum in Mersin (Turkish: \"Mersin Atat\u00fcrk Evi M\u00fczesi\" ) is a two-storey house in Mersin, which hosted the founder of modern Turkey, Mustafa Kemal Atat\u00fcrk and his wife in 1925.",
+      "Silifke Atat\u00fcrk Museum\n\nSilifke Atat\u00fcrk Museum (Turkish: \"Silifke Atat\u00fcrk Evi M\u00fczesi\" ) is a two-storey house in Silifke which hosted the founder of modern Turkey, Mustafa Kemal Atat\u00fcrk, and his wife in 1925.",
+      "\u0130zmir Atat\u00fcrk Museum\n\nThe Izmir Atat\u00fcrk Museum is a museum in \u0130zmir, Turkey.  Founded by Mustafa Kemal Atat\u00fcrk, a Turkish army officer, revolutionary, and the first President of Turkey, the Izmir Atat\u00fcrk Museum opened to the public on 11 September 1941, on the 19th anniversary of Atat\u00fcrk\u2019s arrival in Izmir.  On 13 May 1988 it was officially named the Izmir Atat\u00fcrk Museum, which it is called today."
+    ],
+    "generated_answer": "Once Mustafa Kemal Atat\u00fcrk's residence became the Atat\u00fcrk Museum Mansion, it became a historic house museum dedicated to his life and legacy."
+  },
+  {
+    "id": "5ac2546a554299636651997b",
+    "query": "Who has released more studio albums, Candlelight Red or Motion City Soundtrack?",
+    "split": "dev",
+    "gold_titles": [
+      "Candlelight Red",
+      "Motion City Soundtrack"
+    ],
+    "pre_rerank_titles": [
+      "List of songs recorded by Motion City Soundtrack",
+      "Motion City Soundtrack discography",
+      "Candlelight Red",
+      "Panic Stations (album)",
+      "Motion City Soundtrack",
+      "My Dinosaur Life",
+      "Even If It Kills Me",
+      "Back to the Beat (EP)",
+      "Commit This to Memory",
+      "Midnight Madness (album)",
+      "Altamont Diary",
+      "Motown Motion Picture Studios",
+      "Rock 'n' Roll Singer",
+      "Big City (Billy Crawford album)",
+      "I Was Totally Destroying It",
+      "Michael Lorant",
+      "The Cure: 'Reflections'",
+      "Rock &amp; Roll Hall of Fame Covers EP",
+      "Too Much Stereo",
+      "Blue (Double album)"
+    ],
+    "post_rerank_titles": [
+      "Even If It Kills Me",
+      "Candlelight Red",
+      "Panic Stations (album)",
+      "Commit This to Memory",
+      "My Dinosaur Life"
+    ],
+    "demoted_titles": [
+      "Motion City Soundtrack"
+    ],
+    "final_context": [
+      "Even If It Kills Me\n\nEven if It Kills Me is the third studio album by American rock band Motion City Soundtrack.  Produced by Ric Ocasek, Adam Schlesinger and Eli Janney, the album was released on September 18, 2007, in the United States by Epitaph Records.  Motion City Soundtrack, based in Minneapolis, Minnesota, made a breakthrough with their second album, \"Commit This to Memory\", garnering praise and independent buzz upon its 2005 release.  Following the release, the band toured relentlessly over the next two years, during which time frontman Justin Pierre struggled with alcohol and substance abuse.  These addictions were infused into the writing process of \"Even If Kills Me\", which was recorded in early 2007 Stratosphere Studios in Chelsea and the legendary Electric Lady Studios in Greenwich Village.",
+      "Candlelight Red\n\nCandlelight Red is a rock band from Williamsport, Pennsylvania.  They have produced two studio albums and an EP.  Their EP \"Demons\" and album \"Reclamation\" was produced by Morgan Rose of Sevendust.",
+      "Panic Stations (album)\n\nPanic Stations is the sixth and final studio album by American rock band Motion City Soundtrack.  Produced by John Agnello, the album was released on September 18, 2015 by Epitaph Records.  Following an extended touring cycle in which the group performed several past albums in full, Motion City Soundtrack lost one of its longest-serving members: drummer Tony Thaxton, who resigned from the group in 2013.  The band continued to tour with new drummer Claudio Rivera over the ensuing year while writing new material for a sixth album.",
+      "Commit This to Memory\n\nCommit This to Memory is the second studio album by American rock band Motion City Soundtrack.  Produced by Mark Hoppus, the album was released on June 7, 2005, in the United States by Epitaph Records.  Motion City Soundtrack, formed in 1997, had first found success with their debut album, \"I Am the Movie\" (2002).  The band toured in the interim years, creating positive word-of-mouth.  In 2004, the band joined Blink-182 on the road for a string of shows, which led to their bassist, Mark Hoppus, joining the band in the studio for his first producing effort.",
+      "My Dinosaur Life\n\nMy Dinosaur Life is the fourth studio album by the American rock band Motion City Soundtrack.  Produced by Mark Hoppus, the album was released on January 19, 2010 by Columbia Records.  After many years on independent label Epitaph Records, Motion City Soundtrack signed to major label Columbia in 2006, prior to the release of their third album, \"Even If It Kills Me\" (2007).  Blink-182 bassist Mark Hoppus returned to produce the album; he had previously worked with the band on their 2005 breakthrough \"Commit This to Memory\"."
+    ],
+    "generated_answer": "Motion City Soundtrack has released more studio albums than Candlelight Red. Motion City Soundtrack has released five studio albums: \"I Am the Movie,\" \"Commit This to Memory,\" \"Even If It Kills Me,\" \"My Dinosaur Life,\" and \"Panic Stations.\" In contrast, Candlelight Red has produced two studio albums."
+  },
+  {
+    "id": "5ae356045542990afbd1e10d",
+    "query": "What city has a football team and had a player from Pago Pago, American Samoa play for it?",
+    "split": "dev",
+    "gold_titles": [
+      "Matt Toeaina",
+      "Oregon Ducks football"
+    ],
+    "pre_rerank_titles": [
+      "American Samoa national football team",
+      "Veterans Memorial Stadium (Pago Pago)",
+      "Pago Pago",
+      "Tutuila",
+      "Faga'alu",
+      "KKHJ-FM",
+      "WNG710",
+      "Matt Toeaina",
+      "Inter Island Airways",
+      "History of the New York Jets",
+      "Mike Siani",
+      "1968 American Football League Championship Game",
+      "Oregon Ducks football",
+      "Vashone Adams",
+      "Requins de l'Atlantique FC",
+      "F.C. Kallon",
+      "John Cannady",
+      "George Wilson (quarterback)",
+      "Dean Valli",
+      "Jerome Barkum"
+    ],
+    "post_rerank_titles": [
+      "American Samoa national football team",
+      "Veterans Memorial Stadium (Pago Pago)",
+      "Matt Toeaina",
+      "Pago Pago",
+      "Tutuila"
+    ],
+    "demoted_titles": [
+      "Oregon Ducks football"
+    ],
+    "final_context": [
+      "American Samoa national football team\n\nThe American Samoa national football team (Samoan: \"Au soka Amerika S\u0101moa\" ) represents American Samoa in association football and is controlled by the Football Federation American Samoa, the governing body of the sport in the territory.  American Samoa's home ground is Veterans Memorial Stadium in Pago Pago and their head coach is Larry Mana'o.",
+      "Veterans Memorial Stadium (Pago Pago)\n\nVeterans Memorial Stadium is a football stadium located in Pago Pago Park, in Pago Pago, American Samoa.  The 10,000 capacity venue is one of the smallest stadiums in Oceania, and serves as American Samoa's national stadium.  It is the home venue of the American Samoa national football team, hosting all of their home games.  It is currently used mostly for matches in various football codes, such as soccer, rugby league, and the territory's most popular code, American football.",
+      "Matt Toeaina\n\nMatt Toeaina ( ; born October 9, 1984) is an American football defensive tackle who is currently a free agent.  He was drafted by the Cincinnati Bengals in the sixth round of the 2007 NFL Draft, and later played for the Chicago Bears.  He is from Pago Pago, American Samoa and played college football at Oregon.",
+      "Pago Pago\n\nPago Pago ( ; Samoan: ] ) is the territorial capital of American Samoa.  It is on the main island of American Samoa, Tutuila.  The territory is served by Pago Pago International Airport at Tafuna, some 8 miles south west of Pago Pago.  Tourism, entertainment, food, and tuna canning are its main industries.",
+      "Tutuila\n\nTutuila is the largest and the main island of American Samoa in the archipelago of Samoan Islands.  It is the third largest island in the Samoan Islands chain of the Central Pacific located roughly 4000 km northeast of Brisbane, Australia and over 1200 km northeast of Fiji.  It contains a large, natural harbor, Pago Pago Harbor, where Pago Pago, the capital of American Samoa is situated.  Pago Pago International Airport is also located on Tutuila island.  Its land expanse is about 68% of the total land area of American Samoa and with 56,000 people accounts for 95% of its population.  The island has six terrestrial and three marine ecosystems."
+    ],
+    "generated_answer": "The city that has a football team and had a player from Pago Pago, American Samoa play for it is Chicago, where Matt Toeaina played for the Chicago Bears."
+  },
+  {
+    "id": "5ae1e6d95542997283cd22c3",
+    "query": "Keanu is a 2016 American action comedy film directed by Peter Atencio and written by who?",
+    "split": "dev",
+    "gold_titles": [
+      "Jordan Peele",
+      "Keanu (film)"
+    ],
+    "pre_rerank_titles": [
+      "Keanu (film)",
+      "Peter Atencio",
+      "True Memoirs of an International Assassin",
+      "Chris Weitz",
+      "Ride Along 2",
+      "Keeping Up with the Joneses (film)",
+      "Movie 43",
+      "Get Smart (film)",
+      "Central Intelligence",
+      "Peter Hein",
+      "Jordan Peele",
+      "2 Guns",
+      "Guido Coen",
+      "North Star (1996 film)",
+      "Lock (film)",
+      "Night Moves (2013 film)",
+      "So Undercover",
+      "Twisted Fortune",
+      "Magic Magic (2013 film)",
+      "Head Above Water"
+    ],
+    "post_rerank_titles": [
+      "Keanu (film)",
+      "Peter Atencio",
+      "Central Intelligence",
+      "True Memoirs of an International Assassin",
+      "Keeping Up with the Joneses (film)"
+    ],
+    "demoted_titles": [
+      "Jordan Peele"
+    ],
+    "final_context": [
+      "Keanu (film)\n\nKeanu is a 2016 American action comedy film directed by Peter Atencio and written by Jordan Peele and Alex Rubens.  The film stars Peele, Keegan-Michael Key, Method Man, Nia Long, and Will Forte.  Filming began in New Orleans, Louisiana in June 2015.  The film premiered at the South by Southwest Festival on March 13, 2016, and was released theatrically in North America on April 29, 2016, receiving generally positive reviews from critics and grossed $20 million against its $15 million budget.",
+      "Peter Atencio\n\nPeter Atencio (born March 15, 1983) is an American television and film director best known for directing the sketch comedy series \"Key & Peele\".  He also directed the feature film \"Keanu\", released in 2016.",
+      "Central Intelligence\n\nCentral Intelligence is a 2016 American action comedy film directed by Rawson Marshall Thurber and written by Thurber, Ike Barinholtz and David Stassen.  The film stars Kevin Hart and Dwayne Johnson as two old high school friends who team up to save America after one of them joins the CIA in order to save the world from a terrorist who has an intention to sell satellite codes.",
+      "True Memoirs of an International Assassin\n\nTrue Memoirs of an International Assassin is a 2016 American action comedy web film directed by Jeff Wadlow from a screenplay co-written with Jeff Morris.  The film stars Kevin James, Zulay Henao, Andy Garc\u00eda, Maurice Compte, Kelen Coleman, Andrew Howard, and Rob Riggle.  The film was released on November 11, 2016.",
+      "Keeping Up with the Joneses (film)\n\nKeeping Up with the Joneses is a 2016 American action comedy film directed by Greg Mottola and written by Michael LeSieur.  Starring Zach Galifianakis, Jon Hamm, Isla Fisher and Gal Gadot, the film follows a suburban couple (Galifianakis and Fisher) who begin to suspect their new neighbors (Hamm and Gadot) are secret agents.  The film was released on October 21, 2016 by 20th Century Fox, received generally negative reviews and was a box office bomb, grossing $29 million against its $40 million budget."
+    ],
+    "generated_answer": "Keanu is a 2016 American action comedy film directed by Peter Atencio and written by Jordan Peele and Alex Rubens."
+  },
+  {
+    "id": "5adea83b55429975fa854f53",
+    "query": "Thirukkalacherry is a village in which Indian town?",
+    "split": "dev",
+    "gold_titles": [
+      "Tharangambadi",
+      "Thirukkalacherry"
+    ],
+    "pre_rerank_titles": [
+      "Thirukkalacherry",
+      "Paravakkal",
+      "Tharangambadi",
+      "Bylakuppe",
+      "Battle of Tellicherry",
+      "Masilamaniswara Temple, Thiruvaduthurai",
+      "Pasupatheeswarar Temple, Aavoor",
+      "Suryanar Kovil",
+      "Chandra Taal",
+      "PeeVee",
+      "Tompkinsville, Kentucky",
+      "Lake Louisvilla, Louisville",
+      "Bangalore Naatkal",
+      "Pekan Gurney",
+      "Kanakkan",
+      "Antha Ezhu Naatkal",
+      "Suraj Tal",
+      "Birgunj",
+      "Ranga Shankara",
+      "Ankur Betageri"
+    ],
+    "post_rerank_titles": [
+      "Thirukkalacherry",
+      "Masilamaniswara Temple, Thiruvaduthurai",
+      "Paravakkal",
+      "Bylakuppe",
+      "Birgunj"
+    ],
+    "demoted_titles": [
+      "Tharangambadi"
+    ],
+    "final_context": [
+      "Thirukkalacherry\n\nThirukkalachery (Tamil: \u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bbe\u0b9a\u0bcd\u0b9a\u0bc7\u0bb0\u0bbf) is a small village in Nagapattinam District, Tranquebar (Tharangambadi) Taluk, Tamil Nadu, India.",
+      "Masilamaniswara Temple, Thiruvaduthurai\n\nMasilamaniswara Temple (\u0bae\u0bbe\u0b9a\u0bbf\u0bb2\u0bae\u0ba3\u0bc0\u0bb8\u0bcd\u0bb5\u0bb0\u0bb0\u0bcd \u0b95\u0bcb\u0baf\u0bbf\u0bb2\u0bcd, \u0ba4\u0bbf\u0bb0\u0bc1\u0bb5\u0bbe\u0bb5\u0b9f\u0bc1\u0ba4\u0bc1\u0bb1\u0bc8) is a Hindu temple dedicated to Hindu god Shiva, located in the village Thiruvaduthurai, located 22\u00a0km from the South Indian town, Kumbakonam and 14\u00a0km from Mayiladuthurai, Tamil Nadu.  The temple is reverred in the verses of \"Tevaram\", the 7th century Tamil Saiva canon by Tirugnana Sambandar, Appar and Sundarar.",
+      "Paravakkal\n\nParavakkal is a southeastern Indian town in the Kadungapuram village of the Puzhakkattiri panchayath, located in the Malappuram district, in the Indian state of Kerala.  It was the homeland of Valluvanad, an erstwhile kingdom in Malabar.  Perinthalmanna, Malappuram, and Kottakkal are some of the major towns nearby.  The town's name originated from the Hindu caste name \"Parava\".",
+      "Bylakuppe\n\nBylakuppe is an area in Karnataka which is home to the Indian town Bylakuppe and several Tibetan settlements (there are several Tibetan settlements in India), established by Lugsum Samdupling (in 1961) and Dickyi Larsoe (in 1969).  It is located to the west of Mysore district in the Indian state of Karnataka which is roughly 80\u00a0km from Mysore city.  Twin (Indian) town Kushalanagar is about 6 km from Bylakuppe.  It also shares the border with Eastern part of Coorg district.",
+      "Birgunj\n\nBirgunj (\"also\" Birganj) (Nepali: \u092c\u0940\u0930\u0917\u0902\u091c) is a metropolitan city and border town in Parsa District in the Narayani Zone of southern Nepal.  It lies 135 km south of the capital Kathmandu, attached in the north to Raxaul in the border of the Indian state of Bihar.  As an entry point to Nepal from Patna and Kolkata, it is known as the \"Gateway to Nepal\".  The town has significant economic importance for Nepal as most of its trade with India is via Birgunj and the Indian town of Raxaul.  Tribhuvan Highway links Birgunj to Nepal's capital, Kathmandu.  It was declared as a Metropolitan City on 22 May 2017 along with Biratnagar."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ae1d32a554299492dc91b9c",
+    "query": "What year did Fifty Shades of Grey release?",
+    "split": "dev",
+    "gold_titles": [
+      "Fifty Shades (novel series)",
+      "Fifty Shades Freed"
+    ],
+    "pre_rerank_titles": [
+      "Fifty Shades of Grey",
+      "Fifty Shades Darker",
+      "Fifty Shades (novel series)",
+      "Fifty Shades Darker (film)",
+      "Fifty Shades Freed",
+      "Grey: Fifty Shades of Grey as Told by Christian",
+      "Fifty Shades Freed (film)",
+      "E. L. James",
+      "I Know You",
+      "Fifty Shades of Oy Vey: A Parody",
+      "Never Let Me Go (novel)",
+      "Paula Hawkins (author)",
+      "Starter for 10 (film)",
+      "Nineteen Eighty-Four in other media",
+      "Some Kind of Beautiful",
+      "Taylor Swift (album)",
+      "FutureSex/LoveSounds",
+      "Nineteen Eighty-Four in popular media",
+      "Wind Chill (film)",
+      "Fearless (Taylor Swift album)"
+    ],
+    "post_rerank_titles": [
+      "Fifty Shades of Grey",
+      "Fifty Shades Darker",
+      "Fifty Shades (novel series)",
+      "Grey: Fifty Shades of Grey as Told by Christian",
+      "I Know You"
+    ],
+    "demoted_titles": [
+      "Fifty Shades Freed"
+    ],
+    "final_context": [
+      "Fifty Shades of Grey\n\nFifty Shades of Grey is a 2011 erotic romance novel by British author E. L. James.  It is the first instalment in the \"Fifty Shades\" trilogy that traces the deepening relationship between a college graduate, Anastasia Steele, and a young business magnate, Christian Grey.  It is notable for its explicitly erotic scenes featuring elements of sexual practices involving bondage/discipline, dominance/submission, and sadism/masochism (BDSM).  Originally self-published as an ebook and a print-on-demand, publishing rights were acquired by Vintage Books in March 2012.",
+      "Fifty Shades Darker\n\nFifty Shades Darker is a 2012 erotic romance novel by British author E. L. James.  It is the second instalment in the \"Fifty Shades\" trilogy that traces the deepening relationship between a college graduate, Anastasia Steele, and a young business magnate, Christian Grey.  The first and third volumes, \"Fifty Shades of Grey\" and \"Fifty Shades Freed\", were published in 2011 and 2012.  The novel is published by Vintage Books and reached No. 1 on the \"USA Today\" best seller list.",
+      "Fifty Shades (novel series)\n\nThe \"Fifty Shades\" trilogy is a series of erotic novels by E. L. James.  The trilogy consists of \"Fifty Shades of Grey\" (2011), \"Fifty Shades Darker\" and \"Fifty Shades Freed\" (2012).  The trilogy traces the deepening relationship between a college graduate, Anastasia Steele, and a young business magnate, Christian Grey.",
+      "Grey: Fifty Shades of Grey as Told by Christian\n\nGrey: Fifty Shades of Grey As Told by Christian, also referred to as Grey, is a 2015 erotic romance by British author E. L. James.  It is the fourth installment in the \"Fifty Shades\" series, which had its start as fanfiction.",
+      "I Know You\n\n\"I Know You\" is a song recorded by American recording artist and songwriter Skylar Grey for the soundtrack to the film \"Fifty Shades of Grey\" (2015).  The song was written by Grey and Canadian composer/producer Stephan Moccio and was co-produced by Moccio and Dan Heath.  It was released as the second promotional single from the \"Fifty Shades of Grey\" soundtrack on February 3, 2015."
+    ],
+    "generated_answer": "Fifty Shades of Grey was released in 2011."
+  },
+  {
+    "id": "5a7f95685542995d8a8ddeaa",
+    "query": "What is the nationality of a famous photograher who worked as a set photographer in Hollywood film productions?",
+    "split": "dev",
+    "gold_titles": [
+      "Astrid Kirchherr",
+      "J\u00fcrgen Vollmer"
+    ],
+    "pre_rerank_titles": [
+      "Ned Scott",
+      "Georges Beno\u00eet",
+      "Raymond Cauchetier",
+      "Pierluigi Praturlon",
+      "Christopher Blauvelt",
+      "Brad Elterman",
+      "Zoltan Korda",
+      "J\u00fcrgen Vollmer",
+      "Jacques Tourneur",
+      "Baird Bryant",
+      "Guido Coen",
+      "Astrid Kirchherr",
+      "Fotos Politis",
+      "Going Hollywood",
+      "Robert Wise",
+      "Jerry Torre",
+      "Chicago film industry",
+      "Institut des hautes \u00e9tudes cin\u00e9matographiques",
+      "Casablanca (film)",
+      "John Clifford (choreographer)"
+    ],
+    "post_rerank_titles": [
+      "Ned Scott",
+      "Raymond Cauchetier",
+      "Pierluigi Praturlon",
+      "J\u00fcrgen Vollmer",
+      "Georges Beno\u00eet"
+    ],
+    "demoted_titles": [
+      "Astrid Kirchherr"
+    ],
+    "final_context": [
+      "Ned Scott\n\nNed Scott (April 16, 1907 \u2013 November 24, 1964) was an American photographer who worked in the Hollywood film industry as a still photographer from 1935-1948.  As a member of the Camera Club of New York from 1930\u201334, he was heavily influenced by fellow members Paul Strand and Henwar Rodakiewicz.",
+      "Raymond Cauchetier\n\nRaymond Cauchetier (born January 10, 1920) is a French photographer, known for his work as the set photographer from 1959 to 1968 on many of the seminal films of the French New Wave.  His photographs are an important record of the New Wave directors at the beginning of their careers, and of their unconventional and groundbreaking production methods.  A 2009 profile of Cauchetier in \"Aperture\" magazine declared that his photographs \"are themselves central works of the New Wave.\"",
+      "Pierluigi Praturlon\n\nPierluigi Praturlon (1924-1999) was an Italian set photographer, particularly known for his work with Federico Fellini.",
+      "J\u00fcrgen Vollmer\n\nJ\u00fcrgen Vollmer (born 11 July 1939), with Astrid Kirchherr and Klaus Voormann (the \"Exis\"), befriended the Beatles during the band's time in Hamburg in the early 1960s.  The son of a professional army officer who died during World War II, Vollmer attended Hamburg's Institute of Fashion at the time he met the Beatles, who at the time included drummer Pete Best and bassist Stu Sutcliffe.  Vollmer quickly became one of the group's photographers, and was responsible for some of their most iconic images in their leather-clad days prior to Brian Epstein.  John Lennon was particularly impressed with Vollmer's photos, and used one of his favourites on the cover of his 1975 album \"Rock 'n' Roll\".  During the time Vollmer lived in the US, he worked as a set photographer in several Hollywood film productions.",
+      "Georges Beno\u00eet\n\nGeorges Beno\u00eet (1883\u20131942) was a French cinematographer who worked on more than sixty films during his career.  During the silent era, he was employed mostly in Hollywood.  Later he worked in his native France on films such as Jacques Tourneur's \"Departure\" (1931).  Between 1929 and 1934 he appeared in approximately ten films as an actor."
+    ],
+    "generated_answer": "The nationality of a famous photographer who worked as a set photographer in Hollywood film productions is German, specifically referring to J\u00fcrgen Vollmer."
+  },
+  {
+    "id": "5a84992e5542992a431d1a6d",
+    "query": "Who owns the hotel where the 13th Anniversary Show took place?",
+    "split": "dev",
+    "gold_titles": [
+      "ROH 13th Anniversary Show",
+      "The Orleans"
+    ],
+    "pre_rerank_titles": [
+      "ROH 13th Anniversary Show",
+      "CMLL 63rd Anniversary Show",
+      "Trump International Hotel Las Vegas",
+      "Robert Holding",
+      "EMLL 39th Anniversary Show (2)",
+      "CMLL 79th Anniversary Show",
+      "EMLL 39th Anniversary Show (1)",
+      "EMLL 44th Anniversary Show (2)",
+      "The Boarding House (nightclub)",
+      "EMLL 44th Anniversary Show (1)",
+      "EMLL 30th Anniversary Show (2)",
+      "The Orleans",
+      "EMLL 30th Anniversary Show (1)",
+      "Kirk Kerkorian",
+      "New Frontier Hotel and Casino",
+      "Riviera (hotel and casino)",
+      "Los Angeles Dance Theater",
+      "The O2 Arena",
+      "Historic Inns of Annapolis",
+      "2013 Premier League Darts"
+    ],
+    "post_rerank_titles": [
+      "ROH 13th Anniversary Show",
+      "CMLL 79th Anniversary Show",
+      "CMLL 63rd Anniversary Show",
+      "Robert Holding",
+      "EMLL 30th Anniversary Show (2)"
+    ],
+    "demoted_titles": [
+      "The Orleans"
+    ],
+    "final_context": [
+      "ROH 13th Anniversary Show\n\nThe 13th Anniversary Show was a professional wrestling event produced by Ring of Honor (ROH), which took place on March 1, 2015 at The Orleans, a hotel and casino in the Las Vegas-area community of Paradise, Nevada.  This event was the third live pay-per-view for ROH.",
+      "CMLL 79th Anniversary Show\n\nThe CMLL 79th Anniversary Show was a professional wrestling event produced by Consejo Mundial de Lucha Libre (CMLL) that took place on September 14, 2012 in CMLL's home arena Arena M\u00e9xico in Mexico City, Mexico.  The event commemorated the 79th anniversary of CMLL, the oldest professional wrestling promotion in the world.  The Anniversary show is normally CMLL's biggest show of the year, their Super Bowl event.  The 79th Anniversary show was also billed as \"Juicio Final\", or \"Final Justice\"/\"Doomsday\", a title that CMLL has used at times either as a tag line for the tag line for an Anniversary show or as the name of a separate super show produced by CMLL marketed as \"CMLL Juicio Final\".  The show replaced CMLL's regular Friday night \"Super Viernes\" (\"Super Friday\") shows and was taped for later broadcast.",
+      "CMLL 63rd Anniversary Show\n\nThe CMLL 63rd Anniversary Show was a professional wrestling major show event produced by Consejo Mundial de Lucha Libre (CMLL) in 1996.  Different sources identify different shows in September as the actual Anniversary Show, either on September 20 or September 27, or possibly both as CMLL has held multiple shows to commemorate their anniversary in the past.  Both shows took place in Arena M\u00e9xicoin Mexico City, Mexico.  The September 20th show consisted of five matches, with the main event seeing Rayo de Jalisco Jr. defend the CMLL World Heavyweight Championship against challenger Gran Markus Jr. On the undercard El Hijo del Santo and Negro Casas faced off in a singles match, working a storyline that a year later, at the CMLL 64th Anniversary Show saw them wrestle in a \"Lucha de Apuestas\", hair vs. mask match.  Also on the show Lola Gonzales defended the TWF Women's Championship against Lioness Asuka as well as three further matches.  The September 27th show consisted of at least four matches, with the main event being a Best two-out-of-three falls\"Lucha de Apuesta\" hair vs. hair match between rivals Emilio Charles Jr. and Silver King.  One or both events commemorated the 63rd anniversary of CMLL, the oldest professional wrestling promotion in the world.  The Anniversary show is CMLL's biggest show of the year, their Super Bowl event.",
+      "Robert Holding\n\nRobert Earl Holding (November 29, 1926 \u2013 April 19, 2013) was an American businessman who owned Sinclair Oil Corporation, the Little America Hotels, the Grand America Hotel, the Westgate Hotel in San Diego, California (directed by Georg Hochfilzer), and two ski resorts, Sun Valley in central Idaho since 1977, and Snowbasin near Ogden, Utah, since 1984.",
+      "EMLL 30th Anniversary Show (2)\n\nMexican professional wrestling promotion celebrated their 30th anniversary with two professional wrestling major shows centering on the anniversary date in early to mid September.  The second EMLL 30th Anniversary Show took place on September 27, 1963 in Arena M\u00e9xico, Mexico City, Mexico to commemorated the anniversary of EMLL, which over time became the oldest professional wrestling promotion in the world.  The Anniversary show is EMLL's biggest show of the year, their Super Bowl event."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ac4e13f554299076e296e2d",
+    "query": "which German philosopher wrote \"The opera \"Lulu\"  ",
+    "split": "dev",
+    "gold_titles": [
+      "Lulu (opera)",
+      "Theodor W. Adorno"
+    ],
+    "pre_rerank_titles": [
+      "Lulu (opera)",
+      "Zeitoper",
+      "Der Widersp\u00e4nstigen Z\u00e4hmung",
+      "Theodor W. Adorno",
+      "Kurt Weill",
+      "Christian Wolff (philosopher)",
+      "Marie Wilt",
+      "Karl Aschenbrenner",
+      "The Tutor (Brecht)",
+      "Otto F. Walter",
+      "Daniel C. Gerould",
+      "Christoph Marthaler",
+      "Little Lulu and Her Little Friends",
+      "Johann Gottlieb Fichte",
+      "The Flight Across the Ocean",
+      "Titta Ruffo",
+      "Ulrich Fugger the Younger",
+      "Otto von Bismarck",
+      "Lovisa Simson",
+      "Fotos Politis"
+    ],
+    "post_rerank_titles": [
+      "Lulu (opera)",
+      "Zeitoper",
+      "Johann Gottlieb Fichte",
+      "Little Lulu and Her Little Friends",
+      "Der Widersp\u00e4nstigen Z\u00e4hmung"
+    ],
+    "demoted_titles": [
+      "Theodor W. Adorno"
+    ],
+    "final_context": [
+      "Lulu (opera)\n\nLulu (composed from 1929\u20131935, premi\u00e8red incomplete in 1937 and complete in 1979) is an opera in three acts by Alban Berg.  The German-language libretto was adapted by Berg himself from Frank Wedekind's two \"Lulu\" plays, \"Erdgeist\" (\"Earth Spirit\", 1895) and \"Die B\u00fcchse der Pandora\" (\"Pandora's Box\", 1904).  Berg died before completing the third and final act, and in the following decades, the opera was typically performed incomplete.  Since its publication in 1979, however, the Friedrich Cerha orchestration has become popular.  Theodor W. Adorno wrote \"The opera \"Lulu\" is one of those works that reveals the extent of its quality the longer and more deeply one immerses oneself in it.\"",
+      "Zeitoper\n\nZeitoper (German: \"opera of the time\") was a short-lived genre of opera associated with Weimar Germany.  It is not known when or by whom the term was coined, but by 1928 Kurt Weill (\"Zeitoper\" in \"Melos\") was able to complain that it was more a slogan than a description.  Like \"opera buffa\" it used contemporary settings and characters, comic or at least satiric plots ('s \"Maschinist Hopkins\" is a sole tragic example) and aimed at musical accessibility.  Two distinguishing characteristics are a tendency to incorporate modern technology (\"Jonny spielt auf\": trains, \"Der Lindberghflug\": airplanes, \"Von Heute auf Morgen\": telephones, and even elevators) and frequent allusions to popular music, especially jazz.  This last, more than any social satire, earned the suspicion of the political right and ensured that it would not survive into the Nazi era.",
+      "Johann Gottlieb Fichte\n\nJohann Gottlieb Fichte ( ; ] ; May 19, 1762 \u2013 January 27, 1814), was a German philosopher who became a founding figure of the philosophical movement known as German idealism, which developed from the theoretical and ethical writings of Immanuel Kant.  Recently, philosophers and scholars have begun to appreciate Fichte as an important philosopher in his own right due to his original insights into the nature of self-consciousness or self-awareness.  Fichte was also the originator of \"thesis\u2013antithesis\u2013synthesis\", an idea that is often erroneously attributed to Hegel.  Like Descartes and Kant before him, Fichte was motivated by the problem of subjectivity and consciousness.  Fichte also wrote works of political philosophy; he has a reputation as one of the fathers of German nationalism.",
+      "Little Lulu and Her Little Friends\n\nLittle Lulu and Her Little Friends (\u30ea\u30c8\u30eb\u30fb\u30eb\u30eb\u3068\u3061\u3063\u3061\u3083\u3044\u4ef2\u9593 , Ritoru Ruru to Chitchai Nakama ) is a 26-episode Japanese anime television series produced by Nippon Animation which aired on ABC and NET from October 3, 1976 to April 3, 1977.  The series was directed by Fumio Kurokawa and featuring voice actresses Eiko Masuyama and Minori Matsushima as the voice of Lulu.  It is also based on Little Lulu comics by American cartoonist Marjorie Henderson Buell.  An English-dubbed version of the anime was made for the American market by ZIV International in 1978, and the series was also released in Italian, German, Hebrew, Arabic, Spanish, and Brazilian Portuguese.  The \"Little Lulu\" anime is extremely rare and has been out of print in the United States for years.",
+      "Der Widersp\u00e4nstigen Z\u00e4hmung\n\nDer Widersp\u00e4nstigen Z\u00e4hmung (also: Der Widerspenstigen Z\u00e4hmung ) (English: \"The Taming of the Shrew\") is a German-language comic opera in four acts by the German composer Hermann Goetz.  It was written between 1868 and 1872 and first performed at the National Theatre Mannheim on 11 October 1874 under the conductor Ernst Frank.  The libretto, by and the composer, is based on Shakespeare's \"The Taming of the Shrew\".  The style of the opera shows Goetz turning away from the musical ideas of Richard Wagner towards the classicism of Mozart.  \"Der Widersp\u00e4nstigen Z\u00e4hmung \" was a huge success, not only in Germany but in the United States and in Great Britain, where it received high praise from George Bernard Shaw."
+    ],
+    "generated_answer": "The German philosopher who wrote \"The opera 'Lulu'\" is Theodor W. Adorno."
+  },
+  {
+    "id": "5ae14b0655429920d52343a6",
+    "query": "Bangalore Naatkal starred which actor and photographer?",
+    "split": "dev",
+    "gold_titles": [
+      "Bangalore Naatkal",
+      "Rana Daggubati"
+    ],
+    "pre_rerank_titles": [
+      "Bangalore Naatkal",
+      "Saad Khan",
+      "Bhaskar (director)",
+      "Ranga Shankara",
+      "Rana Daggubati",
+      "K. S. Bhavani Shankar",
+      "PeeVee",
+      "I Am Sorry Mathe Banni Preethsona",
+      "Antha Ezhu Naatkal",
+      "Ankur Betageri",
+      "Shamata Anchan",
+      "Bylakuppe",
+      "Jim Ankan Deka",
+      "Karishma Tanna",
+      "Win (film)",
+      "Elephant Boy (film)",
+      "Sachin Gupta",
+      "Peter Hein",
+      "Bhaji in Problem",
+      "Tina &amp; Lolo"
+    ],
+    "post_rerank_titles": [
+      "Bangalore Naatkal",
+      "Jim Ankan Deka",
+      "Antha Ezhu Naatkal",
+      "Bhaskar (director)",
+      "PeeVee"
+    ],
+    "demoted_titles": [
+      "Rana Daggubati"
+    ],
+    "final_context": [
+      "Bangalore Naatkal\n\nBangalore Naatkal (English: \"Bangalore Days\" ) is a 2016 Indian Tamil comedy-drama film directed by Bommarillu Bhaskar, which is a remake of the 2014 Malayalam film \"Bangalore Days\" written and directed by Anjali Menon.  Featuring an ensemble cast consisting of Arya, Bobby Simha and Sri Divya in the lead roles, it tells the story of three cousins who live their childhood dream of living and enjoying in the city of Bangalore.  It also stars Rana Daggubati, Raai Laxmi, Parvathy and Samantha in other pivotal roles.  Produced by Prasad V Potluri under his banner PVP cinema, the film released on 5 February 2016.  Unlike the original, this movie received mixed reviews and failed at the box office, with critics and fans drawing comparisons with the original.",
+      "Jim Ankan Deka\n\nJim Ankan Deka (; born 1 June 1980) is an Assamese musician, documentary film maker, photographer and director of Bangalore based organisation and music school Eastern Fare Music Foundation.  He is the first Assamese to open a music institute and a production house in Bangalore, India.  He won multiple awards for his song \"Aawaz - speak up against sexual violence\" based on the 2012 Delhi gang rape incident.",
+      "Antha Ezhu Naatkal\n\nAntha 7 Naatkal (read as \"\"Antha Ezhu Naatkal\"\"; English: \"Those Seven Days\" ) is a 1981 Tamil language film.  Directed by and starred in by K. Bhagyaraj, the movie follows the life and ambitions of the hero, Palakkad Madhavan played by K. Bhagyaraj and his sidekick Gopi (child actor Khaja Sharif).  The movie was a great hit and very well received by the public.  It was remade in to the Telugu as \"Radha Kalyanam\" and then made in Hindi as \"Woh Saat Din\".",
+      "Bhaskar (director)\n\nBhaskar, popularly known as Bommarillu Bhaskar, is a Telugu film director.  In his early career, he worked as associate director on films \"Bhadra\" and \"Arya\".  His directorial debut \"Bommarillu\" starring Siddarth Narayan and Genelia D'souza was a blockbuster, which earned him two Nandi Awards, for best debut director and best original screenplay.  His next venture, \"Parugu\" starring Allu Arjun was a box office hit. \" Orange\" starring Ram Charan was his next film, which gained mixed response.  His fourth film was \"Ongole Githa\" a revenge drama which was a box office and critical failure.  His latest Tamil film Bangalore Naatkal starring Arya, Rana Daggubati, Samantha Ruth Prabhu, Sri Divya, Bobby Simha was released in 2016 and had mixed responses.",
+      "PeeVee\n\nPerumal Venkatesan aka PeeVee (1979, Villupuram, Tamil Nadu, India) is a people photographer and creative entrepreneur based in Bangalore, India.  He co-founded the Thalam website.  a creative space, both in Bangalore.  His photography works have been published in various Indian and international media.  His work has also been exhibited at art galleries across India."
+    ],
+    "generated_answer": "Bangalore Naatkal starred Arya, and the photographer mentioned in the context is PeeVee (Perumal Venkatesan)."
+  },
+  {
+    "id": "5a75fa14554299109176e5dc",
+    "query": "Which tournament, organised by the Professional Darts Corporation, is planned to finish at the multi-purpose indoor arena located in the centre of The O2 entertainment complex on the Greenwich Peninsula in south-east London?",
+    "split": "dev",
+    "gold_titles": [
+      "2018 Premier League Darts",
+      "The O2 Arena"
+    ],
+    "pre_rerank_titles": [
+      "The O2 Arena",
+      "2018 Premier League Darts",
+      "2016 Premier League Darts",
+      "PDC World Darts Championship",
+      "2017 Premier League Darts",
+      "2014 Premier League Darts",
+      "2015 Premier League Darts",
+      "2012 Premier League Darts",
+      "2013 Premier League Darts",
+      "Dave Chisnall",
+      "1980 Paris Open",
+      "Metro Radio Arena",
+      "List of dirt track ovals in the United Kingdom",
+      "Wapping",
+      "The Orleans",
+      "1974 Paris Open",
+      "Forest Hill Pools",
+      "Town of Ramsgate",
+      "1983 Wimbledon Championships \u2013 Men's Doubles",
+      "Dirt track racing in the United Kingdom"
+    ],
+    "post_rerank_titles": [
+      "2017 Premier League Darts",
+      "2018 Premier League Darts",
+      "2016 Premier League Darts",
+      "2013 Premier League Darts",
+      "2015 Premier League Darts"
+    ],
+    "demoted_titles": [
+      "The O2 Arena"
+    ],
+    "final_context": [
+      "2017 Premier League Darts\n\nThe 2017 Betway Premier League Darts was a darts tournament organised by the Professional Darts Corporation \u2013 the thirteenth edition of the tournament.  The event began on Thursday 2 February at the Metro Radio Arena in Newcastle and ended with the Play-Offs at The O2 Arena in London on Thursday 18 May.  This is the fourth year that the tournament is sponsored by Betway.",
+      "2018 Premier League Darts\n\nThe 2018 Unibet Premier League Darts will be a darts tournament organised by the Professional Darts Corporation \u2013 the fourteenth edition of the tournament.  The event will begin on Thursday 1 February at the 3Arena in Dublin and will end with the Play-Offs at The O2 Arena in London on Thursday 17 May.  This is the first year that the tournament is sponsored by Unibet.",
+      "2016 Premier League Darts\n\nThe 2016 Betway Premier League Darts was a darts tournament organised by the Professional Darts Corporation \u2013 the twelfth edition of the tournament.  The event began on Thursday 4 February at the First Direct Arena in Leeds and ended with the Play-Offs at The O2 Arena in London on Thursday 19 May.  The tournament saw its first visit to the Netherlands after agreeing to go to Ahoy Arena in Rotterdam on Thursday 12 May, joining 15 other venues across the UK and Ireland.  This is the third year that the tournament was sponsored by Betway.",
+      "2013 Premier League Darts\n\nThe 2013 McCoy's Premier League Darts was a darts tournament organised by the Professional Darts Corporation; the ninth edition of the tournament.  The event began at the Odyssey Arena in Belfast on Thursday 7 February, and ended at The O Arena, London on Thursday 16 May.  The tournament was shown live on Sky Sports in the UK and Ireland.",
+      "2015 Premier League Darts\n\nThe 2015 Betway Premier League Darts was a darts tournament organised by the Professional Darts Corporation; the eleventh edition of the tournament.  The event began at the First Direct Arena in Leeds on Thursday 4 February, and ended at The O Arena, London on Thursday 21 May.  The tournament was shown live on Sky Sports in the UK and Ireland.  This was the second year that the tournament was sponsored by Betway."
+    ],
+    "generated_answer": "The tournament planned to finish at The O2 Arena in London is the 2018 Unibet Premier League Darts."
+  },
+  {
+    "id": "5a849c1b5542997175ce1ef9",
+    "query": "What sort of activist is the author of The Irrational Atheist? ",
+    "split": "dev",
+    "gold_titles": [
+      "The Irrational Atheist",
+      "Vox Day"
+    ],
+    "pre_rerank_titles": [
+      "The Irrational Atheist",
+      "Rational Response Squad",
+      "Atheist Ireland",
+      "Eddie Tabash",
+      "Dan Barker",
+      "Hemant Mehta",
+      "Frederic C. Rich",
+      "Goparaju Ramachandra Rao",
+      "Vox Day",
+      "Heather Henderson",
+      "Nietzsche: Philosopher, Psychologist, Antichrist",
+      "Richard Foreman",
+      "Center for Organizational Research and Education",
+      "Leviathan (newspaper)",
+      "Rachel Maddow",
+      "Ahmad Fardid",
+      "Ivan Coyote",
+      "Karl Aschenbrenner",
+      "Matthew F. Hale",
+      "Christian Wolff (philosopher)"
+    ],
+    "post_rerank_titles": [
+      "Rational Response Squad",
+      "The Irrational Atheist",
+      "Hemant Mehta",
+      "Dan Barker",
+      "Goparaju Ramachandra Rao"
+    ],
+    "demoted_titles": [
+      "Vox Day"
+    ],
+    "final_context": [
+      "Rational Response Squad\n\nThe Rational Response Squad, or RRS, is an atheist activist group that confronts what it considers to be irrational claims, made by theists, particularly Christians.  The most visible member of RRS is co-founder Brian Sapient.  The Rational Response Squad, along with the filmmaker Brian Flemming, made headlines in December 2006 with their Blasphemy Challenge.",
+      "The Irrational Atheist\n\nThe Irrational Atheist: Dissecting the Unholy Trinity of Dawkins, Harris, and Hitchens is a 2008 non-fiction book by Vox Day.",
+      "Hemant Mehta\n\nHemant Mehta (born 1983) is an author, blogger, and atheist activist who gained fame for \"selling his soul\" on eBay.  Mehta is a regular speaker at atheist events and has sat on the boards of charitable organizations such as the Secular Student Alliance and the Foundation Beyond Belief.  He also runs a blog on Patheos, Friendly Atheist, in which he and his associates publish articles several times a day.",
+      "Dan Barker\n\nDaniel Edwin Barker (born June 25, 1949) is an American atheist activist who served as a Christian preacher and musician for 19 years but left Christianity in 1984.  He and his wife Annie Laurie Gaylor are the current co-presidents of the Freedom From Religion Foundation.  He has written numerous articles for \"Freethought Today\", an American freethought newspaper.  He is the author of several books including \"Losing Faith in Faith: From Preacher to Atheist\".",
+      "Goparaju Ramachandra Rao\n\nGoparaju Ramachandra Rao (nickname: Gora) (15 November 1902 \u2013 26 July 1975) was an Indian social reformer, atheist activist and a participant in the Indian independence movement.  He authored many books on atheism and proposed atheism as self-confidence.  He propagated positive atheism by his articles, speeches, books and his social work.  He is the founder of Atheist Centre along with his wife Saraswathi Gora and a few volunteers."
+    ],
+    "generated_answer": "The author of The Irrational Atheist, Vox Day, is an atheist activist."
+  },
+  {
+    "id": "5a81108855429926c1cdace2",
+    "query": "What is the global rank by population of the city that Daewoong Pharmaceutical Co., Ltd is based in?",
+    "split": "dev",
+    "gold_titles": [
+      "Daewoong Pharmaceutical Co., Ltd",
+      "Seoul"
+    ],
+    "pre_rerank_titles": [
+      "Daewoong Pharmaceutical Co., Ltd",
+      "Taisho Pharmaceutical Co.",
+      "Tianyin Pharmaceutical",
+      "Seoul",
+      "PKU Healthcare",
+      "Green Cross (Japan)",
+      "Nanjing Ange Pharmaceutical",
+      "Danby (appliances)",
+      "Dehui",
+      "Kansas City, Missouri",
+      "Astellas Pharma",
+      "Wyodak Mine",
+      "Nepidermin",
+      "Battle of P'ohang-dong",
+      "Dallas County, Texas",
+      "Zhang Rong (physicist)",
+      "Ghayathi",
+      "Derry",
+      "Good Boy (song)",
+      "City of Salisbury"
+    ],
+    "post_rerank_titles": [
+      "Daewoong Pharmaceutical Co., Ltd",
+      "Taisho Pharmaceutical Co.",
+      "Nanjing Ange Pharmaceutical",
+      "Tianyin Pharmaceutical",
+      "Green Cross (Japan)"
+    ],
+    "demoted_titles": [
+      "Seoul"
+    ],
+    "final_context": [
+      "Daewoong Pharmaceutical Co., Ltd\n\nDaewoong Pharmaceutical Co., Ltd (Korean: \ub300\uc6c5\uc81c\uc57d) is a Seoul, South Korea-based bioengineering company operating as a subsidiary of Daewoong Co., Ltd., a global health care group.  Daewoong Pharmaceutical primarily engages in the manufacture of pharmaceutical products in South Korea, including prescription and over-the-counter healthcare products.",
+      "Taisho Pharmaceutical Co.\n\nTaisho Pharmaceutical Co., Ltd. (\u5927\u6b63\u88fd\u85ac\u682a\u5f0f\u4f1a\u793e, Taisho Seiyaku Kabushiki-gaisha ) () is a Japanese pharmaceutical company based in Tokyo.",
+      "Nanjing Ange Pharmaceutical\n\nNanjing Ange Pharmaceutical Co., Ltd. () is a pharmaceutical company in Nanjing, in the People's Republic of China, specializing in the development of \u201cNew Drugs\u201d (the drugs that previously have not been marketed in China, i.e., New Chemical Entities for China's FDA) as well as the research, development, production and trade of chemical APIs and pharmaceutical intermediates.",
+      "Tianyin Pharmaceutical\n\nTianyin Pharmaceutical () was set up in 1994 and now is based in Cheng Du, China.  The company focuses on biopharmaceutical medicines, famous for its generics, traditional Chinese medicines. Most of the products are used in internal medicines, gynecology, hepatology, otolaryngology, urology, neurology, gastroenterology, and orthopedics.  Chengdu Tianyin Pharmaceutical Co., Ltd. is the TPI\u2019s subsidiary.",
+      "Green Cross (Japan)\n\nGreen Cross Corporation (\u682a\u5f0f\u4f1a\u793e\u30df\u30c9\u30ea\u5341\u5b57; \"Kabushiki Gaisha Midori J\u016bji\") was one of the premier pharmaceutical companies in Japan.  The company merged into Yoshitomi Pharmaceutical Co., Ltd. (\u5409\u5bcc\u88fd\u85ac\u682a\u5f0f\u4f1a\u793e) on April 1, 1998, and renamed to Welfide Corporation (\u30a6\u30a7\u30eb\u30d5\u30a1\u30a4\u30c9\u682a\u5f0f\u4f1a\u793e) on April 1, 2000.  Finally Welfide Corp. and Mitsubishi-Tokyo Pharmaceutical Inc. (\u4e09\u83f1\u6771\u4eac\u88fd\u85ac\u682a\u5f0f\u4f1a\u793e) were merged to form Mitsubishi Pharma Corporation (\u4e09\u83f1\u30a6\u30a7\u30eb\u30d5\u30a1\u30fc\u30de\u682a\u5f0f\u4f1a\u793e) on October 1, 2001."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5a8f979255429918e830d288",
+    "query": "What park is just south of the location where the New York Jets played prior to moving to Shea Stadium? ",
+    "split": "holdout",
+    "gold_titles": [
+      "1964 New York Jets season",
+      "Polo Grounds"
+    ],
+    "pre_rerank_titles": [
+      "Shea Stadium",
+      "History of the New York Jets",
+      "1977 New York Jets season",
+      "1964 New York Jets season",
+      "2010 New York Jets season",
+      "Bridgeport Jets",
+      "1968 American Football League Championship Game",
+      "Polo Grounds",
+      "Alex Anthony",
+      "Jerome Barkum",
+      "50 Hudson Yards",
+      "10 Hudson Yards",
+      "Veterans Memorial Stadium (Pago Pago)",
+      "15 Hudson Yards",
+      "30 Hudson Yards",
+      "2011\u201312 Winnipeg Jets season",
+      "35 Hudson Yards",
+      "55 Hudson Yards",
+      "Grey Gardens (estate)",
+      "Grace and Thomaston Buildings"
+    ],
+    "post_rerank_titles": [
+      "Shea Stadium",
+      "1964 New York Jets season",
+      "History of the New York Jets",
+      "1968 American Football League Championship Game",
+      "1977 New York Jets season"
+    ],
+    "demoted_titles": [
+      "Polo Grounds"
+    ],
+    "final_context": [
+      "Shea Stadium\n\nShea Stadium (formally known as William A. Shea Municipal Stadium) ) was a stadium in Flushing Meadows\u2013Corona Park, Queens, New York City.  Built as a multi-purpose stadium, it was the home park of Major League Baseball's New York Mets from 1964 to 2008, as well as the New York Jets football team from 1964 to 1983.",
+      "1964 New York Jets season\n\nThe 1964 New York Jets season was the fifth season for the team in the American Football League (AFL).  The season marked their first in Shea Stadium, after four seasons in the Polo Grounds.  The season began with the team trying to improve on their 5\u20138\u20131 record from 1963 under head coach Weeb Ewbank.  The Jets finished the season 5\u20138\u20131.",
+      "History of the New York Jets\n\nThe history of the New York Jets American football team began in 1959 with the founding of the Titans of New York, an original member of the American Football League (AFL); they began actual play the following year.  The team had little success in its early years.  After playing three seasons at the Polo Grounds, the team changed its name to the New York Jets, and moved into newly built Shea Stadium in 1964.  In January 1965, the Jets signed University of Alabama quarterback Joe Namath to a then-record contract.  The team showed gradual improvement in the late 1960s, posting its first winning record in 1967 and winning its only American Football League championship in 1968.  By winning the title, New York earned the right to play in Super Bowl III against the champions of the National Football League (NFL), the Baltimore Colts.  The Jets defeated the Colts in the game; in the aftermath of the upset, the AFL was deemed a worthy partner to the NFL as the two leagues merged.",
+      "1968 American Football League Championship Game\n\nThe 1968 AFL Championship Game was the ninth annual AFL championship game, played on December 29 at Shea Stadium in Queens, New York City, New York.  It matched the defending champion Oakland Raiders (12\u20132) of the Western Division and the host New York Jets (11\u20133) of the Eastern Division, who were slight favorites.  The Raiders had hosted a tiebreaker playoff game the week before against the Kansas City Chiefs (12\u20132) to determine the Western Division champion, while the Eastern champion Jets were idle.",
+      "1977 New York Jets season\n\nThe 1977 New York Jets season was the 18th season for the team and the 8th in the National Football League.  It began with the team trying to improve upon its 3\u201311 record from 1976 under new head coach Walt Michaels and beginning the post-Joe Namath era.  However, the Jets struggled with their third consecutive 3-11 season.  They won a major off the field court decision.  As per the memorandum of understanding signed in late 1961 by team original owner (as the New York Titans) Harry Wismer, Shea Stadium's co-tenants, the New York Mets, would have exclusive use of the stadium until they had completed their season.  The Jets were, in most years, required to open the season with several road games, a problem made worse in 1969 and 1973 when the Mets had long playoff runs.  Feeling that this arrangement was a disadvantage, the team announced in 1977 that they would play two home games a year during the month of September at the Giants' new home in New Jersey, Giants Stadium.  Litigation began between New York City and the Jets over the issue, and in the lawsuit's settlement, the city agreed to allow the Jets to play two September home games a season at Shea beginning in 1978 for the remaining six years in the Jets' lease.  In 1977, the Jets were to play one September game at Giants Stadium and an October 2 game at Shea.  From 1967 through this season\u2014a span of 11 seasons\u2014the Jets did not play a home game at Shea Stadium in the month of September.  As of 2017, the Jets are the first (and so far, only) team in NFL history to finish 3 straight seasons with only 3 wins.  Since the NFL schedule expanded to 16 games in 1978, no team has finished 3-13 3 years in a row."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ab9618f554299743d22eb28",
+    "query": " Dayton's Devils had a cameo from the \"MASH\" star who played what role on the show?",
+    "split": "dev",
+    "gold_titles": [
+      "Dayton's Devils",
+      "Mike Farrell"
+    ],
+    "pre_rerank_titles": [
+      "Dayton's Devils",
+      "Trapper John, M.D.",
+      "Dayton Demonz",
+      "Andy Taylor (The Andy Griffith Show)",
+      "Mike Farrell",
+      "Paul DeBoy",
+      "Don Johnson",
+      "Dean Jones (actor)",
+      "Devils Ball",
+      "Valerie Spencer",
+      "List of Miami Vice guest appearances",
+      "Cameo appearance",
+      "Beyond Vaudeville",
+      "Marian Seldes",
+      "Bobby Fox",
+      "Doc Holliday",
+      "Matt Bomer",
+      "That Darn Cat!",
+      "Shannon Elizabeth",
+      "Firearms in Miami Vice"
+    ],
+    "post_rerank_titles": [
+      "Dayton's Devils",
+      "Trapper John, M.D.",
+      "Cameo appearance",
+      "Dayton Demonz",
+      "Shannon Elizabeth"
+    ],
+    "demoted_titles": [
+      "Mike Farrell"
+    ],
+    "final_context": [
+      "Dayton's Devils\n\nDayton's Devils is a 1968 crime film starring Rory Calhoun, Leslie Nielsen and Lainie Kazan.  It was Rigg Kennedy's first film. \" M*A*S*H\" star Mike Farrell made a cameo appearance.",
+      "Trapper John, M.D.\n\nTrapper John, M.D. is an American medical drama television series and spin-off of the film \"MASH\" (1970).  Pernell Roberts portrayed the title character, a lovable surgeon who became a mentor and father figure in San Francisco, California.  The show ran on CBS from September 23, 1979 to September 4, 1986.  Roberts played the character more than twice as long as had Wayne Rogers (1972\u201375) on the TV series \"M*A*S*H\".",
+      "Cameo appearance\n\nA cameo role or cameo appearance ( ; often shortened to just cameo) is a brief appearance or voice part of a known person in a work of the performing arts, typically unnamed or appearing as themselves.  These roles are generally small, many of them non-speaking ones, and are commonly either appearances in a work in which they hold some special significance (such as actors from an original movie appearing in its remake) or renowned people making uncredited appearances.  Short appearances by celebrities, film directors, politicians, athletes or musicians are common.  A crew member of the movie or show playing a minor role can be referred to as a cameo as well, such as Alfred Hitchcock's frequently performed cameos.",
+      "Dayton Demonz\n\nThe Dayton Demonz were a professional ice hockey team based in Dayton, Ohio, in the Federal Hockey League.  After the Dayton Gems of the Central Hockey League ceased operations, the Demonz were created as an expansion team in the FHL.  The team played their home games at the Hara Arena in nearby Trotwood.  The team was originally known as the Dayton Devils before changing names prior to their inaugural season.",
+      "Shannon Elizabeth\n\nShannon Elizabeth Fadal (born (1973--) 7, 1973 ), known professionally as Shannon Elizabeth, is an American actress and former fashion model.  Elizabeth is well known for her roles in comedy films such as \"American Pie\", \"Scary Movie\" and \"Jay and Silent Bob Strike Back\".  She is also known for her work in horror films such as \"Jack Frost\", \"Thirteen Ghosts\", \"Cursed\", and \"Night of the Demons\".  She became widely known as a sex symbol for her role in the 1999 comedy film \"American Pie\".  She also had a cameo in the film \"Love Actually\" and in \"Catch a Christmas Star\" in which she sings for the first time on camera."
+    ],
+    "generated_answer": "Dayton's Devils had a cameo from Mike Farrell, who played the role of B.J. Hunnicutt on the show \"M*A*S*H\"."
+  },
+  {
+    "id": "5ab55455554299488d4d993b",
+    "query": " Mount Stimson is the second highest peak in national park that encompasses how many acres?",
+    "split": "dev",
+    "gold_titles": [
+      "Glacier National Park (U.S.)",
+      "Mount Stimson"
+    ],
+    "pre_rerank_titles": [
+      "Mount Stimson",
+      "Mount Pinchot (Montana)",
+      "Glacier National Park (U.S.)",
+      "Mount Schurz",
+      "Mount Le Conte (Tennessee)",
+      "Mount Tehama",
+      "Mount Foraker",
+      "Thompson Peak (California)",
+      "Mount Hubley (Alaska)",
+      "Mount Rutford",
+      "Idaho Panhandle National Forests",
+      "St\u00f8lsdalsnutane",
+      "National parks of Taiwan",
+      "Palouse National Forest",
+      "Ngadi Chuli",
+      "Pisgah National Forest",
+      "Huron-Manistee National Forests",
+      "Leviathan Mine",
+      "Art Loeb Trail",
+      "Protected areas of Himachal Pradesh"
+    ],
+    "post_rerank_titles": [
+      "Mount Stimson",
+      "Mount Schurz",
+      "Mount Foraker",
+      "Mount Le Conte (Tennessee)",
+      "Mount Tehama"
+    ],
+    "demoted_titles": [
+      "Glacier National Park (U.S.)"
+    ],
+    "final_context": [
+      "Mount Stimson\n\nMount Stimson (10142 ft ) is the second highest peak in Glacier National Park, located in Montana, United States.  It is part of the Lewis Range, which spans much of the park.  It is located in the remote southwestern portion of the park, approximately 5 mi west of the Continental Divide and 12 mi southeast of Lake McDonald.  It is drained by Pinchot Creek (on the south) and Nyack Creek (on the other sides), both of which flow into the Middle Fork of the Flathead River.",
+      "Mount Schurz\n\nMount Schurz el.  11007 ft is a mountain peak in the Absaroka Range in Yellowstone National Park.  Mount Schurz is the second highest peak in Yellowstone.  The mountain was originally named Mount Doane by Henry D. Washburn during the Washburn\u2013Langford\u2013Doane Expedition in 1871.  Later the name Mount Doane was given to another peak in the Absaroka Range by geologist Arnold Hague.  In 1885, Hague named the mountain for the 13th U.S. Secretary of the Interior, Carl Schurz (1877\u20131881).  Schurz was the first Secretary of the Interior to visit Yellowstone and a strong supporter of the national park movement.",
+      "Mount Foraker\n\nMount Foraker is a 17400 ft mountain in the central Alaska Range, in Denali National Park, 14 mi southwest of Denali.  It is the second highest peak in the Alaska Range, and the third highest peak in the United States.  It rises almost directly above the standard base camp for Denali, on a fork of the Kahiltna Glacier also near Mount Hunter in the Alaska Range.",
+      "Mount Le Conte (Tennessee)\n\nMount Le Conte (or LeConte) is a mountain in Sevier County, Tennessee located in the Great Smoky Mountains National Park.  At 6593 ft it is the third highest peak in the national park, behind Clingmans Dome (6,643\u00a0ft, 2,024 m) and Mount Guyot (6,621\u00a0ft, 2,018 m).  It is also the highest peak that is completely within Tennessee.  However, from its immediate base to its summit, Mount Le Conte is one of the highest peaks in the Appalachian Mountains rising 5,301\u00a0ft (1,616 m) from its base, near Gatlinburg, Tennessee (1,292\u00a0ft/394 m).",
+      "Mount Tehama\n\nMount Tehama (also called Brokeoff Volcano or Brokeoff Mountain) is an eroded andesitic stratovolcano in the Cascade Volcanic Arc and the Cascade Range in Northern California.  Part of the Lassen volcanic area, its highest remaining remnant, Brokeoff Mountain, is itself the second highest peak in Lassen Volcanic National Park and connects to the park's highest point, Lassen Peak.  Located on the border of Tehama County and Shasta County, Tehama's peak is the highest point in the former.  The hikers that summit this mountain each year are treated to \"exceptional\" views of Lassen Peak, the Central Valley of California, and many of the park's other features.  On clear days, Mount Shasta can also be seen in the distance."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5aba89fb5542994dbf019933",
+    "query": "The World War I Air Force pilot who has been credited with 80 air combat victories has been the subject of what forms of media?",
+    "split": "dev",
+    "gold_titles": [
+      "Manfred von Richthofen",
+      "The Red Baron in popular culture"
+    ],
+    "pre_rerank_titles": [
+      "List of victories of Manfred von Richthofen",
+      "The Red Fighter Pilot",
+      "The Red Baron in popular culture",
+      "Manfred von Richthofen",
+      "Les Clisby",
+      "Frank Luke",
+      "Cesar Rodriguez (United States Air Force pilot)",
+      "Gervais Raoul Lufbery",
+      "Ed Rasimus",
+      "Keith Park",
+      "Ilmari Juutilainen",
+      "Arthur Noss",
+      "Quentin C. Aanenson",
+      "Tadeusz Sawicz",
+      "Fighter Pilot: Operation Red Flag",
+      "Cecil Chaudhry",
+      "Lydia Litvyak",
+      "Hermann G\u00f6ring",
+      "Michael Veitch",
+      "Theatre of War (video game)"
+    ],
+    "post_rerank_titles": [
+      "List of victories of Manfred von Richthofen",
+      "Manfred von Richthofen",
+      "The Red Fighter Pilot",
+      "Frank Luke",
+      "Arthur Noss"
+    ],
+    "demoted_titles": [
+      "The Red Baron in popular culture"
+    ],
+    "final_context": [
+      "List of victories of Manfred von Richthofen\n\nManfred Albrecht \"Freiherr\" von Richthofen (2 May 1892\u00a0\u2013 21 April 1918), widely known as the Red Baron, is considered the ace-of-aces of the First World War, being officially credited with 80 air combat victories, more than any other pilot of the war\u00a0\u2013 before being killed in action near Amiens on 21 April 1918.",
+      "Manfred von Richthofen\n\nManfred Albrecht Freiherr von Richthofen (2 May 1892 \u2013 21 April 1918), also known as the \"Red Baron\", was a fighter pilot with the German Air Force during World War I.  He is considered the ace-of-aces of the war, being officially credited with 80 air combat victories.",
+      "The Red Fighter Pilot\n\nThe Red Fighter Pilot (German: \"Der Rote Kampfflieger\") is a book written by Manfred von Richthofen, a famous German fighter pilot who is considered the top scoring ace of the First World War, being officially credited with 80 air combat victories.  Richthofen's most common German nickname was \"Der Rote Kampfflieger\".",
+      "Frank Luke\n\nFrank Luke Jr. (May 19, 1897\u00a0\u2013 September 29, 1918) was an American fighter ace, ranking second among U.S. Army Air Service pilots after Captain Eddie Rickenbacker in number of aerial victories during World War I (Rickenbacker was credited with 26 victories, while Luke's official score was 18).  Frank Luke was the first airman to receive the Medal of Honor.  Luke Air Force Base, Arizona, a U.S. Air Force pilot training installation since World War II, is named in his honor.",
+      "Arthur Noss\n\nSecond Lieutenant Arthur Rex Hurden Noss {'1': \", '2': \", '3': \", '4': \"} (22 January 1897 \u2013 15 September 1917) was a British World War I flying ace credited with nine aerial victories.  He won a Military Cross as Keith Park's gunner, and was killed in a flying accident shortly thereafter."
+    ],
+    "generated_answer": "The World War I Air Force pilot credited with 80 air combat victories, Manfred von Richthofen, has been the subject of a book titled \"The Red Fighter Pilot\" (German: \"Der Rote Kampfflieger\"), which he authored himself."
+  },
+  {
+    "id": "5a802b595542995d8a8ddf51",
+    "query": "What is the familiar name for the first operation in the Battle of Normandy, also codenamed Operation Overlord?",
+    "split": "holdout",
+    "gold_titles": [
+      "Operation Overlord",
+      "Thomas D. Howie"
+    ],
+    "pre_rerank_titles": [
+      "Operation Overlord",
+      "Normandy landings",
+      "Operation Dragoon",
+      "Operation Charnwood",
+      "American airborne landings in Normandy",
+      "Operation Perch",
+      "Mission Chicago",
+      "Mission Boston",
+      "Operation Quicksilver (deception plan)",
+      "Operation Michael",
+      "Ray Barker",
+      "Action of 2 May 1707",
+      "South German Offensive",
+      "Thomas D. Howie",
+      "Battle of H\u00fcrtgen Forest",
+      "First Battle of the Marne",
+      "Battle of Anholt",
+      "First Battle of Naktong Bulge",
+      "Sixth United States Army Group",
+      "Theatre of War (video game)"
+    ],
+    "post_rerank_titles": [
+      "Operation Overlord",
+      "Normandy landings",
+      "Operation Dragoon",
+      "Operation Charnwood",
+      "American airborne landings in Normandy"
+    ],
+    "demoted_titles": [
+      "Thomas D. Howie"
+    ],
+    "final_context": [
+      "Operation Overlord\n\nOperation Overlord was the codename for the Battle of Normandy, the Allied operation that launched the successful invasion of German-occupied Western Europe during World War II.  The operation was launched on 6 June 1944 with the Normandy landings (Operation Neptune, commonly known as D-Day).  A 1,200-plane airborne assault preceded an amphibious assault involving more than 5,000 vessels.  Nearly 160,000 troops crossed the English Channel on 6 June, and more than two million Allied troops were in France by the end of August.",
+      "Normandy landings\n\nThe Normandy landings (codenamed Operation Neptune) were the landing operations on Tuesday, 6 June 1944 (termed D-Day) of the Allied invasion of Normandy in Operation Overlord during World War II.  The largest seaborne invasion in history, the operation began the liberation of German-occupied northwestern Europe from Nazi control, and contributed to the Allied victory on the Western Front.",
+      "Operation Dragoon\n\nOperation Dragoon (initially Operation Anvil) was the code name for the Allied invasion of Southern France on 15August 1944.  The operation was initially planned to be executed in conjunction with Operation Overlord, the Allied landing in the Normandy, but the lack of available resources led to a cancellation of the second landing.  By July 1944 the landing was reconsidered, as the clogged-up ports in Normandy did not have the capacity to adequately supply the Allied forces.  Concurrently, the French High Command pushed for a revival of the operation that would include large numbers of French troops.  As a result, the operation was finally approved in July to be executed in August.",
+      "Operation Charnwood\n\nOperation Charnwood was an Anglo-Canadian offensive that took place from 8 to 9 July 1944, during the Battle for Caen, part of the larger Operation Overlord (code-name for the Battle of Normandy), in the Second World War.  The operation was intended to at least partially capture the German-occupied city of Caen (] ), which was an important objective for the Allies during the opening stages of Overlord.  It was also hoped that the attack would forestall the transfer of German armoured units from the Anglo-Canadian sector to the lightly screened American sector, where a major American offensive was being planned.  The British and Canadians advanced on a broad front and by the evening of the second day had taken Caen up to the Orne and Odon rivers.",
+      "American airborne landings in Normandy\n\nThe American airborne landings in Normandy were the first American combat operations during Operation Overlord, the invasion of Normandy by the Western Allies on June 6, 1944, during World War II.  Around 13,100 American paratroopers of the 82nd and 101st Airborne Divisions made night parachute drops early on D-Day, June 6, followed by 3,937 glider troops flown in by day.  As the opening maneuver of Operation Neptune (the assault operation for Overlord) the two American airborne divisions were delivered to the continent in two parachute and six glider missions."
+    ],
+    "generated_answer": "The familiar name for the first operation in the Battle of Normandy, also codenamed Operation Overlord, is the Normandy landings, commonly known as D-Day."
+  },
+  {
+    "id": "5a8de7c65542995085b37353",
+    "query": "Opel once owned and manufactured the brand known under one shared name in New Zealand and Australia, and that brand is now a subsidiary of what company?",
+    "split": "dev",
+    "gold_titles": [
+      "Holden",
+      "Opel"
+    ],
+    "pre_rerank_titles": [
+      "Opel",
+      "Holden",
+      "Holden Astra",
+      "Jaguar Land Rover",
+      "Opel Cascada",
+      "ANZ Bank New Zealand",
+      "Ansett New Zealand",
+      "NZI",
+      "GE Appliances",
+      "Hotpoint",
+      "D1NZ",
+      "Jetconnect",
+      "Talpa Holding",
+      "Danby (appliances)",
+      "Land Rover Defender",
+      "Australian Street Stock Championship",
+      "A4 Holding",
+      "Skelly Oil",
+      "Sony Pictures Networks",
+      "Viking Range"
+    ],
+    "post_rerank_titles": [
+      "Opel",
+      "Opel Cascada",
+      "Holden Astra",
+      "NZI",
+      "Jetconnect"
+    ],
+    "demoted_titles": [
+      "Holden"
+    ],
+    "final_context": [
+      "Opel\n\nOpel Automobile GmbH (Opel, ] ) is a German automobile manufacturer, a subsidiary of the French automobile manufacturer Groupe PSA since 1 August 2017.  In March 2017, Groupe PSA agreed to acquire Opel from General Motors.  The acquisition was approved by the European Commission regulatory authorities in July 2017.  Opel's headquarters are in R\u00fcsselsheim am Main, Hesse, Germany.  The company designs, engineers, manufactures and distributes Opel-branded passenger vehicles, light commercial vehicles, and vehicle parts for distribution in Africa, Asia, Europe, and South America.  Opel designed and manufactured vehicles are also sold under the Vauxhall brand in Great Britain, the Buick brand in the United States, Canada, Mexico, and China and the Holden brand in Australia and New Zealand.",
+      "Opel Cascada\n\nThe Opel Cascada (Spanish for \"waterfall\") is a Mid-size convertible engineered and manufactured by the German automaker Opel since 2013.  It is also marketed as the Opel Cabrio in Spain, Vauxhall Cascada in the United Kingdom, the Holden Cascada in Australia and New Zealand, and the Buick Cascada in the United States and China.",
+      "Holden Astra\n\nThe Holden Astra is a compact car marketed by Holden in Australia.  Spanning six generations, the original, Australia-only Astra of 1984 was a derivative of the locally produced Nissan Pulsar, as was the 1987 Astra.  It was succeeded by the Holden Nova in 1989\u2014another unique-to-Australia model line.  From 1995, the Holden Astra name was used in New Zealand, for a badge engineered version of the Opel Astra, which had been sold locally as an Opel since 1993.  The following year, Holden discontinued the Nova line in Australia in favour of the Opel-based Holden Astra.  On 1 May 2014, Holden announced to import the Opel Astra J GTC and Opel Astra J OPC with Holden badges to Australia and New Zealand.",
+      "NZI\n\nNZI or New Zealand Insurance is a major insurance company in New Zealand.  NZI was formed in Auckland in 1859 as the New Zealand Insurance Company Ltd and is one of New Zealand's largest and longest-serving fire and general insurance brands.  It merged with South British Insurance in 1981; the two companies had been equally matched rivals and were virtually the same size, but with different emphasis on the types of business they held.  The new company formed a parent, New Zealand South British Group Ltd, which maintained both brands concurrently before changing to the NZI Corporation in 1984 when the South British brand was phased out.  In January 2003 IAG, Insurance Australia Group, purchased NZI when acquiring Aviva's general insurance business, and NZI is now a subsidiary of IAG New Zealand Ltd.  Aviva predecessor General Accident bought NZI in 1989.  NZI focuses on providing products to the intermediated market; i.e. brokers and banks.",
+      "Jetconnect\n\nJetconnect is a wholly owned subsidiary airline of Qantas that is based in Auckland, New Zealand.  It was established in July 2002, commencing operations in October the same year.  It operates trans-Tasman services between New Zealand and Australia under the Qantas brand.  It employs crew based in New Zealand and operates aircraft registered in New Zealand.  It also operated domestic services within New Zealand until these services were taken over by Jetstar Airways, another Qantas subsidiary, on 10 June 2009.  Its main base is Auckland Airport."
+    ],
+    "generated_answer": "Opel once owned and manufactured the Holden brand in New Zealand and Australia, and that brand is now a subsidiary of the French automobile manufacturer Groupe PSA."
+  },
+  {
+    "id": "5ab5b6c1554299637185c5e5",
+    "query": "Did Franki Valli sing with Hellogoodbye or The Four Seasons?",
+    "split": "dev",
+    "gold_titles": [
+      "Hellogoodbye",
+      "The Four Seasons (band)"
+    ],
+    "pre_rerank_titles": [
+      "The Four Seasons (band)",
+      "Jersey Boys: Original Broadway Cast Recording",
+      "The Wonder Who?",
+      "Valli (album)",
+      "Can't Take My Eyes Off You",
+      "My Eyes Adored You",
+      "Hellogoodbye",
+      "Bobby Fox",
+      "Cherry Hill Park",
+      "Curtain Falls",
+      "Live at the Grand Opera House Belfast",
+      "Rain (Anthony Callea song)",
+      "Philip Bailey",
+      "Beyond Vaudeville",
+      "Music of Ohio",
+      "You Belong to the City",
+      "Just... Fabulous Rock 'n' Roll",
+      "Roy Roman",
+      "Get Free",
+      "Devils Ball"
+    ],
+    "post_rerank_titles": [
+      "The Four Seasons (band)",
+      "The Wonder Who?",
+      "Valli (album)",
+      "Jersey Boys: Original Broadway Cast Recording",
+      "My Eyes Adored You"
+    ],
+    "demoted_titles": [
+      "Hellogoodbye"
+    ],
+    "final_context": [
+      "The Four Seasons (band)\n\nThe Four Seasons is an American rock and pop band that became internationally successful in the 1960s and 1970s.  The Vocal Group Hall of Fame has stated that the group was the most popular rock band before the Beatles.  Since 1970, they have also been known at times as Frankie Valli and the Four Seasons.  In 1960, the group known as the Four Lovers evolved into the Four Seasons, with Frankie Valli as the lead singer, Bob Gaudio (formerly of the Royal Teens) on keyboards and tenor vocals, Tommy DeVito on lead guitar and baritone vocals, and Nick Massi on electric bass and bass vocals.",
+      "The Wonder Who?\n\nThe Wonder Who?  was a \"nom de disque\" of The Four Seasons for four single records released from 1965 to 1967.  It was one of a handful of \"names\" used by the group at that time, including Frankie Valli (as a \"solo\" artist even though the Four Seasons were present on the record) and The Valli Boys.  Wonder Who?  recordings generally feature the falsetto singing by Valli, but with a softer falsetto than on \"typical\" Four Seasons recordings.",
+      "Valli (album)\n\nValli was the sixth solo LP album by Frankie Valli of The Four Seasons, released by Private Stock under catalog number PS-2017 as a stereo recording in 1976.  It was reissued on compact disc in 2008, paired with his first solo effort from Private Stock, \"Close Up\", by Collector's Choice.",
+      "Jersey Boys: Original Broadway Cast Recording\n\nJersey Boys: Original Broadway Cast Recording is the Grammy-winning cast album for the Broadway musical \"Jersey Boys\", the story of Frankie Valli and The Four Seasons.  The album was produced by original Four Season, Bob Gaudio.  Principal vocals include Christian Hoff as \"Tommy DeVito,\" Daniel Reichard as \"Bob Gaudio,\" J. Robert Spencer as \"Nick Massi\" and John Lloyd Young as lead-singer \"Frankie Valli.\"  It was released November 1, 2005 by Rhino Entertainment and reached number eighty-five on the \"Billboard\" 200.  In February 2008, the album was certified Gold by the RIAA.  As of December 2014, the album has sold 1.4 million copies in the US.",
+      "My Eyes Adored You\n\n\"My Eyes Adored You\" is a 1974 song written by Bob Crewe and Kenny Nolan.  It was originally recorded by The Four Seasons in early 1974.  After the Motown label balked at the idea of releasing it, the recording was sold to lead singer Frankie Valli for $4000.  After rejections by Capitol and Atlantic Records, Valli succeeded in getting the recording released on Private Stock Records, but the owner/founder of the label wanted only Valli's name on the label.  The single was released in the US in November 1974 and topped the \"Billboard\" Hot 100 in March 1975.  \"My Eyes Adored You\" also went to number 2 on the Easy Listening chart.  \"Billboard\" ranked it as the No. 5 song for 1975."
+    ],
+    "generated_answer": "Frankie Valli sang with The Four Seasons."
+  }
+]

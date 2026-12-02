@@ -1,0 +1,739 @@
+[
+  {
+    "id": "5a7cb94f554299683c1c6353",
+    "query": "What is the first two words of the fifth studio album of Joseph Edgar Foreman?",
+    "split": "dev",
+    "gold_titles": [
+      "Afroman",
+      "The Hungry Hustlerz: Starvation Is Motivation"
+    ],
+    "pre_rerank_titles": [
+      "Afroman",
+      "The Hungry Hustlerz: Starvation Is Motivation",
+      "Guillotine IV (The Final Chapter)",
+      "Richard Foreman",
+      "Pentastar: In the Style of Demons",
+      "The Chronicles of Life and Death",
+      "Feargal Sharkey (album)",
+      "FutureSex/LoveSounds",
+      "All I Fuckin' Know",
+      "Powertrippin'",
+      "Philip Bailey",
+      "X&amp;Y",
+      "Brothers of the Road",
+      "Blue (Double album)",
+      "Love in the Future",
+      "Black Bastards",
+      "The Pod",
+      "Joe Cohn",
+      "Precollection",
+      "Family Reunion (Saliva song)"
+    ],
+    "post_rerank_titles": [
+      "Afroman",
+      "The Hungry Hustlerz: Starvation Is Motivation",
+      "Richard Foreman",
+      "Family Reunion (Saliva song)",
+      "Black Bastards"
+    ],
+    "final_context": [
+      "Afroman\n\nJoseph Edgar Foreman (born July 28, 1974), better known by his stage name Afroman, is an American rapper and musician.  He is best known for the hit single \"Because I Got High\".  He was nominated for a Grammy award in 2002.",
+      "The Hungry Hustlerz: Starvation Is Motivation\n\nThe Hungry Hustlerz: Starvation Is Motivation is the fifth studio album by Afroman.",
+      "Richard Foreman\n\nRichard Foreman (born June 10, 1937 in New York City) is an American playwright and avant-garde theater pioneer.  He is the founder of the Ontological-Hysteric Theater.",
+      "Family Reunion (Saliva song)\n\n\"Family Reunion\" is the first single from Saliva's sixth studio album, \"Cinco Diablo\".  Lead singer Josey Scott has said that the song is about meeting their fans on the road.  The song peaked at #14 on Billboard's Mainstream Rock Tracks chart in 2008.",
+      "Black Bastards\n\nBlack Bastards (or Bl_ck B_st_rds) is the second and final studio album by KMD (a rap trio featuring an early alias of MF DOOM), completed in 1993 and eventually released in 2001 through ReadyRock.  Initially, the album was scheduled for release in 1993, but Elektra Records canceled the album, reportedly due to the controversial cover art, which shows a Sambo figure being lynched, and its black nationalist, Five-Percenter lyrics.  However, the album displayed no obvious Five-Percenter rhetoric, yet the project was racially candid, as demonstrated by the album title, its cover art, and the sample collage intro.  Zev Love X's brother DJ Subroc was killed when he was struck by a car shortly before the album was completed."
+    ],
+    "generated_answer": "The first two words of the fifth studio album of Joseph Edgar Foreman (Afroman) are \"The Hungry.\"",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.07692307692307693,
+      "reason": "The score is 0.08 because the retrieval context mostly contains information unrelated to Joseph Edgar Foreman's fifth studio album, such as details about Richard Foreman, Saliva, and KMD, as noted in the reasons for irrelevancy. The only relevant statement is that Joseph Edgar Foreman is better known as Afroman, which is insufficient to answer the input question.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because the response correctly identifies Joseph Edgar Foreman but only provides his alias instead of directly answering with the first two words of his fifth studio album. It is not higher due to this lack of direct album title information, but it is not lower because it still relates to the artist in question.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "The Hungry"
+  },
+  {
+    "id": "5ac15de55542991316484afb",
+    "query": "Were the films Crazy Love and Welcome to Nollywood both released in 2008?",
+    "split": "dev",
+    "gold_titles": [
+      "Crazy Love (2007 film)",
+      "Welcome to Nollywood"
+    ],
+    "pre_rerank_titles": [
+      "Crazy Love (2007 film)",
+      "Welcome to Nollywood",
+      "Crazy Love (Michael Bubl\u00e9 album)",
+      "Crazy Love: Overwhelmed by a Relentless God",
+      "Crazy Love Tour",
+      "Wendy and Lucy",
+      "Lucky Di Unlucky Story",
+      "This Crazy Love",
+      "Twisted Fortune",
+      "Tina &amp; Lolo",
+      "Life (1999 film)",
+      "Crazy Love (Poco song)",
+      "Win (film)",
+      "Coming to America",
+      "JoJo videography",
+      "Movie 43",
+      "2 Guns",
+      "CoMix Wave Films",
+      "What Happens in Vegas",
+      "Some Kind of Beautiful"
+    ],
+    "post_rerank_titles": [
+      "Welcome to Nollywood",
+      "Crazy Love (2007 film)",
+      "Crazy Love: Overwhelmed by a Relentless God",
+      "Crazy Love (Michael Bubl\u00e9 album)",
+      "Wendy and Lucy"
+    ],
+    "final_context": [
+      "Welcome to Nollywood\n\nWelcome to Nollywood is a 2007 documentary film directed by Jamie Meltzer, which premiered at the Full Frame Documentary Film Festival, and also played at the Avignon Film Festival and the Melbourne International Film Festival in the summer of 2007.",
+      "Crazy Love (2007 film)\n\nCrazy Love is a 2007 American documentary film directed by Dan Klores and Fisher Stevens.  The screenplay by Klores, who also wrote Boys of 2nd Street Park explores the troubled relationship between New York City attorney Burt Pugach and his ten-years-younger girlfriend Linda Riss, who was blinded and permanently scarred when thugs hired by Pugach threw lye in her face.",
+      "Crazy Love: Overwhelmed by a Relentless God\n\nCrazy Love: Overwhelmed by a Relentless God is a 2008 New York Times bestselling Christian book written by Francis Chan and published by David C Cook.  It is co-authored by Danae Yankoski with a foreword by Chris Tomlin.  The book inspired the titular song for the album Crazy Love by Hawk Nelson and in 2009, won the Retailers Choice Award for the best Christian Living book.",
+      "Crazy Love (Michael Bubl\u00e9 album)\n\nCrazy Love is the sixth studio album (and fourth major label studio album) by Canadian vocalist Michael Bubl\u00e9.  It was released through 143 Records and Reprise Records on October 9, 2009.  After only three days of sales, it opened atop the \"Billboard\" 200 chart with 132,000 copies, making it Bubl\u00e9's second No. 1 album.  Spending the first full week at the top, the album increased in sales to 203,000 copies, staying again at the No. 1 spot on its second week.  In Australia, the album debuted at No. 1 on the ARIA Albums Chart and spent six non-consecutive weeks as No. 1.  It has since been certified five times Platinum.  In the United Kingdom, \"Crazy Love\" topped the album charts.",
+      "Wendy and Lucy\n\nWendy and Lucy is a 2008 American drama film directed by Kelly Reichardt.  Reichardt and Jon Raymond adapted the screenplay from his short story \"Train Choir\".  The film stars Michelle Williams and Will Patton.  It had its world premiere at the 2008 Cannes Film Festival and was screened at several additional film festivals before receiving a limited theatrical release in the United States on December 10, 2008.  In 2017, the film was named the twentieth-first \"Best Film of the 21st Century So Far\" by The New York Times."
+    ],
+    "generated_answer": "No, the film Crazy Love was released in 2007, while Welcome to Nollywood was also released in 2007.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.125,
+      "reason": "The score is 0.12 because although the retrieval context correctly states that 'Welcome to Nollywood is a 2007 documentary film' and 'Crazy Love is a 2007 American documentary film,' it largely contains irrelevant information about unrelated films, albums, and awards, as noted in the reasons for irrelevancy such as references to 'Wendy and Lucy' and Michael Bubl\u00e9's album, which do not address the question about the 2008 release years.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output aligns perfectly with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the output provides incorrect release years for both films, contradicting the 2008 release date asked about, making the response irrelevant to the question.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5a8ce15d554299653c1aa12f",
+    "query": "did Robert Wise have more award nominations than Zoltan Korda?",
+    "split": "dev",
+    "gold_titles": [
+      "Robert Wise",
+      "Zoltan Korda"
+    ],
+    "pre_rerank_titles": [
+      "Robert Wise",
+      "Zoltan Korda",
+      "Storm Over the Nile",
+      "Guido Coen",
+      "Cash (1933 film)",
+      "Christopher Blauvelt",
+      "The Four Feathers (1939 film)",
+      "Alan Schneider",
+      "The Comedy of Terrors",
+      "Guard Brothers",
+      "Men of Tomorrow",
+      "Jacques Tourneur",
+      "Casablanca (film)",
+      "Zennor in Darkness",
+      "Daniel C. Gerould",
+      "Triple Crown of Acting",
+      "The Drum (1938 film)",
+      "Chris Weitz",
+      "The Macomber Affair",
+      "Kelly Reichardt"
+    ],
+    "post_rerank_titles": [
+      "Robert Wise",
+      "Zoltan Korda",
+      "Cash (1933 film)",
+      "Men of Tomorrow",
+      "The Macomber Affair"
+    ],
+    "final_context": [
+      "Robert Wise\n\nRobert Earl Wise (September 10, 1914 \u2013 September 14, 2005) was an American film director, producer and editor.  He won Academy Awards for Best Director and Best Picture for both \"West Side Story\" (1961) and \"The Sound of Music\" (1965).  He was also nominated for Best Film Editing for \"Citizen Kane\" (1941) and directed and produced \"The Sand Pebbles\" (1966), which was nominated for Best Picture.",
+      "Zoltan Korda\n\nZoltan Korda (June 3, 1895 \u2013 October 13, 1961) was a Hungarian-born motion picture screenwriter, director and producer.  He made his first film in Hungary in 1918, and worked with his brother Alexander Korda on film-making there and in London.  They both moved to the United States in 1940 to Hollywood and the American film industry.",
+      "Cash (1933 film)\n\nCash is a 1933 British comedy film directed by Zoltan Korda and starring Edmund Gwenn, Wendy Barrie and Robert Donat.  It was made by Alexander Korda's London Film Productions.",
+      "Men of Tomorrow\n\nMen of Tomorrow is a 1932 British drama film, directed by Zoltan Korda and Leontine Sagan, produced by Alexander Korda and written by Anthony Gibbs and Arthur Wimperis.  It stars Maurice Braddell, Joan Gardner and Emlyn Williams and features Robert Donat's movie debut.",
+      "The Macomber Affair\n\nThe Macomber Affair is a 1947 movie set in British East Africa concerning a fatal triangle involving a frustrated wife, a weak husband, and the professional hunter who comes between them.  The film was distributed by United Artists and directed by Zoltan Korda, and features Gregory Peck, Joan Bennett, and Robert Preston."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.5,
+      "reason": "The score is 0.50 because while the retrieval context provides detailed information about Robert Wise's awards and nominations, it lacks comparative data on Zoltan Korda's award nominations, as noted in the reasons for irrelevancy stating 'The statement mentions Zoltan Korda but does not provide any information about Robert Wise or award nominations.' This partial relevance justifies a moderate score.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the comparison of award nominations between Robert Wise and Zoltan Korda without including any irrelevant information.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ae13f3c5542997b2ef7d168",
+    "query": "Arthur Noss was a gunner for the commader during which two European theatre battles in WWII?",
+    "split": "dev",
+    "gold_titles": [
+      "Arthur Noss",
+      "Keith Park"
+    ],
+    "pre_rerank_titles": [
+      "Arthur Noss",
+      "Keith Park",
+      "Operation Charnwood",
+      "Theatre of War (video game)",
+      "Operation Quicksilver (deception plan)",
+      "Operation Dragoon",
+      "Ray Barker",
+      "Operation Michael",
+      "Battle of Tannenberg",
+      "South German Offensive",
+      "Battle of Anholt",
+      "Operation Overlord",
+      "End of World War II in Europe",
+      "Frederick Kroesen",
+      "Operation Perch",
+      "Polish\u2013Soviet War in 1919",
+      "Hermann G\u00f6ring",
+      "Quentin C. Aanenson",
+      "Battle of H\u00fcrtgen Forest",
+      "Sixth United States Army Group"
+    ],
+    "post_rerank_titles": [
+      "Arthur Noss",
+      "End of World War II in Europe",
+      "Ray Barker",
+      "Theatre of War (video game)",
+      "Keith Park"
+    ],
+    "final_context": [
+      "Arthur Noss\n\nSecond Lieutenant Arthur Rex Hurden Noss {'1': \", '2': \", '3': \", '4': \"} (22 January 1897 \u2013 15 September 1917) was a British World War I flying ace credited with nine aerial victories.  He won a Military Cross as Keith Park's gunner, and was killed in a flying accident shortly thereafter.",
+      "End of World War II in Europe\n\nThe final battles of the European Theatre of World War II as well as the German surrender to the Soviet Union and the Western Allies took place in late April and early May 1945.",
+      "Ray Barker\n\nRay Wehnes Barker (December 10, 1889 \u2013 June 28, 1974) was a Major General of the Allied Forces, and served in the European Theater of Operations During World War II.  General Barker was a key member of the combined United States-British group, which became known as COSSAC (Chief of Staff to Supreme Allied Commander).  This group planned the Battle of Normandy, codenamed \"Operation Overlord\", also known as D-Day, which liberated Occupied France.  He served as the Deputy Chief of Staff of the European Theater from 1943\u20131944, and Deputy Chief of Staff for Supreme Headquarters Allied Expeditionary Force.",
+      "Theatre of War (video game)\n\nTheatre of War is a real-time tactical strategy game centering on the decisive battles in the European Theatre of World War II 1939\u20131945.  The game allows the player to control armed forces of France, Germany, Poland, The USSR, United Kingdom or the United States (combined in actual campaign) in over 40 missions.  Players will command a special task force composed of different kinds of units, including tanks, APCs, field guns, mortars, various infantry regiments and will also have an opportunity to call for artillery and air support.  With a focus on unit detail and combat realism, would-be generals are faced with authentic battle scenarios, taken straight from actual World War II records and maps.",
+      "Keith Park\n\nAir Chief Marshal Sir Keith Rodney Park, (15 June 1892 \u2013 6 February 1975) was a New Zealand soldier, First World War flying ace and Second World War Royal Air Force commander.  He was in operational command during two of the most significant air battles in the European theatre in the Second World War, helping to win the Battle of Britain and the Battle of Malta.  In Germany, he was supposedly known as \"the Defender of London\"."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because all reasons indicate the retrieval context discusses World War I and figures like Keith Park and Ray Barker, but none mention Arthur Noss, his role as a gunner, or the specific WWII European theatre battles asked about in the input.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the response fails to mention any battles Arthur Noss participated in, making it completely irrelevant to the question asked.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.0,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5a8d8e4f5542994ba4e3dca7",
+    "query": "The NG postcode area is situated approximately how many miles from Gamston, Rushcliffe?",
+    "split": "dev",
+    "gold_titles": [
+      "Gamston, Rushcliffe",
+      "NG postcode area"
+    ],
+    "pre_rerank_titles": [
+      "NG postcode area",
+      "Gamston, Rushcliffe",
+      "IG postcode area",
+      "RM postcode area",
+      "E postcode area",
+      "TN postcode area",
+      "TS postcode area",
+      "Frodingham, Lincolnshire",
+      "SY postcode area",
+      "LA postcode area",
+      "Birgunj",
+      "Valley Gardens Middle School",
+      "City of Salisbury",
+      "Paragon, Nebraska",
+      "Postawele",
+      "Electoral district of Playford",
+      "Forest Hill, New South Wales",
+      "Glasgow North East by-election, 2009",
+      "Forest Hill, Oxfordshire",
+      "FY postcode area"
+    ],
+    "post_rerank_titles": [
+      "Gamston, Rushcliffe",
+      "NG postcode area",
+      "LA postcode area",
+      "SY postcode area",
+      "E postcode area"
+    ],
+    "final_context": [
+      "Gamston, Rushcliffe\n\nGamston is a ward, civil parish and a suburb of West Bridgford, in the Rushcliffe district of Nottinghamshire, England.  The population of the civil parish as of the 2011 census is 2,164.  It is situated approximately 3 mi south-east of Nottingham and is part of the West Bridgford postcode of NG2.",
+      "NG postcode area\n\nThe NG postcode area, also known as the Nottingham postcode area, is a group of postcode districts around Nottingham that covers Nottinghamshire (except for the Bassetlaw district and the far southwest of Rushcliffe borough), south east Derbyshire, south west Lincolnshire and part of north east Leicestershire.",
+      "LA postcode area\n\nThe LA postcode area, also known as the Lancaster postcode area, is a group of postcode districts across north Lancashire, south Cumbria and parts of North Yorkshire.  It includes Ambleside, Askam-in-Furness, Barrow-in-Furness, Broughton-in-Furness, Carnforth, Coniston, Dalton-in-Furness, Grange-over-Sands, Kendal, Kirkby-in-Furness, Lancaster, Millom, Milnthorpe, Morecambe, Sedbergh, Ulverston and Windermere in England.  Despite being named after Lancaster, Lancashire, the largest settlement within the limits of the LA postcode area is Barrow-in-Furness, Cumbria.",
+      "SY postcode area\n\nThe SY postcode area, also known as the Shrewsbury postcode area, is a group of postcode districts primarily around Shrewsbury, but also covering Aberystwyth, Bishop's Castle, Borth, Bow Street, Bucknell, Caersws, Church Stretton, Craven Arms, Ellesmere, Llanbrynmair, Llandinam, Llanfechain, Llanfyllin, Llanidloes, Llanon, Llanrhystud, Llansanffraid, Llanymynech, Ludlow, Lydbury North, Machynlleth, Malpas, Meifod, Montgomery, Newtown, Oswestry, Talybont, Tregaron, Welshpool, Whitchurch and Ystrad Meurig.  Despite being centred on the large English town of Shrewsbury, more than half of the postcode area is in Wales.",
+      "E postcode area\n\nThe E (Eastern) postcode area, also known as the London E postcode area, is the part of the London post town covering much of the eastern part of Greater London, England and also Sewardstone in Essex.  Since the closure of the East London mail centre during the summer of 2012, inward mail for the E postcode area is now sorted at Romford Mail Centre, with the IG and RM postcode area mail."
+    ],
+    "generated_answer": "The NG postcode area is situated in Nottinghamshire, which includes Gamston, Rushcliffe. Therefore, it is not possible to determine a specific distance from Gamston to the NG postcode area, as Gamston is part of it. I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.18181818181818182,
+      "reason": "The score is 0.18 because while the retrieval context includes relevant information such as 'It is situated approximately 3 mi south-east of Nottingham and is part of the West Bridgford postcode of NG2' and details about the NG postcode area coverage, most statements focus on unrelated postcode areas like LA, SY, and E, which do not address the distance from the NG postcode area to Gamston, Rushcliffe.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the distance from Gamston, Rushcliffe to the NG postcode area without including any irrelevant information.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5adc02445542994650320c4e",
+    "query": "Ethel Winter worked with which avant-garde theater director?",
+    "split": "dev",
+    "gold_titles": [
+      "Ethel Winter",
+      "Jean Erdman"
+    ],
+    "pre_rerank_titles": [
+      "Ethel Winter",
+      "Alan Schneider",
+      "Jean Erdman",
+      "Daniel C. Gerould",
+      "Richard Foreman",
+      "Marian Seldes",
+      "David Bradby",
+      "Ethel Rojo",
+      "Heather Watts",
+      "Jerry Torre",
+      "Jenny Agutter",
+      "Robert Wise",
+      "Christoph Marthaler",
+      "Lois Wright",
+      "Marie Wilt",
+      "Fotos Politis",
+      "Les Ballets 1933",
+      "Kurt Weill",
+      "Teatr Tworzenia",
+      "The Tutor (Brecht)"
+    ],
+    "post_rerank_titles": [
+      "Ethel Winter",
+      "Christoph Marthaler",
+      "Jean Erdman",
+      "Ethel Rojo",
+      "Daniel C. Gerould"
+    ],
+    "final_context": [
+      "Ethel Winter\n\nEthel Winter (June 18, 1924 \u2013 March 10, 2012) was an American ballet dancer and dance instructor.  Winter was an early ballet dancer with the Martha Graham Dance Company from the 1940s to the 1960s, working with other notable early members of the company, including Martha Graham, Yuriko, Yuriko, Ethel Butler, Jean Erdman, and Patricia Birch.  She later taught dance and ballet at the Juilliard School.",
+      "Christoph Marthaler\n\nChristoph Marthaler (born O\u0441tober 17, 1951, Erlenbach, Switzerland) is a Swiss director and musician, working in the style of avant-garde theater, such as Expressionism and Dada, a theater of the absurd elements.",
+      "Jean Erdman\n\nJean Erdman (born February 20, 1916) is an American dancer and choreographer of modern dance as well as an avant-garde theater director.",
+      "Ethel Rojo\n\nEthel Rojo (n\u00e9e Ethel In\u00e9s Rojo Castro; December 23, 1937 in Santiago del Estero \u2013 June 24, 2012 in Buenos Aires) was an Argentine actress, vedette, dancer and theater director.  She was the sister of Gog\u00f3 Rojo.",
+      "Daniel C. Gerould\n\nDaniel Charles Gerould (March 28, 1928 \u2013 February 13, 2012) was the Lucille Lortel Distinguished Professor of Theatre and Comparative Literature at the CUNY Graduate Center and Director of Publications of the Martin E. Segal Theatre Center.  A scholar, teacher, translator, editor, and playwright, Gerould was a specialist in US melodrama, Central and Eastern European theatre of the twentieth century, and \"fin-de-si\u00e8cle\" European avant-garde performance.  Gerould was one of the world\u2019s most recognized \u201cWitkacologists,\u201d a leading scholar and translator of the work of Polish playwright, novelist, painter, and philosopher Stanis\u0142aw Ignacy Witkiewicz (\"Witkacy\").  Gerould was best known for introducing English-language audiences to the writings of Witkiewicz through such work as \"Stanis\u0142aw I. Witkiewicz, The Beelzebub Sonata: Plays, Essays, Documents\" (PAJ Publications 1980), \"Witkacy: Stanis\u0142aw Ignacy Witkiewicz as an Imaginative Writer\" (University of Washington Press, 1981), \"The Witkiewicz Reader\" (Northwestern University Press, 1992), and his original translations of most of Witkiewicz\u2019s plays."
+    ],
+    "generated_answer": "Ethel Winter worked with Jean Erdman, who is an avant-garde theater director.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.25,
+      "reason": "The score is 0.25 because while the context mentions Ethel Winter's work with the Martha Graham Dance Company and lists Jean Erdman as an avant-garde theater director she worked with, it does not explicitly state that Ethel Winter worked with Erdman. Additionally, most statements focus on unrelated individuals or topics, such as Christoph Marthaler and Daniel C. Gerould, which do not address the input question.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the answer directly addresses the question without any irrelevant information, providing a clear and concise response.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "Ethel Winter worked with Jean Erdman, who is an avant-garde theater director."
+  },
+  {
+    "id": "5ac288a95542990b17b153e5",
+    "query": "where is a  football club which Aly Mohamed play for from ",
+    "split": "dev",
+    "gold_titles": [
+      "Al Jazira Club",
+      "Aly Mohamed"
+    ],
+    "pre_rerank_titles": [
+      "Aly Mohamed",
+      "Ali El-Araby",
+      "King Faisal Babes F.C.",
+      "Al Jazira Club",
+      "Ahmed Marzooq",
+      "F.C. Kallon",
+      "Requins de l'Atlantique FC",
+      "Metin-Ali-Feyyaz",
+      "Talisca",
+      "American Samoa national football team",
+      "Sporting Praia Cruz",
+      "Carlos Carmona",
+      "Crichton F.C.",
+      "Romeo Zondervan",
+      "Ipswich Town F.C.",
+      "Bangladesh Super League",
+      "Taylor Kemp",
+      "John Moncur",
+      "Colby Mules",
+      "Ahmed \u015eerafettin"
+    ],
+    "post_rerank_titles": [
+      "Ali El-Araby",
+      "Aly Mohamed",
+      "King Faisal Babes F.C.",
+      "Al Jazira Club",
+      "F.C. Kallon"
+    ],
+    "final_context": [
+      "Ali El-Araby\n\nAly Mohamed Ahmed (Arabic: \u0639\u0644\u064a \u0645\u062d\u0645\u062f \u0623\u062d\u0645\u062f\u200e \u200e ) (born 1 January 1989 in Asyut, Egypt) is an Egyptian Footballer.  He plays as a Full back or Winger for Egyptian Premier League club ENPPI as well as the Egypt U-20 national team.",
+      "Aly Mohamed\n\nAly Zein Mohamed (born 14 December 1990) is an Egyptian handball player for Al Jazira Club and the Egyptian national team.",
+      "King Faisal Babes F.C.\n\nKing Faisal Babes Football Club is a professional football club in Kumasi, Ashanti.  The club competes in the Glo Premier League.  They were represented at the FIFA World Cup 2006 by left-back Habib Mohamed, who was playing for Ghana national team.  King Faisal Babies were relegated at the end of the 2010\u201311 Glo Premier League season and played in the Poly Tank Division One League in the 2011\u201312 season.  Then were re-promoted to the 2012\u201313 Glo Premier League season.  The club have never won the Ghana Premier League.",
+      "Al Jazira Club\n\nAl-Jazira Sports & Cultural Club (also spelled \"Al Jazira Club\", Arabic: \u0646\u0627\u062f\u064a \u0627\u0644\u062c\u0632\u064a\u0631\u0629 \u0627\u0644\u0631\u064a\u0627\u0636\u064a \u0627\u0644\u062b\u0642\u0627\u0641\u064a meaning: the island) is primarily a football club from Abu Dhabi, United Arab Emirates.  They play in the UAE Arabian Gulf League.",
+      "F.C. Kallon\n\nKallon Football Club commonly known as F.C. Kallon, formerly Sierra Fisheries, is a Sierra Leonean football club based in Freetown.  The club is one of the top clubs in the Sierra Leone National Premier League and play their home games at the National Stadium in Freetown.  The club owner, chairman and CEO is a former Sierra Leonean international footballer Mohamed Kallon.  The club is coach by a former Sierra Leonean international footballer Musa Kallon, who is also the older brother of Mohamed Kallon."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.5333333333333333,
+      "reason": "The score is 0.53 because while the relevant statements confirm Aly Mohamed is an Egyptian footballer playing for ENPPI, much of the retrieval context discusses unrelated clubs and players, such as Aly Mohamed as a handball player and details about other clubs, which reduces overall relevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the question about the football club Aly Mohamed plays for, with no irrelevant information included.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5adcb6875542994ed6169bcb",
+    "query": "Which species of trees is larger Dryopteris or Gymnocladus?",
+    "split": "dev",
+    "gold_titles": [
+      "Dryopteris",
+      "Gymnocladus"
+    ],
+    "pre_rerank_titles": [
+      "Dryopteris",
+      "Gymnocladus",
+      "Dryopteris goldiana",
+      "Dryopteris cristata",
+      "Dryopteris campyloptera",
+      "Dryopteris clintoniana",
+      "Dryopteris intermedia",
+      "Dryopteris crassirhizoma",
+      "Frond dimorphism",
+      "Lophodermium",
+      "Greyia",
+      "Temperate forest",
+      "Megalurus",
+      "Ceratozamia",
+      "Caesalpinioideae",
+      "Banksiamyces",
+      "Calibanus",
+      "Lemna trisulca",
+      "Alopecurus",
+      "Temperate coniferous forest"
+    ],
+    "post_rerank_titles": [
+      "Gymnocladus",
+      "Dryopteris campyloptera",
+      "Dryopteris goldiana",
+      "Dryopteris intermedia",
+      "Dryopteris"
+    ],
+    "final_context": [
+      "Gymnocladus\n\nGymnocladus (Neo-Latin, from Greek \u03b3\u03c5\u03bc\u03bd\u1f40\u03c2, \"gymnos\", naked + \u03ba\u03bb\u03ac\u03b4\u03bf\u03c2, \"klados\", branch) is a small genus of leguminous trees.  The common name coffeetree is used for this genus.",
+      "Dryopteris campyloptera\n\nDryopteris campyloptera, also known as the mountain wood fern, is a large American fern of higher elevations and latitudes.  It was formerly known as \"Dryopteris spinulosa\" var.  \"americana\".  This species also has been mistakenly referred to \"D. austriaca\" and \"D. dilatata\".",
+      "Dryopteris goldiana\n\nDryopteris goldiana, commonly called Goldie's wood fern, or giant wood fern is a fern native to the eastern United States and adjacent areas of Canada, from New Brunswick to Ontario and Georgia.  It is the largest native North American species of \"Dryopteris\" and along with ostrich fern it is one of the largest ferns in eastern North America.  Specimens are known with fronds six feet (1.8 meters) tall.  \"D. goldiana\" hybridizes with many other species of \"Dryopteris\" and the hybrids tend to be larger than the pure species.  It was named by William Hooker in honor of its discoverer, John Goldie.",
+      "Dryopteris intermedia\n\nDryopteris intermedia, the intermediate wood fern, is an evergreen eastern North American species also occasionally found in Europe.  It is a diploid species, and is the parent of several species of hybrid origin, including \"Dryopteris carthusiana\".",
+      "Dryopteris\n\nDryopteris , commonly called wood fern, male fern (referring in particular to \"Dryopteris filix-mas\"), or buckler fern, is a genus of about 250 species of ferns with distribution in Eastern Asia, the Americas, Europe, Africa, and the Pacific islands, with the highest species diversity in eastern Asia.  Many of the species have stout, slowly creeping rootstocks that form a crown, with a vase-like ring of fronds.  The sori are round, with a peltate indusium.  The stipes have prominent scales."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.625,
+      "reason": "The score is 0.62 because while the retrieval context correctly identifies Gymnocladus as a genus of leguminous trees and Dryopteris goldiana as a large fern species with fronds up to six feet tall, it also includes many irrelevant details such as taxonomic history and reproductive structures that do not address the size comparison between the two. This mix of relevant and irrelevant information justifies the moderate relevancy score.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the response fails to address which species of trees is larger, only stating a lack of information without providing any comparative details.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5a8841ee5542994846c1ce6b",
+    "query": "Which is farther west, Sheridan County, Montana or Chandra Taal?",
+    "split": "dev",
+    "gold_titles": [
+      "Chandra Taal",
+      "Sheridan County, Montana"
+    ],
+    "pre_rerank_titles": [
+      "Sheridan County, Montana",
+      "Chandra Taal",
+      "Sheridan, Wyoming",
+      "Leiter, Wyoming",
+      "Banner, Wyoming",
+      "Wyarno, Wyoming",
+      "Sheridan County Airport",
+      "Suraj Tal",
+      "Montana Highway 87",
+      "Chakragil",
+      "ECR Kooi Bridge",
+      "Sheridan County Courthouse (Sheridan, Wyoming)",
+      "Little America, Wyoming",
+      "Dry Fork Mine",
+      "Eagle Butte Mine",
+      "Mount Pinchot (Montana)",
+      "Rawhide Mine",
+      "Bolor-Tagh",
+      "Wyodak Mine",
+      "Glacier National Park (U.S.)"
+    ],
+    "post_rerank_titles": [
+      "Sheridan County, Montana",
+      "Chandra Taal",
+      "Sheridan County Airport",
+      "ECR Kooi Bridge",
+      "Sheridan, Wyoming"
+    ],
+    "final_context": [
+      "Sheridan County, Montana\n\nSheridan County is a county located in the U.S. state of Montana.  As of the 2010 census, the population was 3,384.  Its county seat is Plentywood.  Its northern boundary is the Canada\u2013United States border south of Saskatchewan.",
+      "Chandra Taal\n\nChandra Taal (meaning the \"Lake of the Moon\"), or Chandra Tal is situated in the Spiti part of the Lahul and Spiti district of Himachal Pradesh (India).  The name of the lake originates from its crescent shape.  It is situated at an altitude of about 4300 m in the Himalayas.  Mountains of scree overlook the lake on one side, and a magnificent cirque presents a view on the other.  Chandra Taal is a popular destination for trekkers and campers.  The lake is accessible on foot from Batal as well as from Kunzum Pass from late May to early October.  There is also a motorable road available till a parking made 2km before the lake.  Stay options are available 5km before the lake on prebooking.  The road from Kunzum Pass is accessible only on foot, and it is about 8 km from Chandra Taal.  Suraj Tal is also accessible Chandra Taal, 30 km away.  Vast meadows on the banks of the lake are the camping sites.  During springtime, these meadows are carpeted with hundreds of kinds of wildflowers.",
+      "Sheridan County Airport\n\nSheridan County Airport (IATA: SHR,\u00a0ICAO: KSHR,\u00a0FAA LID: SHR) is a county owned, public use airport in Sheridan County, Wyoming, United States.  It is located two\u00a0nautical miles (4\u00a0km) southwest of the central business district of Sheridan, Wyoming.  The airport is mainly used for general aviation.",
+      "ECR Kooi Bridge\n\nThe ECR Kooi Bridge is a bridge in Sheridan County, Wyoming, located 2.7 mi west of the community of Monarch.  The bridge carries Sheridan County Road CN3-93 across the Tongue River.  Contractor Jack Gregg built the bridge in 1913.  The single-span pin-connected Pratt pony truss bridge is 81.6 ft long with an 80 ft span; it is the longest bridge of its type still in use in the Wyoming state and county highway system.  The bridge's roadway was constructed with wooden stringers and decking; its guardrails are also wooden.  The pin-connected Pratt pony truss was a common type of truss bridge in Wyoming, and the Kooi Bridge was one of the earlier bridges to use the design.",
+      "Sheridan, Wyoming\n\nSheridan is a city in Sheridan County, Wyoming, United States.  The 2010 census put the population at 17,444 and a Micropolitan Statistical Area of 29,116.  It is the county seat of Sheridan County."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.07142857142857142,
+      "reason": "The score is 0.07 because the relevant statements only identify the locations of Sheridan County, Montana and Chandra Taal, but the majority of the context is about unrelated details such as population, administrative info, and Sheridan County in Wyoming, which do not help determine which is farther west.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context, demonstrating complete faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the question by comparing the locations of Sheridan County, Montana and Chandra Taal, with no irrelevant information included.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5adf85e05542993344016cba",
+    "query": "What football league did John Moncur belong to during his time at Ipswich Town F.C.?",
+    "split": "dev",
+    "gold_titles": [
+      "Ipswich Town F.C.",
+      "John Moncur"
+    ],
+    "pre_rerank_titles": [
+      "John Moncur",
+      "John Elsworthy",
+      "History of Ipswich Town F.C.",
+      "2000\u201301 Ipswich Town F.C. season",
+      "Ipswich Town F.C.",
+      "2006\u201307 Ipswich Town F.C. season",
+      "2010\u201311 Ipswich Town F.C. season",
+      "2011\u201312 Ipswich Town F.C. season",
+      "Jason Dozzell",
+      "John Cannady",
+      "Johnny Campbell (footballer, born 1923)",
+      "Johnny Campbell (footballer, born 1894)",
+      "Crichton F.C.",
+      "Romeo Zondervan",
+      "Johnny Campbell (footballer, born 1928)",
+      "Richard Duffy",
+      "F.C. Kallon",
+      "Bridgeport Jets",
+      "George Wilson (quarterback)",
+      "1899 Auburn Tigers football team"
+    ],
+    "post_rerank_titles": [
+      "John Moncur",
+      "John Elsworthy",
+      "History of Ipswich Town F.C.",
+      "2000\u201301 Ipswich Town F.C. season",
+      "Ipswich Town F.C."
+    ],
+    "final_context": [
+      "John Moncur\n\nJohn Frederick Moncur (born 22 September 1966) is an English former footballer.  He played in midfield for Tottenham Hotspur, Swindon Town and West Ham United.  While at White Hart Lane he went on loan to Doncaster Rovers, Cambridge United, Portsmouth, Brentford and Ipswich Town.",
+      "John Elsworthy\n\nJohn Elsworthy (26 July 1931 \u2013 3 May 2009) was a Welsh football player.  A midfielder, he was signed by Ipswich Town manager Scott Duncan in May 1949, after playing as an amateur for Newport County.  He played all his professional club football for Ipswich Town.  He won four championship medals during Ipswich's rise up the divisions in the 1950s.  As a member of Ipswich, he won Division Three (South) in 1953\u201354 and 1956\u201357, Division Two in 1960\u201361, and the Division One league championship in 1961\u201362.  He was selected to play for the Third division South representative team in 1956\u201357.",
+      "History of Ipswich Town F.C.\n\nIpswich Town F.C. is an English association football club based in Ipswich, Suffolk and formed in 1878.  The side played amateur football until 1936 when the club turned professional and was elected into the Southern League.  Ipswich Town were elected into Division Three of the Football League in place of Gillingham F.C. on 30 May 1938.",
+      "2000\u201301 Ipswich Town F.C. season\n\nThe 2000-01 season was the 122nd season of competitive association football and fourth season in the Premier League played by Ipswich Town F.C., an English football club based in Ipswich, Suffolk.  Their third-place finish in the Football League First Division in 1999-2000 season and victory in the playoff finals secured Ipswich Town a place in the Premier League.  The season covers the period from 1 July 2000 to 30 June 2001.",
+      "Ipswich Town F.C.\n\nIpswich Town Football Club ( ; also known as Ipswich, The Blues, Town, or The Tractor Boys) is a professional association football club based in Ipswich, Suffolk, England.  They play in the Championship, the second tier of the English football league system, having last appeared in the Premier League in the 2001\u201302 season."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.6875,
+      "reason": "The score is 0.69 because while the retrieval context includes relevant information about John Moncur's loan to Ipswich Town and the club's league status around 2000-01, much of the context focuses on John Elsworthy and Ipswich Town's history unrelated to Moncur's tenure, as noted in the reasons for irrelevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context, demonstrating complete faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the answer directly addresses the question about John Moncur's football league during his time at Ipswich Town F.C. There are no irrelevant statements, making the response fully relevant and concise.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  },
+  {
+    "id": "5ac14d0c5542991316484ae2",
+    "query": "Who has worked for more film companies, Kelly Reichardt or Jacques Tourneur?",
+    "split": "dev",
+    "gold_titles": [
+      "Jacques Tourneur",
+      "Kelly Reichardt"
+    ],
+    "pre_rerank_titles": [
+      "Kelly Reichardt",
+      "Jacques Tourneur",
+      "Christopher Blauvelt",
+      "Wendy and Lucy",
+      "Night Moves (2013 film)",
+      "Georges Beno\u00eet",
+      "Raymond Cauchetier",
+      "They All Come Out",
+      "Jeanne Tripplehorn",
+      "Guido Coen",
+      "Chris Weitz",
+      "Institut des hautes \u00e9tudes cin\u00e9matographiques",
+      "Sisse Graum J\u00f8rgensen",
+      "Guard Brothers",
+      "Dana Brown",
+      "Zoltan Korda",
+      "Doctors Don't Tell",
+      "The Comedy of Terrors",
+      "Alan Schneider",
+      "Grey Gardens (2009 film)"
+    ],
+    "post_rerank_titles": [
+      "Kelly Reichardt",
+      "Jacques Tourneur",
+      "Christopher Blauvelt",
+      "Georges Beno\u00eet",
+      "Night Moves (2013 film)"
+    ],
+    "final_context": [
+      "Kelly Reichardt\n\nKelly Reichardt is a screenwriter and film director working within American indie cinema.  Her credits include \"Old Joy\", \"Wendy and Lucy\", \"Meek's Cutoff\", \"Night Moves\" and \"Certain Women\".",
+      "Jacques Tourneur\n\nJacques Tourneur (] ; November 12, 1904 \u2013 December 19, 1977) was a French film director known for the classic film noir \"Out of the Past\" and a series of low-budget horror films he made for RKO Studios, including \"Cat People\", \"I Walked with a Zombie\" and \"The Leopard Man\".  He is also known for directing \"Night of the Demon\", that was released by Columbia Pictures.",
+      "Christopher Blauvelt\n\nChristopher Blauvelt is an American cinematographer, and a third generation film craftsman.  Blauvelt started his career in the camera and electrical department under cinematographers Harris Savides, Christopher Doyle and Lance Acord.  Despite striking out on his own, he continued to work with cinematographer and mentor Harris Savides until his sudden death from brain cancer.  Chris's continued work with Kelly Reichardt has garnered him an ICP Nomination in 2010 for his masterful work on \"Meek's Cutoff\" and best cinematography at the Valladolid International Film Festival for \"Night Moves\".  Chris' current film with Kelly Reichardt will debut in Fall of 2016.  Chris shot Jeff Preiss directorial debut \"Low Down\" for producers Albert Berger and Ron Yerxa, which won the Dramatic Cinematography award at the 2014 Sundance Film Festival.  Most recently he shot \"Indignation\" for director James Schamus.",
+      "Georges Beno\u00eet\n\nGeorges Beno\u00eet (1883\u20131942) was a French cinematographer who worked on more than sixty films during his career.  During the silent era, he was employed mostly in Hollywood.  Later he worked in his native France on films such as Jacques Tourneur's \"Departure\" (1931).  Between 1929 and 1934 he appeared in approximately ten films as an actor.",
+      "Night Moves (2013 film)\n\nNight Moves is a 2013 American drama film directed by Kelly Reichardt and written by Reichardt and Jonathan Raymond, starring Jesse Eisenberg, Dakota Fanning, Peter Sarsgaard, Alia Shawkat, and James LeGros.  The film follows three radical environmentalists who plot to blow up a dam.  It was shown in the main competition section of the 70th Venice International Film Festival, at the 2013 Toronto International Film Festival and at 2013 Deauville American Film Festival, where it won Grand Prix of the festival."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": null,
+      "reason": null,
+      "error": "RetryError[<Future at 0x130de4310 state=finished raised RateLimitError>]"
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the answer directly addresses the comparison between Kelly Reichardt and Jacques Tourneur regarding their work with film companies, with no irrelevant information included.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": true,
+    "deepeval_excluded_reason": "persistent RateLimitError on gpt-4.1-mini after 4 retry attempts at decreasing concurrency (2025-08-26 pilot run)",
+    "generated_answer_v1": "I don't have enough information in the context to answer that."
+  }
+]

@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Generated / regenerable (rebuild via `python -m src.hotpot_data` + `python -m src.retriever`)
+chroma_store/
+chroma_store_*/
+
+# deepeval local cache
+.deepeval/
+
+# Local notes and editor settings
+CLAUDE.md
+.claude/
+.DS_Store
+
+# Paper sources (kept separately)
+paper/

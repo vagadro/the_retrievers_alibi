@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "5ade66e1554299728e26c713",
+    "query": "What years did Jose Gonzalo Rodriguez Gacha and other leaders of fthe Medallin Cartel operate in Boliva, Colombia, Central America, Peru, the United States, Canada, and Europe?",
+    "split": "holdout",
+    "gold_titles": [
+      "Jos\u00e9 Gonzalo Rodr\u00edguez Gacha",
+      "Medell\u00edn Cartel"
+    ],
+    "pre_rerank_titles": [
+      "Jos\u00e9 Gonzalo Rodr\u00edguez Gacha",
+      "Medell\u00edn Cartel",
+      "Tranquilandia",
+      "Juan Carlos Ram\u00edrez Abad\u00eda",
+      "Wilber Varela",
+      "Military career of Sim\u00f3n Bol\u00edvar",
+      "National Liberation Army (Colombia)",
+      "Luis Garavito",
+      "Corocoro United Copper Mines",
+      "Luciano Valero",
+      "ALBA",
+      "Alejandro Vandenbroele",
+      "5th Mechanized Infantry Battalion (Colombia)",
+      "Jos\u00e9 Mar\u00eda Nu\u00f1ez Carmona",
+      "Mario G\u00f3ngora",
+      "Anton Villatoro",
+      "Manlio Vitale",
+      "Olga de Amaral",
+      "Vatos Locos",
+      "Mexican Central Railway"
+    ],
+    "post_rerank_titles": [
+      "Jos\u00e9 Gonzalo Rodr\u00edguez Gacha",
+      "Medell\u00edn Cartel",
+      "Tranquilandia",
+      "Juan Carlos Ram\u00edrez Abad\u00eda",
+      "Wilber Varela"
+    ],
+    "final_context": [
+      "Jos\u00e9 Gonzalo Rodr\u00edguez Gacha\n\nJos\u00e9 Gonzalo Rodr\u00edguez Gacha (May 14, 1947 \u2013 December 15, 1989), also known by the nickname \"El Mexicano\", was a Colombian drug lord who was one of the leaders of the notorious Medell\u00edn Cartel along with the Ochoa Brothers and Pablo Escobar.  At the height of his criminal career Rodr\u00edguez was acknowledged as one of the world's most successful drug dealers.  In 1988, \"Forbes\" magazine included him in their annual list of the world's billionaires.",
+      "Medell\u00edn Cartel\n\nThe Medell\u00edn Cartel was a ruthless, highly organized and much-feared Colombian drug cartel originating in the city of Medell\u00edn, Colombia.  The drug cartel operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, and the United States, as well as in Canada and Europe.  It was founded and run by Ochoa V\u00e1zquez brothers Jorge Luis, Juan David, and Fabio, together with Pablo Escobar, George Jung, Carlos Lehder and Jos\u00e9 Gonzalo Rodr\u00edguez Gacha.  By 1993, the resistance group, Los Pepes (or PEPES), controlled by the Cali Cartel, and the Colombian government, in collaboration with the Cali Cartel, right-wing paramilitary groups, and the United States government, had dismantled the Medell\u00edn Cartel by imprisoning or assassinating its members.",
+      "Tranquilandia\n\nTranquilandia, (Tranquility-land) was the name of the large cocaine processing laboratory located in the jungles of Caquet\u00e1, Colombia.  Tranquilandia was constructed for the Medell\u00edn Cartel by Jos\u00e9 Gonzalo Rodr\u00edguez Gacha, also known as \"the Mexican\".  Until its destruction in 1984 by the Colombian National Police assisted by the United States Drug Enforcement Administration (DEA), the complex consisted of 19 laboratories, an independent water (Yari River) and electrical system along with dormitories for the laboratory workers.  Processing supplies were flown in, and processed cocaine was flown out via any one of eight airstrips, constructed by the Cartel, for that specific purpose.",
+      "Juan Carlos Ram\u00edrez Abad\u00eda\n\nJuan Carlos Ram\u00edrez Abad\u00eda (Alias \"Chupeta\") (born February 16, 1963 in Palmira, Colombia) is a drug trafficker who, until his capture, was one of the leaders of the North Valley Cartel (Norte del Valle Cartel), who was wanted on drug smuggling, murder and RICO charges in the United States of America.  In addition to the trafficking of cocaine, it is believed Abadia also participated in money laundering and trafficking of heroin.  Through Abadias' illegal enterprise, he has amassed a fortune estimated at $1.8 billion by the US Department of State.  He has been cited as \"... one of the most powerful and most elusive drug traffickers in Colombia\" by Adam J. Szubin, Director of the U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC).",
+      "Wilber Varela\n\nWilber Alirio Varela Fajardo (November 6, 1957 \u2013 January 30, 2008), also known as Jab\u00f3n (\"Soap\"), was a Colombian police agent who then became a drug dealer and member of the Norte del Valle Cartel.  A Racketeer Influenced and Corrupt Organizations Act indictment was filed in the District Court of the District of Columbia by the Narcotics and Dangerous Drugs Section of the United States Department of Justice Criminal Division against the leaders of the North Valley Cartel, including Varela Fajardo.  According to the indictment, the North Valley Cartel exported approximately 500 metric tons of cocaine worth over $10 billion from Colombia to the United States, often through Mexico, between 1990 and 2004.  The indictment was unsealed in May 2004.  A provisional arrest warrant was issued and was sent to the U.S. Embassy in Bogota."
+    ],
+    "generated_answer": "Jos\u00e9 Gonzalo Rodr\u00edguez Gacha and other leaders of the Medell\u00edn Cartel operated in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe throughout the 1970s and 1980s.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.5,
+      "reason": "The score is 0.50 because while the retrieval context includes relevant information about Jos\u00e9 Gonzalo Rodr\u00edguez Gacha's role in the Medell\u00edn Cartel and its operations in the specified regions ('The drug cartel operated throughout the 1970s and 1980s in Bolivia, Colombia, Central America, Peru, and the United States, as well as in Canada and Europe.'), much of the context is irrelevant, focusing instead on other cartels and individuals unrelated to the input question, as noted in the reasons for irrelevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the question without any irrelevant information, providing a clear and focused answer about the operational years of Jose Gonzalo Rodriguez Gacha and other Medell\u00edn Cartel leaders across the specified regions.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a8a07725542992d82986e5b",
+    "query": "Along side Thomas Alan, which singer's first three albums were recorded at The Boarding House?",
+    "split": "holdout",
+    "gold_titles": [
+      "The Boarding House (nightclub)",
+      "Tom Waits"
+    ],
+    "pre_rerank_titles": [
+      "The Boarding House (nightclub)",
+      "Live at the Boarding House",
+      "Live at the Boarding House: The Complete Shows",
+      "Tom Waits",
+      "Quad Studios Nashville",
+      "Back Where I Belong",
+      "The Best of Van Morrison Volume 3",
+      "JJ Appleton",
+      "Altamont Diary",
+      "Better Than the Rest",
+      "George Thorogood and the Destroyers (album)",
+      "The Skiffle Sessions \u2013 Live in Belfast 1998",
+      "The Graham Gouldman Thing",
+      "Traveling Wilburys",
+      "Laid (album)",
+      "George Thorogood",
+      "Tommy (album)",
+      "Live at the Grand Opera House Belfast",
+      "Derek and the Dominos",
+      "The London Howlin' Wolf Sessions"
+    ],
+    "post_rerank_titles": [
+      "The Boarding House (nightclub)",
+      "Live at the Boarding House",
+      "Live at the Boarding House: The Complete Shows",
+      "Tom Waits",
+      "Back Where I Belong"
+    ],
+    "final_context": [
+      "The Boarding House (nightclub)\n\nThe Boarding House was a music and comedy nightclub located at 960 Bush Street in San Francisco, California, opened by David Allen in 1971.  Robin Williams launched his career there and Steve Martin's first three albums, \"Let's Get Small\", \"A Wild and Crazy Guy\", and \"Comedy Is Not Pretty\" were recorded there, in whole or in part.  The club was also host to a multitude of musical acts, such as Dolly Parton, Patti Smith, Neil Young, Bette Midler, Billy Joel, Bob Marley, Mason Williams, The Tubes, Talking Heads, Old and in the Way, Randy Newman, Dan Hicks & His Hot Licks, Jim Croce, Harry Chapin and Tom Waits.  British progressive rock group Camel played there on 6/26/76 in a performance that was broadcast on KSAN-FM, and cult favorites The Residents also first played there.  Ellen DeGeneres and Jay Leno have said they first met at The Boarding House.",
+      "Live at the Boarding House\n\nLive at the Boarding House is an album recorded by the 1973-1974 bluegrass supergroup, Old and in the Way .  It is a complete recording of a concert held October 08, 1973, at the Boarding House in San Francisco, California.  It was released in 2008.",
+      "Live at the Boarding House: The Complete Shows\n\nLive at the Boarding House: The Complete Shows is a four-CD live album by the bluegrass band Old and in the Way.  It was recorded on October 1 and October 8, 1973, at the Boarding House in San Francisco, and contains the complete concerts from those dates.  It was released by Acoustic Disc and Acoustic Oasis on October 1, 2013.  The album includes 55 tracks, 14 of which were previously unreleased.",
+      "Tom Waits\n\nThomas Alan \"Tom\" Waits (born December 7, 1949) is an American singer-songwriter, composer, and actor.",
+      "Back Where I Belong\n\nBack Where I Belong is former Black Sabbath singer Tony Martin's first solo album.  It was recorded after Martin was briefly replaced in Black Sabbath by Ronnie James Dio in the early nineties, and was released in 1992.  Martin played all the instruments himself when recording demos for the album, but a variety of musicians perform on the actual album.  On this album, the singer covered \"Jerusalem\", which originally appeared on \"Tyr\", a Black Sabbath album on which Martin sang."
+    ],
+    "generated_answer": "Alongside Thomas Alan \"Tom\" Waits, the singer whose first three albums were recorded at The Boarding House is Steve Martin.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.17647058823529413,
+      "reason": "The score is 0.18 because while the retrieval context mentions many artists who performed at The Boarding House, it does not specify which singer's first three albums were recorded there, as the input asks. The relevant statements list artists like Tom Waits and Old and in the Way performing at the venue, but none address the recording of first three albums, making the context largely irrelevant.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 0.3333333333333333,
+      "reason": "The score is 0.33 because the actual output incorrectly attributes the first three albums recorded at The Boarding House to Tom Waits, whereas the retrieval context specifies these albums belong to Steve Martin, leading to a significant factual error.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.5,
+      "reason": "The score is 0.50 because the response includes irrelevant information about Steve Martin being a singer and his album recording location, which does not address the question about the singer who recorded their first three albums at The Boarding House alongside Thomas Alan. However, the answer partially relates to the topic, justifying the mid-level score.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.25,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5adea0c5554299728e26c776",
+    "query": "Are both Helen Dunmore and M. P. Shiel of West Indian descent?",
+    "split": "holdout",
+    "gold_titles": [
+      "Helen Dunmore",
+      "M. P. Shiel"
+    ],
+    "pre_rerank_titles": [
+      "M. P. Shiel",
+      "Helen Dunmore",
+      "Zennor in Darkness",
+      "A Spell of Winter",
+      "Mourning Ruby",
+      "The Siege (Dunmore novel)",
+      "Enid Shomer",
+      "Baron Dunalley",
+      "Sam Stone",
+      "Connie May Fowler",
+      "Toby Harnden",
+      "Lorraine Pilkington",
+      "Linda Duvall",
+      "E. Mavis Hetherington",
+      "Shystie",
+      "Margaret of Huntingdon, Lady of Galloway",
+      "John Daly (Irish Member of Parliament)",
+      "Helen Modern",
+      "Tony Richards (author)",
+      "Matilda of Chester, Countess of Huntingdon"
+    ],
+    "post_rerank_titles": [
+      "M. P. Shiel",
+      "Helen Dunmore",
+      "The Siege (Dunmore novel)",
+      "Zennor in Darkness",
+      "Mourning Ruby"
+    ],
+    "final_context": [
+      "M. P. Shiel\n\nMatthew Phipps Shiell (21 July 1865 \u2013 17 February 1947) \u2013 known as M. P. Shiel \u2013 was a prolific British writer of West Indian descent.  His legal surname remained \"Shiell\" though he adopted the shorter version as a \"de facto\" pen name.",
+      "Helen Dunmore\n\nHelen Dunmore FRSL (12 December 1952 \u2013 5 June 2017) was a British poet, novelist and children's writer.",
+      "The Siege (Dunmore novel)\n\nThe Siege is a historical novel by the English writer Helen Dunmore.  It is set in Leningrad just before and during the Siege of Leningrad by German forces in World War II.",
+      "Zennor in Darkness\n\nZennor in Darkness, was the debut novel from English author Helen Dunmore, published in 1993.  It won the 1994 McKitterick Prize.  which is awarded for debut novels for writers over 40.  Until that point Dunmore was primarily a poet though had published short stories and books for children.  As a result of winning the prize, Penguin offered her a two-book deal and fiction became her focus.",
+      "Mourning Ruby\n\nMourning Ruby is the eighth novel by Helen Dunmore."
+    ],
+    "generated_answer": "No, only M. P. Shiel is of West Indian descent. Helen Dunmore is not mentioned as being of West Indian descent in the context provided.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.3333333333333333,
+      "reason": "The score is 0.33 because while the context confirms M. P. Shiel's West Indian descent ('M. P. Shiel was a prolific British writer of West Indian descent.'), it only identifies Helen Dunmore as English or British without mentioning West Indian descent ('The Siege is a historical novel by the English writer Helen Dunmore.'). Most statements do not address the question, leading to low relevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context, demonstrating complete faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the question without including any irrelevant information, providing a clear and focused answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a71214d5542994082a3e5b9",
+    "query": "What production company was founded by George Balanchine to create a live stage version of the 1942 film Casablanca?",
+    "split": "holdout",
+    "gold_titles": [
+      "Casablanca (film)",
+      "Los Angeles Dance Theater"
+    ],
+    "pre_rerank_titles": [
+      "Los Angeles Dance Theater",
+      "American Ballet",
+      "Les Ballets 1933",
+      "John Clifford (choreographer)",
+      "Casablanca (film)",
+      "The Nutcracker (Willam Christensen)",
+      "The Nutcracker (1993 film)",
+      "Solax Studios",
+      "Neal Street Productions",
+      "The Nutcracker (Balanchine)",
+      "A Doll's House (1922 film)",
+      "Center Stage (TV series)",
+      "Broadway Rose (film)",
+      "The Filmgroup",
+      "Stage Entertainment",
+      "A Chorus Line (film)",
+      "Cross-Country Romance",
+      "Nestor Film Company",
+      "Bill Berry (director)",
+      "The Air Legion"
+    ],
+    "post_rerank_titles": [
+      "Los Angeles Dance Theater",
+      "John Clifford (choreographer)",
+      "American Ballet",
+      "Les Ballets 1933",
+      "Casablanca (film)"
+    ],
+    "final_context": [
+      "Los Angeles Dance Theater\n\nThe Los Angeles Dance Theater is a dance-oriented production company founded in 2003 by George Balanchine protege John Clifford.  The company was requested by Warner Bros.  Theatre Ventures, Inc., the live theatre division of Warner Bros.  Studios.  The company was founded for the purpose of creating a live-stage dance version of the film \"Casablanca\". \" \"Casablanca, The Dance\"\" premiered in Beijing, China on the 5th of April, 2005 at the 10,000 seat \"Great Hall of the People\" to sold-out audiences and standing ovations.  A projected world tour was cancelled when Warner Bros. ceased live theatre operations after the failure of their first Broadway musical, \"Lestat\".  Later, Warner Bros. restarted producing musicals, fueling rumors about the revival of the \"Casablanca, The Dance,\" world tour.",
+      "John Clifford (choreographer)\n\nJohn Clifford, born June 12th is the founder / artistic director of the original Los Angeles Ballet (1974\u20131985), and the chamber sized touring ensemble, Ballet of Los Angeles (1988\u20131991) and the creator of \u201cCASABLANCA, THE DANCE\u201d produced by Warner Bros.  Theatre Ventures, Inc. (which premiered in Beijing, China at the historic \"Great Hall of the People\" in 2005) and his Los Angeles Dance Theater.  Before that time,Clifford was a principal dancer and choreographer with George Balanchine\u2019s New York City Ballet, (1966\u20131974) and guest artist from 1974\u20131980, and was widely considered to be Balanchine\u2019s prot\u00e9g\u00e9 (Saturday Review).  He choreographed his first (of 8) ballets for the NYC Ballet under Balanchine at age 20 thus making him the 2nd youngest choreographer in history ever to be attached to a major company.  The first was Balanchine himself who was 20 yrs-old when he choreographed his first ballet for Serge Diaghilev's \"Ballets Russes.\"  During his time with Balanchine, in his early 20's, he also was a guest choreographer with co's ranging from the San Francisco Ballet, to the Royal Winnipeg Ballet, to the Deutsche Oper Ballet in Berlin.  Clifford's works were also featured in many TV shows and movies, such as \"Flashdance,\" \"The Man Who Loved Women,\" and TV series such as \"Dynasty,\" \"Glitter,\" and other shows produced by Blake Edwards and Aaron Spelling.",
+      "American Ballet\n\nThe American Ballet was the first professional ballet company George Balanchine created in the United States.  The company was founded with the help of Lincoln Kirstein and Edward Warburg, managed by Alexander Merovitch and populated by students of Kirstein and Balanchine's School of American Ballet.  Having failed to mount a tour, American Ballet began performing at the \"Old Met.\"  After being allowed to stage only two dance performances (\"Orfeo and Eurydice\" in 1936 and an evening of dances choreographed to the music of Igor Stravinsky in 1937), Balanchine moved the company to Hollywood in 1938.  The company was restarted as the American Ballet Caravan and toured North and South America, although it too folded after several years.",
+      "Les Ballets 1933\n\nLes Ballets 1933 was a ballet company started by Boris Kochno and George Balanchine, which Balanchine used to create new works that were completely his own, set to music that no one had yet choreographed.  The company ran for less than four weeks in 1933 and tailored itself to small, wealthy audiences in Paris (the Th\u00e9\u00e2tre des Champs-\u00c9lys\u00e9es) and London (Savoy Theatre), but despite its scale, it came out with works that Balanchine later used to instruct at his School of American Ballet, and in the programs of his later companies.  Outside a theatre for Les Ballets, Balanchine first met Lincoln Kirstein.",
+      "Casablanca (film)\n\nCasablanca is a 1942 American romantic drama film directed by Michael Curtiz and based on Murray Burnett and Joan Alison's unproduced stage play \"Everybody Comes to Rick's\".  The film stars Humphrey Bogart, Ingrid Bergman, and Paul Henreid; it also features Claude Rains, Conrad Veidt, Sydney Greenstreet, Peter Lorre, and Dooley Wilson.  Set during World War II, it focuses on an American expatriate who must choose between his love for a woman and helping her husband, a Czech Resistance leader, escape the Vichy-controlled city of Casablanca to continue his fight against the Nazis."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.2857142857142857,
+      "reason": "The score is 0.29 because while the retrieval context includes relevant statements such as 'The company was founded for the purpose of creating a live-stage dance version of the film \"Casablanca\"' and 'The American Ballet was the first professional ballet company George Balanchine created in the United States,' much of the context is irrelevant, focusing on John Clifford or Warner Bros., as noted in reasons like 'The statement mentions the company was founded by John Clifford, not George Balanchine.' This mix of relevant and irrelevant information lowers the overall relevancy score.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the response fails to mention the production company founded by George Balanchine for the live stage version of Casablanca, making it completely irrelevant to the input question.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Source defect"
+  },
+  {
+    "id": "5a82accd55429966c78a6a78",
+    "query": "Are the Barton Mine and Hermiston-McCauley Mine located in The United States of America?",
+    "split": "holdout",
+    "gold_titles": [
+      "Barton Mine",
+      "Hermiston-McCauley Mine"
+    ],
+    "pre_rerank_titles": [
+      "Hermiston-McCauley Mine",
+      "Barton Mine",
+      "Bagdad Mine",
+      "Burra Burra Mine (Tennessee)",
+      "San Manuel Copper Mine",
+      "Dagus Mines, Pennsylvania",
+      "Leviathan Mine",
+      "Eagle Butte Mine",
+      "Belle Ayr Mine",
+      "Rawhide Mine",
+      "Corocoro United Copper Mines",
+      "Hibbing, Minnesota",
+      "Kanichee Mine",
+      "Cliffs Shaft Mine Museum",
+      "Homestake Mine (South Dakota)",
+      "Dry Fork Mine",
+      "Wyodak Mine",
+      "McAbee Fossil Beds",
+      "Boundary, Washington",
+      "Pittsburg-Chartierville Border Crossing"
+    ],
+    "post_rerank_titles": [
+      "Hermiston-McCauley Mine",
+      "Barton Mine",
+      "Leviathan Mine",
+      "Bagdad Mine",
+      "Belle Ayr Mine"
+    ],
+    "final_context": [
+      "Hermiston-McCauley Mine\n\nHermiston-McCauley Mine is a large abandoned underground gold mine in Strathy Township of Temagami, Northeastern Ontario, Canada.  It is located between the southwestern arm of Net Lake and the south arm of Kanichee Lake.",
+      "Barton Mine\n\nBarton Mine, also known as Net Lake Mine, is an abandoned surface and underground mine in Northeastern Ontario, Canada.  It is located about 0.50 km north of the Temagami Arena in Temagami North and just east of the Ontario Northland Railway in northwestern Strathy Township.  Dating back to the early 1900s, it is one of the oldest mines in Temagami.  Barton was the site of a fire in the early 1900s, after which it never had active mining again.",
+      "Leviathan Mine\n\nLeviathan Mine is a United States superfund site (CERCLIS ID: CAD98067685) at an abandoned open-pit sulfur mine located in Alpine County, California.  The mine is located at on the eastern slope of the Sierra Nevada at about 7,000 ft elevation, 6 mi east of Markleeville and 24 mi southeast of Lake Tahoe.  The mine site comprises approximately 250 acre of land surrounded by the Toiyabe National Forest, which is only accessible a few months a year.  The approximately 22 million tons of sulfur ore-containing crushed rock at the mine are responsible for contaminating the Leviathan and Aspen Creek, which join with Mountaineer Creek to form Bryant Creek which ultimately empties into the East Fork of the Carson River.  These water bodies are listed as 303(d) impaired.  The site location is seismically active.",
+      "Bagdad Mine\n\nThe Bagdad Mine is a large copper mine located in Arizona, in the southwestern part of the United States.  Bagdad represents one of the largest copper reserves in the United States and in the world, having estimated reserves of 873.6 million tonnes of ore grading 0.36% copper.  It is located in Yavapai County, Arizona, just west of the unincorporated community of Bagdad.  It is owned by Freeport-McMoRan.  Copper is produced from chalcopyrite and molybdenum from molybdenite.  Copper oxides include chrysocolla, malachite and azurite.  The mine's concentrator has a capacity of 75,000 metric tons per day using stockpile leaching, with pressure leaching for molybdenum.",
+      "Belle Ayr Mine\n\nThe Belle Ayr mine is a coal mine located 18 miles southeast of Gillette, Wyoming in the United States in the coal-rich Powder River Basin.  The mine is an open pit, \"truck and shovel\", mine producing a low-sulfur, sub-bituminous coal from the Wyodak-Anderson seam that is used for domestic energy generation.  Coal produced by the mine is shipped to its customers via railroad.  The mine is currently owned and operated by Alpha Natural Resources after being acquired in a merger with Foundation Coal in 2009."
+    ],
+    "generated_answer": "No, the Barton Mine and Hermiston-McCauley Mine are not located in the United States of America; they are both located in Northeastern Ontario, Canada.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.0625,
+      "reason": "The score is 0.06 because the relevant statement indicates that Hermiston-McCauley Mine is located in Northeastern Ontario, Canada, not in the United States, and most other statements pertain to different mines unrelated to Barton Mine or Hermiston-McCauley Mine.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly and accurately addresses the question without any irrelevant information, providing a clear and concise answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Judge disagreement"
+  },
+  {
+    "id": "5ab91f98554299753720f70d",
+    "query": "What song by the American rapper Coolio is on his greatest hits album \"Fantiastic Voyage\" and samples from a Stevie Wonder song?",
+    "split": "holdout",
+    "gold_titles": [
+      "Fantastic Voyage: The Greatest Hits",
+      "Gangsta's Paradise"
+    ],
+    "pre_rerank_titles": [
+      "Fantastic Voyage (Coolio song)",
+      "Fantastic Voyage: The Greatest Hits",
+      "Gangsta's Paradise",
+      "It's All the Way Live (Now)",
+      "All in Love Is Fair",
+      "Ribbon in the Sky",
+      "Amish Paradise",
+      "Curtain Falls",
+      "Soul by the Pound",
+      "Here We Come (song)",
+      "Wish You Were Mine",
+      "Victory (Puff Daddy song)",
+      "So Fresh, So Clean",
+      "Miami Vice Theme",
+      "The Best of Van Morrison",
+      "Blue Gangsta",
+      "Steppin' Out (Eric Clapton album)",
+      "You Can Do It",
+      "You Belong to the City",
+      "Pulse (Greg Phillinganes album)"
+    ],
+    "post_rerank_titles": [
+      "Fantastic Voyage (Coolio song)",
+      "Fantastic Voyage: The Greatest Hits",
+      "Gangsta's Paradise",
+      "It's All the Way Live (Now)",
+      "Curtain Falls"
+    ],
+    "final_context": [
+      "Fantastic Voyage (Coolio song)\n\n\"Fantastic Voyage\" is a song by American rapper Coolio.  It was released in March 1994 as the third single from his debut album, \"It Takes a Thief.\"  The song later featured on the album \".\"  The song samples \"Fantastic Voyage\" by Lakeside.",
+      "Fantastic Voyage: The Greatest Hits\n\nFantastic Voyage: The Greatest Hits is a compilation album by rapper Coolio, released in 2001.  It includes the track \"Aw Here it Goes\" he contributed as a main theme to TV series \"Kenan & Kel\".  Other songs originally appear on his first three albums, \"It Takes a Thief\", \"Gangsta's Paradise\" and \"My Soul\".",
+      "Gangsta's Paradise\n\n\"Gangsta's Paradise\" is a song by American rapper Coolio, featuring singer L.V. The song was released on Coolio's album of the same name, as well as the soundtrack for the 1995 film \"Dangerous Minds\".  It samples the chorus and instrumentation of Stevie Wonder's 1976 song \"Pastime Paradise\".",
+      "It's All the Way Live (Now)\n\n\"It's All the Way Live (Now)\" is a song by American rapper Coolio.  It was released in May 1996 as the lead single to the \"Eddie\" soundtrack.  The song became Coolio's fifth top-40 single and his fourth to achieve at least a gold certification from the RIAA for sales of 500,000 copies.  The song sampled \"It's All the Way Live\" by funk band Lakeside, his second single to both sample and take the name from a Lakeside song after his 1994 hit, \"Fantastic Voyage\".",
+      "Curtain Falls\n\n\"Curtain Falls\" is a song by English boy band Blue.  It was released on 8 November 2004 as the first single from their first greatest hits album, \"Best of Blue\" (2004).  The song was co-written by the band and Stargate, and produced by Stargate and reached number one in Italy.  In France, the song was re-recorded in French and re-titled \"Quand Le Rideau Tombe\", and thus, this version was released as a single there.  The background music is almost identical to that of Coolio's 1995 hit, \"Gangsta's Paradise\", as they both share usage of a sample of Stevie Wonder's \"Pastime Paradise\"."
+    ],
+    "generated_answer": "The song by the American rapper Coolio that is on his greatest hits album \"Fantastic Voyage\" and samples from a Stevie Wonder song is \"Gangsta's Paradise.\"",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.42105263157894735,
+      "reason": "The score is 0.42 because while the retrieval context includes relevant information such as '\"Gangsta's Paradise\" is a song by American rapper Coolio' and 'It samples the chorus and instrumentation of Stevie Wonder's 1976 song \"Pastime Paradise\"', much of the context is irrelevant, including details about other songs, unrelated artists, and incomplete statements, as noted in the reasons for irrelevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because the response correctly identifies a Coolio song related to the greatest hits album but incorrectly states that 'Gangsta's Paradise' samples a Stevie Wonder song, when it is actually 'Fantastic Voyage' that does. This factual error limits the relevancy, preventing a higher score.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a8d5ec2554299585d9e37c4",
+    "query": "Are Lycoris and Ammi both native to southern Asia?",
+    "split": "holdout",
+    "gold_titles": [
+      "Ammi (plant)",
+      "Lycoris (plant)"
+    ],
+    "pre_rerank_titles": [
+      "Lycoris (plant)",
+      "Ammi (plant)",
+      "Ammi visnaga",
+      "North American Atlantic Region",
+      "Lepidozamia",
+      "Lloydieae",
+      "Lobelia",
+      "Cryptocoryne",
+      "Lycium ruthenicum",
+      "Stephanitis takeyai",
+      "Pieris (butterfly)",
+      "Pieris canidia",
+      "Pieris (plant)",
+      "Pison",
+      "Lophodermium",
+      "Gagea",
+      "Dregea",
+      "Commelineae",
+      "Cleomaceae",
+      "Lavinia exilicauda"
+    ],
+    "post_rerank_titles": [
+      "Lycoris (plant)",
+      "Ammi (plant)",
+      "Ammi visnaga",
+      "Lycium ruthenicum",
+      "Pieris (plant)"
+    ],
+    "final_context": [
+      "Lycoris (plant)\n\nLycoris is a genus of 13\u201320 species of flowering plants in the family Amaryllidaceae, subfamily Amaryllidoideae.  They are native to eastern and southern Asia in China, Japan, southern Korea, northern Vietnam, northern Laos, northern Thailand, northern Burma, Nepal, northern Pakistan, Afghanistan, and eastern Iran.  They were imported into North Carolina and now grow wild.  In English they are also called hurricane lilies or cluster amaryllis.  The genus shares the English name spider lily with two other related genera.",
+      "Ammi (plant)\n\nAmmi is a genus of 3 to 6 species of plants in the Apiaceae family.  They are native to southern Europe, northern Africa and Southwest Asia.  \"Ammi spp.\"  (Bishops weed) is prohibited by the Australian New Zealand Food Standards code under standard 1.4.4 due to active constituents:",
+      "Ammi visnaga\n\nAmmi visnaga is a species of flowering plant in the carrot family known by many common names, including toothpick-plant, toothpickweed, bisnaga, and khella.  Also known as Bishop's weed.  It is native to Europe, Asia, and North Africa, but it can be found throughout the world as an introduced species.  This is an annual or biennial herb growing from a taproot erect to a maximum height near 80 centimeters.  Leaves are up to 20 centimeters long and generally oval to triangular in shape but dissected into many small linear to lance-shaped segments.  The inflorescence is a compound umbel of white flowers similar to those of other Apiaceae species.  The fruit is a compressed oval-shaped body less than 3 millimeters long.  This and other \"Ammi\" species are sources of khellin, a diuretic extract.",
+      "Lycium ruthenicum\n\nLycium ruthenicum (), is a flowering plant commonly known as Russian box thorn in the West.  is a species of flowering plant in the nightshade family which can be found in Central Asia, southern part of Russia, throughout Northwest China, and Pakistan.  Also commonly known as black fruit wolfberry, goji nero, siyah goji, kaokee, \u10d7\u10d4\u10d7\u10e0\u10d4\u10d9\u10d0\u10da\u10d0, (Tibetan name) \u201cnext to Mary\u201d, is a species of flowering plant in the nightshade family which can be found in Central Asia, southern part of Russia, throughout Northwest China, and Pakistan.",
+      "Pieris (plant)\n\nPieris ( or ) is a genus of seven species of shrubs in the family Ericaceae, native to mountain regions of eastern and southern Asia, eastern North America and Cuba.  Known commonly in North America as andromedas or fetterbushes, they are broad-leaved evergreen shrubs growing to 1 - tall and 3 - wide.  The leaves are spirally arranged, often appearing to be in whorls at the end of each shoot with bare stretches of shoot below; they are lanceolate-ovate, 2 - long and 1.0 - broad, leathery textured, and with an entire or serrated margin.  The young leaves in spring are typically brightly coloured.  The flowers are bell-shaped, 5 - long, white or pink, and arranged in racemes 5 - long.  The fruit is a woody capsule which splits into five sections to release the numerous small seeds."
+    ],
+    "generated_answer": "Yes, Lycoris is native to southern Asia, as it is found in countries like northern Vietnam, northern Laos, northern Thailand, and northern Burma. Ammi is also native to southern Asia, as it is included in the regions of southern Europe, northern Africa, and Southwest Asia. Therefore, both Lycoris and Ammi are native to southern Asia.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.21052631578947367,
+      "reason": "The score is 0.21 because while the retrieval context includes relevant information such as 'They are native to eastern and southern Asia in China, Japan, southern Korea...' and 'Ammi is a genus of 3 to 6 species of plants in the Apiaceae family,' much of the context is irrelevant, focusing on unrelated taxa and details, as indicated by reasons like 'The statement provides taxonomic classification but does not address the native region' and 'Leaf morphology is not relevant to the question about nativity to southern Asia.' This mix of relevant and irrelevant information lowers the overall relevancy score.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 0.6,
+      "reason": "The score is 0.60 because the actual output incorrectly includes southern Asia as a native region for Ammi plants, which contradicts the retrieval context stating Ammi is native only to southern Europe, northern Africa, and Southwest Asia, while southern Asia is native to Lycoris but not Ammi.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.8,
+      "reason": "The score is 0.80 because the answer correctly addresses the nativity of Lycoris and Ammi to southern Asia, but includes irrelevant information about Southern Europe and Northern Africa, which are unrelated to the question's focus on southern Asia.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a8d40585542994ba4e3dc39",
+    "query": "When was the younger brother of Farshid Karimi born ?",
+    "split": "holdout",
+    "gold_titles": [
+      "Ali Karimi",
+      "Farshid Karimi"
+    ],
+    "pre_rerank_titles": [
+      "Farshid Karimi",
+      "Ali Karimi",
+      "Hamidullah Karimi",
+      "Ahmad Fardid",
+      "Hamid Reza Sadr",
+      "Akhund Mullah Mohammad Kashani",
+      "Mohammad-Reza Foroutan",
+      "Hamid Karzai",
+      "Iraj Bashiri",
+      "Zac Farro",
+      "Saeb Mausoleum",
+      "Tarbiyat (magazine)",
+      "Ahmad Kamyabi Mask",
+      "Shahram Shiva",
+      "Shirin in Love",
+      "Said Fazal Akbar",
+      "Government of Mir-Hossein Mousavi (1985\u201389)",
+      "Michael Kantarovski",
+      "Faraz Anwar (film)",
+      "Garan Dam"
+    ],
+    "post_rerank_titles": [
+      "Farshid Karimi",
+      "Hamidullah Karimi",
+      "Hamid Reza Sadr",
+      "Ali Karimi",
+      "Ahmad Fardid"
+    ],
+    "final_context": [
+      "Farshid Karimi\n\nFarshid Karimi (Persian: \u0641\u0631\u0634\u06cc\u062f \u0643\u0631\u06cc\u0645\u06cc\u200e \u200e , born May 10, 1976) is an Iranian football goalkeeper who currently plays for Aluminium in Azadegan League.  He is elder brother of Ali Karimi.",
+      "Hamidullah Karimi\n\nHamidullah Karimi born on (February 6, 1992) is an Afghan footballer who currently plays as a forward for Indian club Delhi United S.C. He has been capped for the Afghanistan national football team.",
+      "Hamid Reza Sadr\n\nHamid Reza Sadr (\u062d\u0645\u06cc\u062f\u0631\u0636\u0627 \u0635\u062f\u0631, born April 19, 1956), is an Iranian football Critic, journalist, author and Historian.  He is well known for his publications on various subjects such as Football, Cinema, and Non Fiction based on History and Social studies.  His appearances on TV commentating soccer have been critical to his success.  He is married to Mehrzad Dolati, and has a daughter, named Ghazaleh Sadr.  His parents are Zahra Karimi and Gholamhossein Sadr.  He has three brothers and two sisters.  His sister Mashid Sadr has two children named Yasmeen Rohauni and Neema Rohauni who all reside in London.  His brother Amir Hosseim Sadr is in Amsterdam, the younger brother Shaheen Sadr has two children named Zahra and Lili Sadr, they all live in Vancouver, Canada.  The younger sister Mehrnaz Sadr lives in California with her family and had two daughters named Deeba Saffarian Toosi and Saba Saffarian-Toosi.",
+      "Ali Karimi\n\nAli Karimi (Persian: \u0639\u0644\u06cc \u06a9\u0631\u06cc\u0645\u06cc\u200e \u200e ] (born 8 November 1978) is an Iranian coach and retired footballer.  He has played for Fath Tehran, Persepolis, Al-Ahli Dubai, Bayern Munich, Qatar SC, Steel Azin, Schalke 04, Tractor Sazi, and the Iran national team for which he scored 38 goals in 127 appearances.  In 2004, he became the fourth Iranian player to win the Asian Footballer of the Year.  He announced his retirement at the end of the 2013\u201314 season and, on 11 April 2014, played the final game of his 18-year career.  He is currently manager of Naft Tehran.",
+      "Ahmad Fardid\n\nSeyyed Ahmad Fardid (Persian: \u0633\u06cc\u062f \u0627\u062d\u0645\u062f \u0641\u0631\u062f\u06cc\u062f\u200e \u200e ) (Born in 1912, Yazd \u2013 16 August 1994, Tehran), born Ahmad Mahini Yazdi, was a prominent Iranian philosopher and an inspiring and dedicated professor of Tehran University.  He is considered to be among the philosophical ideologues of the Islamic government of Iran which came to power in 1979.  Fardid was under the influence of Martin Heidegger, the influential German philosopher, whom he considered \"the only Western philosopher who understood the world and the only philosopher whose insights were congruent with the principles of the Islamic Republic.  These two figures, Khomeini and Heidegger, helped Fardid argue his position.\"  What he decried was the anthropocentrism and rationalism brought by classical Greece, replacing the authority of God and faith with human reason, and in that regard he also criticized Islamic philosophers like al Farabi and Mulla Sadra for having absorbed Greek philosophy."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.08695652173913043,
+      "reason": "The score is 0.09 because the retrieval context mainly discusses unrelated individuals and topics, as noted in reasons like 'The statement provides information about Farshid Karimi's birth date and career, but does not mention his younger brother or his birth date.' However, it does include relevant statements such as 'He is elder brother of Ali Karimi.' and 'Hamidullah Karimi born on (February 6, 1992) is an Afghan footballer,' which partially relate to the input about Farshid Karimi's younger brother's birth date.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the question without any irrelevant information, providing a clear and focused answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Incomplete evidence"
+  },
+  {
+    "id": "5aded04755429975fa854fa7",
+    "query": "What team won the XLII super bowl in their 48th overall season?",
+    "split": "holdout",
+    "gold_titles": [
+      "2007 New England Patriots season",
+      "Super Bowl XLII"
+    ],
+    "pre_rerank_titles": [
+      "Super Bowl XLII",
+      "Super Bowl XLVIII",
+      "Super Bowl LII",
+      "2007 New York Giants season",
+      "2010 Green Bay Packers season",
+      "Super Bowl XXXVII",
+      "Super Bowl XXIX",
+      "1958 NFL Championship Game",
+      "Super Bowl XIX",
+      "1988 Chicago Bears season",
+      "2007 New York Jets season",
+      "2010 New York Jets season",
+      "2007 New England Patriots season",
+      "1982 Miami Dolphins season",
+      "1984\u201385 NFL playoffs",
+      "2011 San Diego Chargers season",
+      "2015 Baltimore Ravens season",
+      "1974 Pittsburgh Steelers season",
+      "2011 Baltimore Ravens season",
+      "1968 American Football League Championship Game"
+    ],
+    "post_rerank_titles": [
+      "Super Bowl XLVIII",
+      "Super Bowl XLII",
+      "2007 New England Patriots season",
+      "Super Bowl LII",
+      "2007 New York Giants season"
+    ],
+    "final_context": [
+      "Super Bowl XLVIII\n\nSuper Bowl XLVIII was an American football game between the American Football Conference (AFC) champion Denver Broncos and National Football Conference (NFC) champion Seattle Seahawks to decide the National Football League (NFL) champion for the 2013 season.  The Seahawks defeated the Broncos 43\u20138, the largest margin of victory for an underdog and tied for the third largest point differential overall (35) in Super Bowl history with Super Bowl XXVII (1993).  It was the first time the winning team scored over 40 points, while holding their opponent to under 10.  This became the first Super Bowl victory for the Seahawks and the fifth Super Bowl loss for the Broncos, the most of any team.  The game was played on February 2, 2014, at MetLife Stadium at the Meadowlands Sports Complex in East Rutherford, New Jersey, the first Super Bowl played outdoors in a cold-weather city and the first Super Bowl to be played on a February 2.",
+      "Super Bowl XLII\n\nSuper Bowl XLII was an American football game between the National Football Conference (NFC) champion New York Giants and the American Football Conference (AFC) champion New England Patriots to decide the National Football League (NFL) champion for the 2007 season.  The Giants defeated the Patriots by the score of 17\u201314.  The game was played on February 3, 2008, at University of Phoenix Stadium in Glendale, Arizona.",
+      "2007 New England Patriots season\n\nThe 2007 New England Patriots season was the 38th season for the team in the National Football League and franchise's 48th season overall.  The Patriots were looking to improve on their 12\u20134 record from 2006 and win the AFC East for the sixth time in seven years.",
+      "Super Bowl LII\n\nSuper Bowl LII, the 52nd Super Bowl and the 48th modern-era National Football League (NFL) championship game, will decide the league champion for the 2017 NFL season.  The game is scheduled to be held on February 4, 2018, at U.S. Bank Stadium in Minneapolis, Minnesota, the second Super Bowl in Minneapolis, which previously hosted Super Bowl XXVI in 1992.  The game will be televised in the United States by NBC.",
+      "2007 New York Giants season\n\nThe 2007 New York Giants season was the 83rd season for the New York Giants in the National Football League.  The Giants finished the regular season 10\u20136 and in second place in the NFC East, improving upon their 8\u20138 record in 2006 in which they finished third in their division.  They qualified for the playoffs as a wild-card team as the #5 seed, and beat the #4 seed Tampa Bay Buccaneers (9\u20137), the top-seeded Dallas Cowboys (13\u20133), and the #2 seed Green Bay Packers (13\u20133) to become the National Football Conference representative in Super Bowl XLII.  There, they defeated the heavily favored and previously undefeated 18\u20130 New England Patriots and spoiled their perfect season.  The 2007 New York Giants became the 9th wild card team in NFL history to reach the Super Bowl and the 5th wild card team to win the Super Bowl, and the very first NFC wild card to accomplish the feat.  They were the third team in history to win three road playoff games en route to a Super Bowl and set a league record for most consecutive road wins in a single season (11), though the Super Bowl is played on a neutral field rather than an opponent's stadium.  It was the 7th league championship season for the New York Giants and their first since they won Super Bowl XXV in 1991."
+    ],
+    "generated_answer": "The New York Giants won Super Bowl XLII in their 83rd season, not their 48th overall season. The 48th overall season refers to the New England Patriots, who were the AFC champions that season. Therefore, the answer is: I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.2,
+    "deterministic_recall_no_rerank": 0.5,
+    "deepeval_contextual_relevancy": {
+      "score": 0.3,
+      "reason": "The score is 0.30 because while the retrieval context includes relevant statements such as 'The 2007 New England Patriots season was the 38th season for the team in the National Football League and franchise's 48th season overall,' and 'The Giants defeated the Patriots by the score of 17\u201314,' much of the context is irrelevant, focusing on Super Bowl XLVIII and other seasons, as noted in reasons like 'The input asks about Super Bowl XLII but the statement is about Super Bowl XLVIII.' This mix lowers the overall relevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.5,
+      "reason": "The score is 0.50 because the response partially addresses the question by identifying the Super Bowl XLII winner but includes incorrect season information and mistakenly claims insufficient data, which reduces its accuracy and relevance.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5ab96ab755429970cfb8eacd",
+    "query": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+    "split": "holdout",
+    "gold_titles": [
+      "Delirium (Ellie Goulding album)",
+      "On My Mind (Ellie Goulding song)"
+    ],
+    "pre_rerank_titles": [
+      "Delirium (Ellie Goulding album)",
+      "Delirium World Tour",
+      "List of songs recorded by Ellie Goulding",
+      "Halcyon (album)",
+      "Love Me like You Do",
+      "On My Mind (Ellie Goulding song)",
+      "Army (Ellie Goulding song)",
+      "Something in the Way You Move",
+      "Flashlight (DJ Fresh song)",
+      "Outside (Calvin Harris song)",
+      "Comalies",
+      "Shiver (Coldplay song)",
+      "Dreaming Neon Black",
+      "Slo Light",
+      "Fearless (Taylor Swift album)",
+      "Gabrielle Aplin discography",
+      "Princess of China",
+      "Dreamland (Joni Mitchell album)",
+      "Mirrors (Natalia Kills song)",
+      "Waking Hours"
+    ],
+    "post_rerank_titles": [
+      "On My Mind (Ellie Goulding song)",
+      "Delirium (Ellie Goulding album)",
+      "Something in the Way You Move",
+      "Halcyon (album)",
+      "Army (Ellie Goulding song)"
+    ],
+    "final_context": [
+      "On My Mind (Ellie Goulding song)\n\n\"On My Mind\" is a song by English singer Ellie Goulding from her third studio album \"Delirium\" (2015).  It was released as the album's lead single on 17 September 2015.  It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh.  \"On My Mind\" is an electropop and R&B song whose instrumentation consists of scratchy guitars, trap drums, slapped beats and sharp, syncopated electronica.  Lyrically, \"On My Mind\" talks about a one-night stand with someone the protagonist shouldn't be with, having a dichotomy between heart and head.  Though firmly denied by Goulding, many critics considered it an answer song to Ed Sheeran's \"Don't\".",
+      "Delirium (Ellie Goulding album)\n\nDelirium is the third studio album by English singer and songwriter Ellie Goulding, released on 6 November 2015 by Polydor Records.  Music critics were generally impressed by the overall production of the record, although they were ambivalent in regards to its originality.  It debuted at number three on the UK Albums Chart and the US \"Billboard\" 200, earning Goulding her highest-charting record in the latter country and her highest first-week sales figures in both territories.  The album spawned three singles: \"On My Mind\", \"Army\" and \"Something in the Way You Move\".",
+      "Something in the Way You Move\n\n\"Something in the Way You Move\" is a song by English singer and songwriter Ellie Goulding from her third studio album, \"Delirium\" (2015).  The song was serviced to contemporary hit radio in the United States on 19 January 2016 as the album's second single in North America, and third overall.  It reached number 51 on the UK Singles Chart and number 43 on the US \"Billboard\" Hot 100.",
+      "Halcyon (album)\n\nHalcyon is the second studio album by English singer and songwriter Ellie Goulding, released on 5 October 2012 by Polydor Records.  It was recorded between 2011 and 2012, during promotion of her debut album, \"Lights\" (2010).  Goulding worked with several producers on the album, including Jim Eliot, Starsmith, Billboard, Justin Parker, MONSTA, Madeon and Mike Spencer, in addition to collaborating with artists such as Tinie Tempah and Calvin Harris.",
+      "Army (Ellie Goulding song)\n\n\"Army\" is a song by English singer and songwriter Ellie Goulding from her third studio album, \"Delirium\" (2015).  The song was released on 9 January 2016 as the album's second single."
+    ],
+    "generated_answer": "Ellie Goulding worked with Max Martin, Savan Kotecha, and Ilya Salmanzadeh on her third studio album, \"Delirium.\"",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.2,
+    "deterministic_recall_no_rerank": 0.5,
+    "deepeval_contextual_relevancy": {
+      "score": 0.2777777777777778,
+      "reason": "The score is 0.28 because while the retrieval context includes relevant statements such as 'It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh' and mentions songs from the third album 'Delirium', much of the context is irrelevant, focusing on chart performance, other albums, and unrelated details as noted in the reasons for irrelevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the question about Ellie Goulding's collaborators on her album Delirium without including any irrelevant information.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Judge disagreement"
+  },
+  {
+    "id": "5ac2927b5542996366519a17",
+    "query": "Are Danie Visser and Oliver Marach both Grand Slam tennis tournament winners at doubles?",
+    "split": "holdout",
+    "gold_titles": [
+      "Danie Visser",
+      "Oliver Marach"
+    ],
+    "pre_rerank_titles": [
+      "Danie Visser",
+      "1991 Australian Open \u2013 Men's Doubles",
+      "Oliver Marach",
+      "1995 Open 13 \u2013 Doubles",
+      "1996 Davidoff Swiss Indoors \u2013 Doubles",
+      "2000 Heineken Open \u2013 Doubles",
+      "1996 Italian Open \u2013 Men's Doubles",
+      "1990 French Open \u2013 Mixed Doubles",
+      "2013 Wimbledon Championships \u2013 Men's Doubles",
+      "2012 Dubai Tennis Championships \u2013 Women's Doubles",
+      "1983 Donnay Indoor Championships \u2013 Doubles",
+      "2012 Wimbledon Championships \u2013 Men's Doubles",
+      "2000 Wimbledon Championships \u2013 Men's Doubles",
+      "Williams sisters",
+      "2013 BH Telecom Indoors \u2013 Doubles",
+      "2010 TEAN International \u2013 Men's Doubles",
+      "2017 Dubai Tennis Championships \u2013 Men's Doubles",
+      "2012 ATP Vegeta Croatia Open Umag \u2013 Doubles",
+      "Daniel Vacek",
+      "1991 ATP German Open \u2013 Doubles"
+    ],
+    "post_rerank_titles": [
+      "Danie Visser",
+      "1991 Australian Open \u2013 Men's Doubles",
+      "1990 French Open \u2013 Mixed Doubles",
+      "Oliver Marach",
+      "1991 ATP German Open \u2013 Doubles"
+    ],
+    "final_context": [
+      "Danie Visser\n\nDanie Visser (born 26 July 1961) is a former professional tennis player from South Africa.  A doubles specialist, he won 3 Grand Slam men's doubles titles (2 Australian Open and 1 US Open).  Visser reached the World No. 1 doubles ranking in January 1990.",
+      "1991 Australian Open \u2013 Men's Doubles\n\nPieter Aldrich and Danie Visser were the defending champions, but lost in the first round to Paul Haarhuis and Mark Koevermans. <br> Scott Davis and David Pate won the title, defeating Patrick McEnroe and David Wheaton 6\u20131, 4\u20136, 6\u20134, 5\u20137, 9\u20137, in the final.  This was Pate's first Grand Slam title and final, despite gaining the World No. 1 ranking two weeks earlier.",
+      "1990 French Open \u2013 Mixed Doubles\n\nThe Mixed Doubles tournament at the 1990 French Open was held from 28 May until 10 June 1990 on the outdoor clay courts at the Stade Roland Garros in Paris, France.  Jorge Lozano and Arantxa S\u00e1nchez Vicario won the title, defeating Danie Visser and Nicole Provis in the final.",
+      "Oliver Marach\n\nOliver Marach (born 16 July 1980) is an Austrian professional tennis player.  His highest ATP singles ranking is world No. 82, which he reached on August 7, 2005.  His career high in doubles is world No. 8, set on October 18, 2010.",
+      "1991 ATP German Open \u2013 Doubles\n\nThe 1991 German Open was a tennis tournament played on outdoor clay courts and was part of the ATP Super 9 of the 1991 ATP Tour.  It took place at the Rothenbaum Tennis Center in Hamburg, Germany, from May 6 through May 13, 1991.  Sergio Casal and Emilio S\u00e1nchez won in the final against C\u00e1ssio Motta and Danie Visser, 7\u20136, 7\u20136."
+    ],
+    "generated_answer": "Danie Visser is a Grand Slam men's doubles winner, having won 3 titles, while there is no information in the context indicating that Oliver Marach has won any Grand Slam titles in doubles. Therefore, the answer is no, they are not both Grand Slam tennis tournament winners at doubles.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.4666666666666667,
+      "reason": "The score is 0.47 because while the context provides clear evidence that Danie Visser is a Grand Slam doubles winner with '3 Grand Slam men's doubles titles,' it lacks explicit information confirming Oliver Marach's Grand Slam doubles wins, as noted in the irrelevancy reasons stating 'The statement \"His highest ATP singles ranking is world No. 82...\" does not address whether Oliver Marach is a Grand Slam doubles winner.' This partial relevance justifies the moderate score.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the answer directly addresses whether Danie Visser and Oliver Marach have won Grand Slam doubles titles, with no irrelevant information included.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Incomplete evidence"
+  },
+  {
+    "id": "5ae6638555429908198fa5ba",
+    "query": "What conference does Ralphie the Buffalo's football team play in?",
+    "split": "holdout",
+    "gold_titles": [
+      "Colorado Buffaloes",
+      "Ralphie the Buffalo"
+    ],
+    "pre_rerank_titles": [
+      "Ralphie the Buffalo",
+      "Buffalo Bulls football",
+      "Colorado Buffaloes",
+      "2008 Buffalo Bulls football team",
+      "Ivy Rugby Conference",
+      "Richard Jacob",
+      "Glens Falls Redbirds",
+      "Maryland Crab Bowl",
+      "1968 American Football League Championship Game",
+      "Trojans Rugby Football Club",
+      "Cornell Big Red men's ice hockey",
+      "1949 Salad Bowl",
+      "Triple Crown College Baseball League",
+      "China Arena Football League",
+      "America East Conference",
+      "Big 12 Conference football",
+      "Super Bowl XLII",
+      "2001 Independence Bowl",
+      "American football in Western Pennsylvania",
+      "1976 Auburn Tigers football team"
+    ],
+    "post_rerank_titles": [
+      "Buffalo Bulls football",
+      "Ralphie the Buffalo",
+      "2008 Buffalo Bulls football team",
+      "Colorado Buffaloes",
+      "Big 12 Conference football"
+    ],
+    "final_context": [
+      "Buffalo Bulls football\n\nThe Buffalo Bulls football program is the intercollegiate American football team for the State University of New York at Buffalo located in the U.S. state of New York.  The team competes at the NCAA Division I level in the Football Bowl Subdivision and is a member of the Mid-American Conference.  Buffalo's first football team was fielded in 1894.  The team plays its home games at the 31,000+ seat UB Stadium on University at Buffalo's north campus in Amherst, New York.  The Bulls are coached by Lance Leipold.",
+      "Ralphie the Buffalo\n\nRalphie the Buffalo is the name of the live mascot of the University of Colorado Buffaloes.  Ralphie has been called one of the best live mascots in sports, and she is often erroneously labeled male.",
+      "2008 Buffalo Bulls football team\n\nThe 2008 Buffalo Bulls football team represented the University at Buffalo in the 2008 NCAA Division I FBS football season.  2008 was a season of firsts for the Bulls.  With a 40\u201334 double overtime win over Bowling Green on November 21, the Bulls won the MAC East division and gained a berth to the MAC Championship for the first time.  The Bulls won their first-ever conference championship by beating #12 ranked and previously undefeated Ball State, 42\u201324 on December 5.  The win was also Buffalo's first-ever against a ranked opponent and ensured a winning season for the first time since Buffalo returned to the top-level of college football in 1999.  They earned an invitation to the International Bowl at the Rogers Centre in Toronto, their first trip to a bowl game in their history, exactly fifty years after the Bulls turned down their only previous bowl bid, to the Tangerine Bowl, when they were told by the bowl's organizers that their two black players would not be allowed to play.  The Bulls also received their first-ever votes in the \"USA Today\" Coaches' Poll after winning the MAC Championship when UTEP coach Mike Price voted the Bulls #23 on his ballot.  On December 16, Buffalo announced head coach Turner Gill agreed to a contract extension and a raise.  Gill's contract now runs through 2013 and makes him one of the highest-paid coaches in the MAC.  The ending of the season was bittersweet as the Bulls lost to the Connecticut Huskies 38-20 in the International Bowl, but the Bulls were able to give about two dozen members of the 1958 Bulls team the bowl experience they missed by inviting them to be honorary captains for the game.",
+      "Colorado Buffaloes\n\nThe Colorado Buffaloes are the athletic teams that represent the University of Colorado Boulder.  The university sponsors 17 varsity sports teams.  Both the men's and women's teams are called the Buffaloes (Buffs for short) or, rarely, the Golden Buffaloes.  \"Lady Buffs\" referred to the women's teams beginning in the 1970s, but was officially dropped in 1993.  The nickname was selected by the campus newspaper in a contest with a $5 prize in 1934 won by Andrew Dickson of Boulder.  The university participates as a member of the Pac-12 Conference at the National Collegiate Athletic Association (NCAA) Division I Football Bowl Subdivision (FBS) level.  Rick George was announced as the sixth athletic director in program history on July 17, 2013, following the resignation of Mike Bohn, and after an interim appointment by former Women's Basketball Head Coach and current senior associate athletic director and senior women's administrator Ceal Barry.  Colorado has won 28 national championships in its history, with 20 in skiing, including 2015.  It was ranked #14 of \"America's Best Sports College\" in a 2002 analysis performed by \"Sports Illustrated.\"  The University has no men's baseball, tennis, soccer, lacrosse, or volleyball programs.",
+      "Big 12 Conference football\n\nThe Big 12 Conference is a conference of 10 (originally 12) universities which participate in the National Collegiate Athletic Association's Division I Football Bowl Subdivision football.  The conference was formed in 1994 but did not begin conference play until the fall of 1996.  The schools that compose the Big 12 Conference, except West Virginia, were members of either the Big Eight Conference or the Southwest Conference, and have won 21 national titles including 3 titles since the inception of the Big 12 Conference."
+    ],
+    "generated_answer": "Ralphie the Buffalo's football team, the University of Colorado Buffaloes, plays in the Pac-12 Conference.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.3870967741935484,
+      "reason": "The score is 0.39 because while the retrieval context includes relevant statements such as 'The team competes at the NCAA Division I level in the Football Bowl Subdivision and is a member of the Mid-American Conference,' much of the context is irrelevant, including details about Ralphie the Buffalo as a mascot for the University of Colorado and unrelated historical and coaching information, which dilutes the overall relevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 0.5,
+      "reason": "The score is 0.50 because the actual output incorrectly states that Ralphie the Buffalo is a football team, whereas the retrieval context clarifies that Ralphie is the live mascot of the University of Colorado Buffaloes, the athletic teams of the University of Colorado Boulder, not a football team itself.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the answer directly addresses the question about Ralphie the Buffalo's football team's conference with no irrelevant information, making it fully relevant and concise.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a8d7b1755429941ae14dfc6",
+    "query": "What is the 2010 population of the city 2.1 miles southwest of Marietta Air Force Station?",
+    "split": "holdout",
+    "gold_titles": [
+      "Marietta Air Force Station",
+      "Smyrna, Georgia"
+    ],
+    "pre_rerank_titles": [
+      "Marietta Air Force Station",
+      "Smyrna, Georgia",
+      "Athens, Georgia",
+      "Miller County, Georgia",
+      "410th Bombardment Squadron",
+      "Atlanta South Regional Airport",
+      "Colquitt, Georgia",
+      "Georgia International Convention Center",
+      "Georgia World Congress Center",
+      "Dade County, Georgia",
+      "Sheridan, Wyoming",
+      "Miller County School District",
+      "302d Air Division",
+      "U.S. Route 78 in Georgia",
+      "Mall of Georgia",
+      "Memphis metropolitan area",
+      "Dallas County, Texas",
+      "Topsham Air Force Station",
+      "Lewistown, Pennsylvania",
+      "Union, South Carolina"
+    ],
+    "post_rerank_titles": [
+      "Marietta Air Force Station",
+      "Topsham Air Force Station",
+      "Smyrna, Georgia",
+      "302d Air Division",
+      "Memphis metropolitan area"
+    ],
+    "final_context": [
+      "Marietta Air Force Station\n\nMarietta Air Force Station (ADC ID: M-111, NORAD ID: Z-111) is a closed United States Air Force General Surveillance Radar station.  It is located 2.1 mi northeast of Smyrna, Georgia.  It was closed in 1968.",
+      "Topsham Air Force Station\n\nTopsham Air Force Station is a closed United States Air Force station.  It is located 2.1 mi north of Brunswick, Maine.  It was closed in 1969.",
+      "Smyrna, Georgia\n\nSmyrna is a city northwest of the neighborhoods of Atlanta.  It is in the inner ring of the Atlanta Metropolitan Area.  As of the 2010 census, the city had a population of 51,271.  The U.S. Census Bureau estimated the population in 2013 to be 53,438.  It is included in the Atlanta-Sandy Springs-Roswell MSA, which is included in the Atlanta\u2014Athens-Clarke\u2014Sandy Springs CSA.  Smyrna grew by 28% between the years 2000 and 2012.  It is historically one of the fastest growing cities in the State of Georgia, and one of the most densely populated cities in the metro area.",
+      "302d Air Division\n\nThe 302d Air Division is an inactive United States Air Force Division.  Its last assignment was with Fourteenth Air Force at Marietta Air Force Base, Georgia, where it was inactivated on 27 June 1949.",
+      "Memphis metropolitan area\n\nThe Memphis-Forrest City Combined Statistical Area, TN-MS-AR (CSA) is the commercial and cultural hub of The Mid-South or Ark-Miss-Tenn.  The census defined combined statistical area covers ten counties in three states \u2013 Tennessee, Mississippi, and Arkansas.  As of census 2010 the MSA had a population of 1,324,108 .  The Forrest City Micropolitan area was added to the Memphis area in 2012 to form the Memphis-Forrest City Combined Statistical area and had a population of 1,369,548 according to census estimates.  The greater Mid-South area as a whole has a population of 2.4 million according to 2013 census estimates.  This area is covered by Memphis local news channels and includes the Missouri Bootheel, Northeast Arkansas, West Tennessee, and North Mississippi."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.047619047619047616,
+      "reason": "The score is 0.05 because although the retrieval context includes the relevant statement 'As of the 2010 census, the city had a population of 51,271,' the majority of the context is irrelevant, focusing on Air Force stations and unrelated population data, as indicated by numerous reasons such as 'The statement ... does not provide information about the population or the city 2.1 miles southwest of Marietta Air Force Station.'",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context, demonstrating complete faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the question without any irrelevant information, providing a clear and concise answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a80b9ae5542992bc0c4a7eb",
+    "query": "What Canadian actress was on the cover of Saturday Night Magazine?",
+    "split": "holdout",
+    "gold_titles": [
+      "Saturday Night Magazine (U.S.)",
+      "Shenae Grimes"
+    ],
+    "pre_rerank_titles": [
+      "Saturday Night Magazine (U.S.)",
+      "TV Guide (Canada)",
+      "Jackie Torrens",
+      "Jennifer Gillis",
+      "Saturday Night Blues: 20 Years",
+      "Sarah Polley",
+      "List of Saturday Night Live episodes",
+      "Janice MacDonald",
+      "Sharon Gless",
+      "Shenae Grimes",
+      "The City (1999 TV series)",
+      "Shannon Elizabeth",
+      "Vanessa Williams",
+      "Rebecca Gibney",
+      "Susan Peters (Nigerian actress)",
+      "Cindy Crawford",
+      "Georgia Rickard",
+      "Jenna Dewan",
+      "Nicollette Sheridan",
+      "Amybeth McNulty"
+    ],
+    "post_rerank_titles": [
+      "Saturday Night Magazine (U.S.)",
+      "List of Saturday Night Live episodes",
+      "Saturday Night Blues: 20 Years",
+      "Sarah Polley",
+      "Shenae Grimes"
+    ],
+    "final_context": [
+      "Saturday Night Magazine (U.S.)\n\nSaturday Night Magazine is a lifestyle and entertainment magazine created in 2004 at the University of Southern California by publisher and founder Michael Ritter.  \"Saturday Night Magazine\" targets a readership of 18- to 29-year-olds through editorial coverage that includes: celebrities, fashion, sports, politics, music, technology, travel, careers, movies, video games, and comedy.  The median age of its readers is 23.  Past covers have featured celebrities and public figures such as: Katy Perry, Shenae Grimes, DJ AM, Emma Stone, Amber Heard, Sophia Bush, Rachel Bilson, Scarlett Johansson, Kristen Bell, Katie Couric, Audrina Patridge, Heidi Montag and Malin \u00c5kerman.  It can be found on college campuses in Los Angeles, San Francisco, San Diego, Phoenix and Tucson, as well as at many off-campus retail locations.  In November 2008, \"Saturday Night Magazine\" celebrated its 40th issue.",
+      "List of Saturday Night Live episodes\n\n<section begin=head />\"Saturday Night Live\" (\"SNL\") is a late-night sketch comedy and variety show created by Lorne Michaels.  It premiered on NBC, a terrestrial television network, on October 11, 1975 under the title \"NBC's Saturday Night\".  The show often satirizes contemporary American popular culture and politics.  \"Saturday Night Live\" features a two-tiered cast: the repertory members, also known as the \"Not Ready for Prime-Time Players,\" and newer cast members, known as \"Featured Players.\"  Each week, the show features a host, often a well-known celebrity, who delivers an opening monologue and performs in sketches with the cast.  A musical guest is also invited to perform several sets (usually two, and occasionally more).  Every so often a host or musical guest will fill both roles, such as was the case with Britney Spears in 2000 and 2002, Jennifer Lopez in 2001 and 2010, Justin Timberlake in 2003, 2006 and 2013, Taylor Swift in 2009, Bruno Mars in 2012, Lady Gaga in 2013, Miley Cyrus in 2013 and 2015, Drake in 2014 and 2016, Blake Shelton in 2015, and Ariana Grande in 2016.  With the exception of Season 7 and several other rare cases, the show has begun with a cold open that ends with someone breaking character and proclaiming \"Live from New York, it's Saturday Night! \"",
+      "Saturday Night Blues: 20 Years\n\nSaturday Night Blues: 20 Years is a 2006 double CD compilation album, released by the Canadian Broadcasting Corporation and, internationally, by the Universal Music Group, of live performances of Canadian blues artists, as featured on the Canadian Broadcasting Corporation radio program, \"Saturday Night Blues\".  It is a successor album to \"Saturday Night Blues\", released in 1991, which commemorated the radio program's fifth year.",
+      "Sarah Polley\n\nSarah Ellen Polley {'1': \", '2': \", '3': \", '4': \"} (born January 8, 1979) is a Canadian actress, writer, director and political activist.  Polley first garnered attention as a child actress for her role as Sara Stanley in the Canadian television series \"Road to Avonlea\" (1990\u20131996).  She has starred in many feature films, including \"Exotica\" (1994), \"The Sweet Hereafter\" (1997), \"Guinevere\" (1999), \"Go\" (1999), \"The Weight of Water\" (2000), \"My Life Without Me\" (2003), \"Dawn of the Dead\" (2004), \"Splice\" (2009), and \"Mr. Nobody\" (2009).",
+      "Shenae Grimes\n\nShenae Grimes-Beech ( ; born October 24, 1989), credited for most of her career as Shenae Grimes, is a Canadian actress.  She portrayed Annie Wilson on \"90210\", a spin-off of \"Beverly Hills, 90210\".  Prior to that, she had a recurring role on the television series \"Naturally, Sadie\", and played Darcy Edwards on \"\" for four seasons.  Grimes played a cameo role in the horror film \"Scream 4\"."
+    ],
+    "generated_answer": "Shenae Grimes was the Canadian actress who appeared on the cover of Saturday Night Magazine.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.2,
+    "deterministic_recall_no_rerank": 0.5,
+    "deepeval_contextual_relevancy": {
+      "score": 0.13043478260869565,
+      "reason": "The score is 0.13 because while the retrieval context includes relevant information such as 'Past covers have featured celebrities and public figures such as... Shenae Grimes' and identifies 'Sarah Ellen Polley' and 'Shenae Grimes' as Canadian actresses, it lacks explicit confirmation that either appeared on the cover of Saturday Night Magazine. Additionally, many statements are irrelevant, discussing 'Saturday Night Live' or unrelated details, which lowers the overall relevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the question without any irrelevant information, providing a clear and direct answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a7a03225542996c55b2dcd5",
+    "query": "What railroad in which Challengers were most common was completed in 1915?",
+    "split": "holdout",
+    "gold_titles": [
+      "4-6-6-4",
+      "Clinchfield Railroad"
+    ],
+    "pre_rerank_titles": [
+      "Union Pacific Challenger",
+      "4-6-6-4",
+      "Butte County Railroad",
+      "Baltimore and Ohio Railroad",
+      "Mexican Central Railway",
+      "Clinchfield Railroad",
+      "Kansas Pacific Railway",
+      "History of railroads in Colorado",
+      "Twin City Railroad",
+      "Connecticut Southern Railroad",
+      "Connecticut Railway and Lighting Company",
+      "Sackets Harbor and Saratoga Railroad Company",
+      "Boston and Lowell Railroad",
+      "Northeast Corridor",
+      "South Carolina Canal and Railroad Company",
+      "Rochester, Lockport and Niagara Falls Railroad",
+      "Peekskill Lighting and Railroad Company",
+      "Ossining Electric Railway",
+      "History of rapid transit",
+      "Colonel's Island Railroad"
+    ],
+    "post_rerank_titles": [
+      "4-6-6-4",
+      "Union Pacific Challenger",
+      "Clinchfield Railroad",
+      "Baltimore and Ohio Railroad",
+      "Butte County Railroad"
+    ],
+    "final_context": [
+      "4-6-6-4\n\nIn Whyte notation, a 4-6-6-4 is a railroad steam locomotive that has four leading wheels followed by six coupled driving wheels, a second set of six driving wheels and four trailing wheels. 4-6-6-4's are commonly known as Challengers.  Challengers were most common in the Union Pacific Railroad and the Clinchfield Railroad.",
+      "Union Pacific Challenger\n\nThe Union Pacific Challengers were a type of simple articulated 4-6-6-4 steam locomotive built by American Locomotive Company for the Union Pacific Railroad.  105 of these locomotives were built between 1936 and 1943.  The Challengers were nearly 122 ft long and weighed 314 tons (284,800 kg).  They operated over most of the Union Pacific system, primarily in freight service, but a few were assigned to passenger trains operating through mountain territory to California and Oregon.  The locomotives were built specifically for Union Pacific and much of the experience gained later went into the design of the \"Big Boy\".",
+      "Clinchfield Railroad\n\nThe Clinchfield Railroad (reporting mark CRR) was an operating and holding company for the Carolina, Clinchfield and Ohio Railway (reporting mark CCO) .  The line ran from the coalfields of Virginia and Elkhorn City, Kentucky, to the textile mills of South Carolina.  The 35-mile segment from Dante, Virginia, to Elkhorn City, opening up the coal lands north of Sandy Ridge Mountains and forming a connection with the Chesapeake and Ohio Railway at Elkhorn City, was completed in 1915.",
+      "Baltimore and Ohio Railroad\n\nThe Baltimore and Ohio Railroad is the oldest railroad in the United States and the first common carrier railroad.  It came into being mostly because the city of Baltimore wanted to compete with the newly constructed Erie Canal (which served New York City) and another canal being proposed by Pennsylvania, which would have connected Philadelphia and Pittsburgh.  At first this railroad was located entirely in the state of Maryland with an original line from the port of Baltimore west to Sandy Hook.  At this point to continue westward, it had to cross into Virginia (now West Virginia) over the Potomac River, adjacent to the confluence of the Potomac and Shenandoah rivers.  From there it passed through Virginia from Harpers Ferry to a point just west of the junction of Patterson Creek and the North Branch Potomac River where it crossed back into Maryland to reach Cumberland.  From there it was extended to the Ohio River at Wheeling and a few years later also to Parkersburg, West Virginia.",
+      "Butte County Railroad\n\nThe Butte County Railroad was a 31.5 mi class II railroad that ran from a connection with the Southern Pacific Railroad at Chico, California to the Diamond Match Company lumber mill at Stirling City.  The railroad operated from 1903-1915 and then became the Southern Pacific's Stirling City Branch.  From 1915 until abandonment in the 1970s the line was operated as the Southern Pacific's Stirling City Branch.  The Chico and Northern Railroad was a non-operating subsidiary holding company of the Southern Pacific Railroad that was created to acquire a 32.31 mile line from Chico - Stirling City from the Butte County Railroad.  Upon acquiring the line, Chico & Northern immediately leased the line back to the Butte County Railroad.  The Chico & Northern was dissolved into Southern Pacific in 1912 and never operated any of the line."
+    ],
+    "generated_answer": "The railroad in which Challengers were most common and was completed in 1915 is the Clinchfield Railroad.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.2,
+    "deterministic_recall_no_rerank": 0.5,
+    "deepeval_contextual_relevancy": {
+      "score": 0.391304347826087,
+      "reason": "The score is 0.39 because while the retrieval context includes relevant statements such as 'Challengers were most common in the Union Pacific Railroad' and 'a 35-mile segment... was completed in 1915,' it lacks a direct connection linking the railroad completed in 1915 to where Challengers were most common, as highlighted by the reasons for irrelevancy noting the absence of this key association.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the actual output incorrectly merges facts by implying the entire Clinchfield Railroad, where Challengers were most common, was completed in 1915, whereas only a 35-mile segment was completed then, and the Challengers were common on both the Union Pacific and Clinchfield Railroads, making the completion date attribution inaccurate.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly and accurately addresses the question without any irrelevant information, providing a clear and concise answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Fragmentation"
+  },
+  {
+    "id": "5a7f275d55429934daa2fd01",
+    "query": "Are both Jonathan Marray and Wayne Black British?",
+    "split": "holdout",
+    "gold_titles": [
+      "Jonathan Marray",
+      "Wayne Black"
+    ],
+    "pre_rerank_titles": [
+      "Jonathan Marray",
+      "Wayne Black",
+      "2010 TEAN International \u2013 Men's Doubles",
+      "2013 Wimbledon Championships \u2013 Men's Doubles",
+      "Johnny Mowlem",
+      "2013 Rai Open \u2013 Doubles",
+      "2016 Hall of Fame Tennis Championships \u2013 Doubles",
+      "2013 BH Telecom Indoors \u2013 Doubles",
+      "Vaughan Jones (footballer)",
+      "Kieran Crichlow",
+      "Mike Nicholas",
+      "Mitch Hancox",
+      "Richard Johnson (rugby)",
+      "2012 Wimbledon Championships \u2013 Men's Doubles",
+      "Malcolm Mays",
+      "2016 Aircel Chennai Open \u2013 Doubles",
+      "Rob Jackson",
+      "Jono Janse van Rensburg",
+      "Les McAteer",
+      "Graham Whitehead"
+    ],
+    "post_rerank_titles": [
+      "Jonathan Marray",
+      "2012 Wimbledon Championships \u2013 Men's Doubles",
+      "Wayne Black",
+      "2013 Wimbledon Championships \u2013 Men's Doubles",
+      "2010 TEAN International \u2013 Men's Doubles"
+    ],
+    "final_context": [
+      "Jonathan Marray\n\nJonathan \"Jonny\" Marray (born 10 March 1981) is a British tennis player and a Wimbledon Men's Doubles champion.  Marray is a former top 20 doubles player, reaching a career high of world no. 15 in January 2013, mainly due to more regular appearances on the ATP World Tour, following his victory at Wimbledon 2012.  He has also competed on the singles tour, reaching world no. 215 in April 2005, but was unable to continue his singles career, in part due to injuries.",
+      "2012 Wimbledon Championships \u2013 Men's Doubles\n\nBob Bryan and Mike Bryan were the defending champions, but lost to wildcards Jonathan Marray and Frederik Nielsen in the semifinals.  Marray and Nielsen won the title defeating fifth seeded Robert Lindstedt and Horia Tec\u0103u who competed in their third consecutive Wimbledon final.  Marray became the first British player to win the men's doubles at Wimbledon since Pat Hughes and Raymond Tuckey in 1936.  Nielsen is only the second Danish winner of a Grand Slam title, following his own grandfather, Kurt Nielsen, who won the mixed doubles at the 1957 U.S. National Championships.",
+      "Wayne Black\n\nWayne Hamilton Black (born 17 November 1973 in Harare, is a former professional male tennis player from Zimbabwe.",
+      "2013 Wimbledon Championships \u2013 Men's Doubles\n\nJonathan Marray and Frederik Nielsen were the defending champions, but decided not to play together.  Marray played alongside Colin Fleming, but lost to Robert Lindstedt and Daniel Nestor in the third round.  Nielsen paired up with Grigor Dimitrov, but lost to Julien Benneteau and Nenad Zimonji\u0107 in the second round.",
+      "2010 TEAN International \u2013 Men's Doubles\n\nJonathan Marray and Jamie Murray were the defending champions, but Marray chose not to participate.  Jamie Murray partnered with Jeff Coetzee.  However, they lost to Rameez Junaid and Niko Karagiannis in the first round."
+    ],
+    "generated_answer": "No, only Jonathan Marray is British. Wayne Black is from Zimbabwe.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.23076923076923078,
+      "reason": "The score is 0.23 because while the retrieval context provides clear information about Jonathan Marray being British and Wayne Black being from Zimbabwe, the majority of the statements do not address their nationalities, as noted in the reasons for irrelevancy such as 'The statement mentions Jonathan Marray but does not provide information about his nationality or Wayne Black.' This limited relevant information amidst mostly irrelevant content lowers the overall contextual relevancy.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the question about the nationalities of Jonathan Marray and Wayne Black without including any irrelevant information.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Judge disagreement"
+  },
+  {
+    "id": "5ab9b939554299743d22ebca",
+    "query": "What is the name of this American entrepreneur-businessman and author from Michigan, who incumbent Governor Jennifer Granholm was elected over in the 2005 Michigan gubernatorial election?",
+    "split": "holdout",
+    "gold_titles": [
+      "Dick DeVos",
+      "Michigan gubernatorial election, 2006"
+    ],
+    "pre_rerank_titles": [
+      "Michigan gubernatorial election, 2006",
+      "Michigan gubernatorial election, 2010",
+      "Michigan gubernatorial election, 2002",
+      "Dick DeVos",
+      "Michigan gubernatorial election, 1994",
+      "Michigan gubernatorial election, 1998",
+      "David Hollister",
+      "Gary Peters (politician)",
+      "Pure Michigan",
+      "Jay Schottenstein",
+      "Wendell Anderson",
+      "Mike Beard (politician)",
+      "Gerald R. Ford International Airport",
+      "Michael Bryant (politician)",
+      "MotorCity Casino Hotel",
+      "Mark D. Fabiani",
+      "Equal Opportunity to Govern Amendment",
+      "Ron Teachworth",
+      "Jerry York (businessman)",
+      "Saginaw County, Michigan"
+    ],
+    "post_rerank_titles": [
+      "Dick DeVos",
+      "Michigan gubernatorial election, 2006",
+      "Michigan gubernatorial election, 2010",
+      "Michigan gubernatorial election, 2002",
+      "Michigan gubernatorial election, 1998"
+    ],
+    "final_context": [
+      "Dick DeVos\n\nRichard Marvin \"Dick\" DeVos Jr. (born October 21, 1955) is an American entrepreneur-businessman and author from Michigan.  The son of Amway co-founder Richard DeVos, he served as CEO of the consumer goods distribution company from 1993 to 2002.  In 2006, DeVos ran for Governor of Michigan, but lost to the then Democratic incumbent Jennifer Granholm.  In 2012, \"Forbes\" magazine listed his father as the 67th richest person in the United States, with a net worth of approximately $5.1 billion.",
+      "Michigan gubernatorial election, 2006\n\nThe Michigan gubernatorial election of 2006 was one of the 36 U.S. gubernatorial elections held November 7, 2006.  Incumbent Democratic Governor Jennifer Granholm was re-elected over Republican businessman Dick DeVos and three minor party candidates.  Granholm was re-elected with 56% of the vote.",
+      "Michigan gubernatorial election, 2010\n\nThe Michigan gubernatorial election of 2010 was held on November 2, 2010.  Incumbent Democratic Governor Jennifer Granholm was prohibited by the state's Constitution from seeking a third term.  This resulted in a large pool of candidates which was whittled down, when the May 11 filing deadline passed, to two Democrats and five Republicans.  Both the \"Cook Political Report\" and the non-partisan \"Rothenberg Political Report\" rated the election as leaning Republican.",
+      "Michigan gubernatorial election, 2002\n\nThe Michigan gubernatorial election of 2002 was one of the 36 United States gubernatorial elections held on November 5, 2002.  Incumbent Republican John Engler, after serving three terms, had stepped down and was not running; his lieutenant governor Dick Posthumus, also a Republican, ran in his place.  Jennifer Granholm, then Attorney General of Michigan, ran on the Democratic Party ticket.  Douglas Campbell ran on the Green Party ticket, and Joseph M. Pilchak ran on the Constitution Party ticket.",
+      "Michigan gubernatorial election, 1998\n\nThe 1998 Michigan gubernatorial election was held on November 3, 1998, to elect the Governor and Lieutenant Governor of the state of Michigan.  Incumbent Governor John Engler, a member of the Republican Party, was re-elected over Democratic Party nominee Geoffrey Fieger, a lawyer who had represented the assisted suicide advocate Jack Kevorkian."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.29411764705882354,
+      "reason": "The score is 0.29 because while the retrieval context includes relevant information such as 'Richard Marvin \"Dick\" DeVos Jr. is an American entrepreneur-businessman and author from Michigan' and 'In 2006, DeVos ran for Governor of Michigan, but lost to Jennifer Granholm,' much of the context is irrelevant, focusing on elections from 1998, 2002, 2010, and details about DeVos's father and other candidates, which do not directly answer the question about the 2005 election opponent.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response directly addresses the question without any irrelevant information, providing a clear and concise answer.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.5,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Source defect"
+  },
+  {
+    "id": "5adc914d5542994ed6169b90",
+    "query": "The British longhair is defined by what registries?",
+    "split": "holdout",
+    "gold_titles": [
+      "British Longhair",
+      "Domestic long-haired cat"
+    ],
+    "pre_rerank_titles": [
+      "British Longhair",
+      "Domestic long-haired cat",
+      "Asian Semi-longhair",
+      "Governing Council of the Cat Fancy",
+      "Cymric cat",
+      "Domestic short-haired cat",
+      "Chantilly-Tiffany",
+      "American Indian Horse",
+      "English Setter",
+      "British Nationality (Hong Kong) Selection Scheme",
+      "Scotch Collie",
+      "Royal Berkshire Regiment",
+      "Breed standard (dogs)",
+      "British people",
+      "Britannia Clothing Company",
+      "Basset Bleu de Gascogne",
+      "Blue Lacy",
+      "Royal Photographic Society",
+      "Irish Red and White Setter",
+      "Sussex chicken"
+    ],
+    "post_rerank_titles": [
+      "British Longhair",
+      "Domestic long-haired cat",
+      "Asian Semi-longhair",
+      "Domestic short-haired cat",
+      "Cymric cat"
+    ],
+    "final_context": [
+      "British Longhair\n\nThe British Longhair is a medium-sized, semi-long-haired breed of domestic cat, originating in Great Britain.",
+      "Domestic long-haired cat\n\nA domestic long-haired cat, or fluffy cat, is a cat of mixed ancestry \u2013 thus not belonging to any particular recognised cat breed \u2013 possessing a coat of semi-long to long fur.  Domestic long-haired cats should not be confused with the British Longhair, American Longhair, or other breeds with \"Longhair\" names, which are standardized breeds defined by various registries.  Domestic long-haireds are the second most popular cat in the United States after the domestic short-haired; one in ten of the ninety million cats in the US is a domestic long-hair.  Other generic terms are long-haired house cat and, in British English, long-haired moggie.",
+      "Asian Semi-longhair\n\nThe Asian Semi-Longhair is a cat breed similar to the Asian Shorthair except it has semi-long fur.  The breed is also known by the name Tiffanie or Tiffany.  It is recognized in any of the Asian Shorthair or Burmese colors and patterns.  Like the Asian Shorthair, the breed was developed in Britain and is not currently recognized by any U.S. Registries.  It has full recognition in the GCCF.  It is related to, and in some registries distinct from, the Chantilly-Tiffany or Foreign Longhair, the North American variant.",
+      "Domestic short-haired cat\n\nA domestic short-haired cat is a cat of mixed ancestry \u2013 thus not belonging to any particular recognized cat breed \u2013 possessing a coat of short fur.  In British English, they are often referred to as moggies.  Domestic short-haired cats should not be confused with the British Shorthair, American Shorthair or other standardized breeds with \"Shorthair\" names, which are breeds recognized by various registries.  Domestic short-haireds are the most common cat in the United States, accounting for around 90\u201395% of their number.  Other generic terms include house cat and alley cat (the latter may be used more specifically to refer to feral specimens).  The term tabby cat technically refers to a coat pattern, but is also often used as a general term for cats of this sort.",
+      "Cymric cat\n\nThe Cymric ( or ) is a breed of domestic cat.  Some cat registries consider the Cymric simply a semi-long-haired variety of the Manx breed, rather than a separate breed.  Except for the length of fur, in all other respects the two varieties are the same, and kittens of either sort may appear in the same litter.  The name comes from \"Cymru\" (] ), the indigenous Welsh name of Wales, though the breed is not associated with Wales, and the name was possibly given as an attempt to provide a \"Celtic\"-sounding name for the breed.  The breed's Manx bloodline originated in the Isle of Man, though Canada claims to have developed the long-haired variant.  The breed is called the Longhair Manx or a similar name by some registries."
+    ],
+    "generated_answer": "I don't have enough information in the context to answer that.",
+    "deterministic_precision": 0.4,
+    "deterministic_recall": 1.0,
+    "deterministic_precision_no_rerank": 0.4,
+    "deterministic_recall_no_rerank": 1.0,
+    "deepeval_contextual_relevancy": {
+      "score": 0.043478260869565216,
+      "reason": "The score is 0.04 because the retrieval context mostly discusses unrelated breeds and characteristics, as shown by reasons like 'The statement discusses the Asian Semi-Longhair breed, which is unrelated to the British Longhair breed mentioned in the input.' However, it does include a relevant statement: 'Domestic long-haired cats should not be confused with the British Longhair, American Longhair, or other breeds with \"Longhair\" names, which are standardized breeds defined by various registries.' This minimal relevance justifies the low score.",
+      "error": null
+    },
+    "deepeval_faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "error": null
+    },
+    "deepeval_answer_relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the response fails to mention any registries defining the British longhair, making it completely irrelevant to the input question.",
+      "error": null
+    },
+    "ragas_context_relevance": 0.0,
+    "deepeval_excluded": false,
+    "deepeval_excluded_reason": null,
+    "hand_label": "Incomplete evidence"
+  }
+]
